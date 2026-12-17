@@ -46,7 +46,7 @@ entries:
 
   - key: software_store_0012
     Text: "Faced with the growing threat of hackers, many companies have begun using Elliptic Curve Cryptography. A user on a system must input a large block of data in sequence, synchronised with the system. This cannot be done by hand - the timings must be perfect. Elliptic Curve Cryptography is popular due to the large amount of CPU power needed to force crack it.\n\nHowever, as with all cryptography, even this system can be broken given enough time and CPU cycles. Agents can use the Decypher software tool to force crack one of these systems, but a fast CPU rig will be required."
-    TranslationText: "面对日益增长的黑客威胁，许多公司开始使用椭圆曲线密码学。系统用户必须按顺序输入大量数据块，并与系统同步。手动无法完成这一过程，时机必须完全准确。椭圆曲线密码学之所以流行，是因为强行破解它需要大量 CPU 算力。\n\n不过和所有密码系统一样，只要有足够时间和 CPU 周期，它依然可以被破解。特工可以使用 Decypher 工具强行破解这类系统，但需要一套速度足够快的 CPU 设备。"
+    TranslationText: "面对日益增长的黑客威胁，许多公司开始使用椭圆曲线密码学。系统用户必须按顺序输入大量数据块，并与系统同步。手动无法完成这一过程，时机必须完全准确。椭圆曲线密码学之所以流行，是因为强行破解它需要大量 CPU 算力。\n\n不过和所有密码系统一样，只要有足够时间和 CPU 周期，它依然可以被破解。黑客可以使用 Decypher 工具强行破解这类系统，但需要一套速度足够快的 CPU 设备。"
 
   - key: software_store_0013
     Text: "PASSWORD BREAKER V1.0\nTYPE: software.Cracker\n\nHacks past password protection screens. Can also be used with a given username.\nIt's guaranteed it finds the password eventually."

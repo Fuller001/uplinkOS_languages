@@ -941,7 +941,7 @@ entries:
     # Function: FUN_00590e70 @ 0x590E70
     # Source: world\\generator\\newsgenerator.cpp
     Text: "High-ranked Uplink Agent arrested\n\nThe man has been named by Federal Agents as {arg1}, and is on record with a history of small time computer crime.  Police who arrested him found Computer equipment and hardware for hacking in his house.  It is believed this man was a part-time employee of the underground hacker group Uplink Corporation, where he went by the hacker alias of {arg1}{arg1}\n\nDue to the nature of his history, it is believed the prosecution may push for a life sentence for this man.  The courts are becoming increasingly hostile to hackers and they may decide to deal a heavy punishment to this hacker as a warning to others."
-    TranslationText: "高级Uplink特工被捕\n\n联邦特工确认该男子名为{arg1}，有轻微计算机犯罪记录。逮捕他的警方在其家中发现了计算机设备和黑客硬件。据信此人是地下黑客组织Uplink Corporation的兼职员工，使用黑客化名{arg1}{arg1}\n\n鉴于其历史背景，据信检方可能要求判处此人终身监禁。法院对黑客的态度日益强硬，他们可能决定严惩这名黑客，以儆效尤。"
+    TranslationText: "高级 Uplink 黑客被捕\n\n联邦特工确认该男子名为{arg1}，有轻微计算机犯罪记录。逮捕他的警方在其家中发现了计算机设备和黑客硬件。据信此人是地下黑客组织Uplink Corporation的兼职员工，使用黑客化名{arg1}{arg1}\n\n鉴于其历史背景，据信检方可能要求判处此人终身监禁。法院对黑客的态度日益强硬，他们可能决定严惩这名黑客，以儆效尤。"
     # Args:
     #   arg1: param_1 + 4
     #   arg2: param_1 + 0x264
@@ -951,7 +951,7 @@ entries:
     # Function: FUN_00590e70 @ 0x590E70
     # Source: world\\generator\\newsgenerator.cpp
     Text: "High-ranked Uplink Agent arrested\n\nThe man has been named by Federal Agents as {arg1}, and is on record with a history of small time computer crime.  Police who arrested him found Computer equipment and hardware for hacking in his house.  It is believed this man was a part-time employee of the underground hacker group Uplink Corporation, where he went by the hacker alias of {arg1}{arg1}\n\nThe man will face court in a few months time for these crimes and could serve  several years in jail for this crime."
-    TranslationText: "高级Uplink特工被捕\n\n联邦特工确认该男子名为{arg1}，有轻微计算机犯罪记录。逮捕他的警方在其家中发现了计算机设备和黑客硬件。据信此人是地下黑客组织Uplink Corporation的兼职员工，使用黑客化名{arg1}{arg1}\n\n此人将在几个月后因这些罪行出庭受审，并可能因此被判处数年监禁。"
+    TranslationText: "高级 Uplink 黑客被捕\n\n联邦特工确认该男子名为{arg1}，有轻微计算机犯罪记录。逮捕他的警方在其家中发现了计算机设备和黑客硬件。据信此人是地下黑客组织Uplink Corporation的兼职员工，使用黑客化名{arg1}{arg1}\n\n此人将在几个月后因这些罪行出庭受审，并可能因此被判处数年监禁。"
     # Args:
     #   arg1: param_1 + 4
     #   arg2: param_1 + 0x264
@@ -961,7 +961,7 @@ entries:
     # Function: FUN_00590e70 @ 0x590E70
     # Source: world\\generator\\newsgenerator.cpp
     Text: "High-ranked Uplink Agent arrested\n\nThe man has been named by Federal Agents as {arg1}, and is on record with a history of small time computer crime.  Police who arrested him found Computer equipment and hardware for hacking in his house.  It is believed this man was a part-time employee of the underground hacker group Uplink Corporation, where he went by the hacker alias of {arg1}{arg1}\n\nThis case will go to court and he may face some time in jail.  Friends and family today began a campaign to prove his innocence, claiming that he does not have the knowledge or equipment necessary to complete the crimes he is accused of."
-    TranslationText: "高级Uplink特工被捕\n\n联邦特工确认该男子名为{arg1}，有轻微计算机犯罪记录。逮捕他的警方在其家中发现了计算机设备和黑客硬件。据信此人是地下黑客组织Uplink Corporation的兼职员工，使用黑客化名{arg1}{arg1}\n\n此案将进入法庭审理，他可能面临监禁。今天，朋友和家人开始发起活动证明他的清白，声称他并不具备实施所指控犯罪所需的知识或设备。"
+    TranslationText: "高级 Uplink 黑客被捕\n\n联邦特工确认该男子名为{arg1}，有轻微计算机犯罪记录。逮捕他的警方在其家中发现了计算机设备和黑客硬件。据信此人是地下黑客组织Uplink Corporation的兼职员工，使用黑客化名{arg1}{arg1}\n\n此案将进入法庭审理，他可能面临监禁。今天，朋友和家人开始发起活动证明他的清白，声称他并不具备实施所指控犯罪所需的知识或设备。"
     # Args:
     #   arg1: param_1 + 4
     #   arg2: param_1 + 0x264
@@ -971,7 +971,7 @@ entries:
     # Function: FUN_00590e70 @ 0x590E70
     # Source: world\\generator\\newsgenerator.cpp
     Text: "High-ranked Uplink Agent arrested\n\nThe man's real name is {arg1} and he is a well known player in the underground hacker scene.  It is believed he is a full-time freelance hacker, working for several organised groups including the well known Uplink Corporation, where he went by the hacker alias of {arg1}{arg1}\n\nDue to the nature of his history, it is believed the prosecution may push for a life sentence for this man.  The courts are becoming increasingly hostile to hackers and they may decide to deal a heavy punishment to this hacker as a warning to others."
-    TranslationText: "高级Uplink特工被捕\n\n该男子的真名是{arg1}，是地下黑客圈中的知名人物。据信他是一名全职自由黑客，为多个有组织团体工作，包括著名的Uplink Corporation，他在其中使用黑客化名{arg1}{arg1}\n\n鉴于其历史背景，据信检方可能要求判处此人终身监禁。法院对黑客的态度日益强硬，他们可能决定严惩这名黑客，以儆效尤。"
+    TranslationText: "高级 Uplink 黑客被捕\n\n该男子的真名是{arg1}，是地下黑客圈中的知名人物。据信他是一名全职自由黑客，为多个有组织团体工作，包括著名的Uplink Corporation，他在其中使用黑客化名{arg1}{arg1}\n\n鉴于其历史背景，据信检方可能要求判处此人终身监禁。法院对黑客的态度日益强硬，他们可能决定严惩这名黑客，以儆效尤。"
     # Args:
     #   arg1: param_1 + 4
     #   arg2: param_1 + 0x264
@@ -981,7 +981,7 @@ entries:
     # Function: FUN_00590e70 @ 0x590E70
     # Source: world\\generator\\newsgenerator.cpp
     Text: "High-ranked Uplink Agent arrested\n\nThe man's real name is {arg1} and he is a well known player in the underground hacker scene.  It is believed he is a full-time freelance hacker, working for several organised groups including the well known Uplink Corporation, where he went by the hacker alias of {arg1}{arg1}\n\nThe man will face court in a few months time for these crimes and could serve  several years in jail for this crime."
-    TranslationText: "高级Uplink特工被捕\n\n该男子真名为{arg1}，是地下黑客圈中知名的玩家。据信他是一名全职自由黑客，为多个有组织团体工作，包括知名的Uplink公司，他在那里使用的黑客化名为{arg1}{arg1}\n\n该男子将在几个月后因这些罪行出庭受审，并可能因此服刑数年。"
+    TranslationText: "高级 Uplink 黑客被捕\n\n该男子真名为{arg1}，是地下黑客圈中知名的玩家。据信他是一名全职自由黑客，为多个有组织团体工作，包括知名的Uplink公司，他在那里使用的黑客化名为{arg1}{arg1}\n\n该男子将在几个月后因这些罪行出庭受审，并可能因此服刑数年。"
     # Args:
     #   arg1: param_1 + 4
     #   arg2: param_1 + 0x264
@@ -991,7 +991,7 @@ entries:
     # Function: FUN_00590e70 @ 0x590E70
     # Source: world\\generator\\newsgenerator.cpp
     Text: "High-ranked Uplink Agent arrested\n\nThe man's real name is {arg1} and he is a well known player in the underground hacker scene.  It is believed he is a full-time freelance hacker, working for several organised groups including the well known Uplink Corporation, where he went by the hacker alias of {arg1}{arg1}\n\nThis case will go to court and he may face some time in jail.  Friends and family today began a campaign to prove his innocence, claiming that he does not have the knowledge or equipment necessary to complete the crimes he is accused of."
-    TranslationText: "高级Uplink特工被捕\n\n该男子真名为{arg1}，是地下黑客圈中知名的玩家。据信他是一名全职自由黑客，为多个有组织团体工作，包括知名的Uplink公司，他在那里使用的黑客化名为{arg1}{arg1}\n\n此案将进入法庭审理，他可能面临一段时间的监禁。今天，朋友和家人开始了一场证明他清白的运动，声称他并不具备完成所指控罪行所需的知识或设备。"
+    TranslationText: "高级 Uplink 黑客被捕\n\n该男子真名为{arg1}，是地下黑客圈中知名的玩家。据信他是一名全职自由黑客，为多个有组织团体工作，包括知名的Uplink公司，他在那里使用的黑客化名为{arg1}{arg1}\n\n此案将进入法庭审理，他可能面临一段时间的监禁。今天，朋友和家人开始了一场证明他清白的运动，声称他并不具备完成所指控罪行所需的知识或设备。"
     # Args:
     #   arg1: param_1 + 4
     #   arg2: param_1 + 0x264
@@ -1001,7 +1001,7 @@ entries:
     # Function: FUN_00590e70 @ 0x590E70
     # Source: world\\generator\\newsgenerator.cpp
     Text: "High-ranked Uplink Agent arrested\n\nThe man in question is {arg1} and he is a well established member of the secretive underground hacker movement Uplink Corporation, where he worked behind the hacker alias of {arg1}.  His rating is incredibly high, suggesting a long history of computer crime. Police have had a file on this man for several years but have finally caught him red handed.\n\nDue to the nature of his history, it is believed the prosecution may push for a life sentence for this man.  The courts are becoming increasingly hostile to hackers and they may decide to deal a heavy punishment to this hacker as a warning to others."
-    TranslationText: "高级Uplink特工被捕\n\n涉案男子为{arg1}，是秘密地下黑客组织Uplink公司的资深成员，他在那里使用的黑客化名为{arg1}。他的评分极高，表明他有长期的计算机犯罪历史。警方掌握此人的档案已有数年，但最终将其当场抓获。\n\n鉴于其历史性质，据信检方可能会要求对该男子判处终身监禁。法院对黑客的态度日益严厉，他们可能决定对此黑客施以重罚，以儆效尤。"
+    TranslationText: "高级 Uplink 黑客被捕\n\n涉案男子为{arg1}，是秘密地下黑客组织Uplink公司的资深成员，他在那里使用的黑客化名为{arg1}。他的评分极高，表明他有长期的计算机犯罪历史。警方掌握此人的档案已有数年，但最终将其当场抓获。\n\n鉴于其历史性质，据信检方可能会要求对该男子判处终身监禁。法院对黑客的态度日益严厉，他们可能决定对此黑客施以重罚，以儆效尤。"
     # Args:
     #   arg1: param_1 + 4
     #   arg2: param_1 + 0x264
@@ -1010,7 +1010,7 @@ entries:
     # Function: FUN_00590e70 @ 0x590E70
     # Source: world\\generator\\newsgenerator.cpp
     Text: "High-ranked Uplink Agent arrested\n\nThe man in question is {arg1} and he is a well established member of the secretive underground hacker movement Uplink Corporation, where he worked behind the hacker alias of {arg1}.  His rating is incredibly high, suggesting a long history of computer crime. Police have had a file on this man for several years but have finally caught him red handed.\n\nThe man will face court in a few months time for these crimes and could serve  several years in jail for this crime."
-    TranslationText: "高级Uplink特工被捕\n\n涉案男子为{arg1}，是秘密地下黑客组织Uplink公司的资深成员，他在那里使用的黑客化名为{arg1}。他的评分极高，表明他有长期的计算机犯罪历史。警方掌握此人的档案已有数年，但最终将其当场抓获。\n\n该男子将在几个月后因这些罪行出庭受审，并可能因此服刑数年。"
+    TranslationText: "高级 Uplink 黑客被捕\n\n涉案男子为{arg1}，是秘密地下黑客组织Uplink公司的资深成员，他在那里使用的黑客化名为{arg1}。他的评分极高，表明他有长期的计算机犯罪历史。警方掌握此人的档案已有数年，但最终将其当场抓获。\n\n该男子将在几个月后因这些罪行出庭受审，并可能因此服刑数年。"
     # Args:
     #   arg1: param_1 + 4
     #   arg2: param_1 + 0x264
@@ -1019,7 +1019,7 @@ entries:
     # Function: FUN_00590e70 @ 0x590E70
     # Source: world\\generator\\newsgenerator.cpp
     Text: "High-ranked Uplink Agent arrested\n\nThe man in question is {arg1} and he is a well established member of the secretive underground hacker movement Uplink Corporation, where he worked behind the hacker alias of {arg1}.  His rating is incredibly high, suggesting a long history of computer crime. Police have had a file on this man for several years but have finally caught him red handed.\n\nThis case will go to court and he may face some time in jail.  Friends and family today began a campaign to prove his innocence, claiming that he does not have the knowledge or equipment necessary to complete the crimes he is accused of."
-    TranslationText: "高级Uplink特工被捕\n\n涉案男子为{arg1}，是秘密地下黑客组织Uplink公司的资深成员，他在那里使用的黑客化名为{arg1}。他的评分极高，表明他有长期的计算机犯罪历史。警方掌握此人的档案已有数年，但最终将其当场抓获。\n\n此案将进入法庭审理，他可能面临一段时间的监禁。今天，朋友和家人开始了一场证明他清白的运动，声称他并不具备完成所指控罪行所需的知识或设备。"
+    TranslationText: "高级 Uplink 黑客被捕\n\n涉案男子为{arg1}，是秘密地下黑客组织Uplink公司的资深成员，他在那里使用的黑客化名为{arg1}。他的评分极高，表明他有长期的计算机犯罪历史。警方掌握此人的档案已有数年，但最终将其当场抓获。\n\n此案将进入法庭审理，他可能面临一段时间的监禁。今天，朋友和家人开始了一场证明他清白的运动，声称他并不具备完成所指控罪行所需的知识或设备。"
     # Args:
     #   arg1: param_1 + 4
     #   arg2: param_1 + 0x264
@@ -1028,7 +1028,7 @@ entries:
     # Function: FUN_00590e70 @ 0x590E70
     # Source: world\\generator\\newsgenerator.cpp
     Text: "High-ranked Uplink Agent arrested\n\nThe man arrested, who has been named as {arg1}, has protested his innocence from the start, claiming he has no knowledge of Computers at all and could not have committed this crime.\n\nDue to the nature of his history, it is believed the prosecution may push for a life sentence for this man.  The courts are becoming increasingly hostile to hackers and they may decide to deal a heavy punishment to this hacker as a warning to others."
-    TranslationText: "高级Uplink特工被捕\n\n被捕男子名为{arg1}，从一开始就抗议自己清白，声称自己对计算机一无所知，不可能犯下此罪。\n\n鉴于其历史性质，据信检方可能会要求对该男子判处终身监禁。法院对黑客的态度日益严厉，他们可能决定对此黑客施以重罚，以儆效尤。"
+    TranslationText: "高级 Uplink 黑客被捕\n\n被捕男子名为{arg1}，从一开始就抗议自己清白，声称自己对计算机一无所知，不可能犯下此罪。\n\n鉴于其历史性质，据信检方可能会要求对该男子判处终身监禁。法院对黑客的态度日益严厉，他们可能决定对此黑客施以重罚，以儆效尤。"
     # Args:
     #   arg1: param_1 + 4
 
@@ -1036,7 +1036,7 @@ entries:
     # Function: FUN_00590e70 @ 0x590E70
     # Source: world\\generator\\newsgenerator.cpp
     Text: "High-ranked Uplink Agent arrested\n\nThe man arrested, who has been named as {arg1}, has protested his innocence from the start, claiming he has no knowledge of Computers at all and could not have committed this crime.\n\nThe man will face court in a few months time for these crimes and could serve  several years in jail for this crime."
-    TranslationText: "高级Uplink特工被捕\n\n被捕男子名为{arg1}，从一开始就抗议自己清白，声称自己对计算机一无所知，不可能犯下此罪。\n\n该男子将在几个月后因这些罪行出庭受审，并可能因此服刑数年。"
+    TranslationText: "高级 Uplink 黑客被捕\n\n被捕男子名为{arg1}，从一开始就抗议自己清白，声称自己对计算机一无所知，不可能犯下此罪。\n\n该男子将在几个月后因这些罪行出庭受审，并可能因此服刑数年。"
     # Args:
     #   arg1: param_1 + 4
 
@@ -1044,7 +1044,7 @@ entries:
     # Function: FUN_00590e70 @ 0x590E70
     # Source: world\\generator\\newsgenerator.cpp
     Text: "High-ranked Uplink Agent arrested\n\nThe man arrested, who has been named as {arg1}, has protested his innocence from the start, claiming he has no knowledge of Computers at all and could not have committed this crime.\n\nThis case will go to court and he may face some time in jail.  Friends and family today began a campaign to prove his innocence, claiming that he does not have the knowledge or equipment necessary to complete the crimes he is accused of."
-    TranslationText: "高级Uplink特工被捕\n\n被捕男子名为{arg1}，从一开始就抗议自己清白，声称自己对计算机一无所知，不可能犯下此罪。\n\n此案将进入法庭审理，他可能面临一段时间的监禁。今天，朋友和家人开始了一场证明他清白的运动，声称他并不具备完成所指控罪行所需的知识或设备。"
+    TranslationText: "高级 Uplink 黑客被捕\n\n被捕男子名为{arg1}，从一开始就抗议自己清白，声称自己对计算机一无所知，不可能犯下此罪。\n\n此案将进入法庭审理，他可能面临一段时间的监禁。今天，朋友和家人开始了一场证明他清白的运动，声称他并不具备完成所指控罪行所需的知识或设备。"
     # Args:
     #   arg1: param_1 + 4
 

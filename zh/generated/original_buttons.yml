@@ -56,7 +56,7 @@ entries:
 
   - key: original_buttons_0014
     Text: "Click to register yourself as a new Uplink Agent"
-    TranslationText: "点击注册为新的Uplink特工"
+    TranslationText: "点击注册为新的Uplink黑客"
 
   - key: original_buttons_0015
     Text: "Close admin options menu"
@@ -176,7 +176,7 @@ entries:
 
   - key: original_buttons_0044
     Text: "Register as an Agent"
-    TranslationText: "注册为特工"
+    TranslationText: "注册为黑客"
 
   - key: original_buttons_0045
     Text: "Return to main menu"
@@ -196,7 +196,7 @@ entries:
 
   - key: original_buttons_0049
     Text: "Run a console"
-    TranslationText: "运行控制台"
+    TranslationText: "打开控制台"
 
   - key: original_buttons_0050
     Text: "Search Records"
@@ -301,3 +301,315 @@ entries:
   - key: original_buttons_0075
     Text: "WarGames"
     TranslationText: "WarGames"
+
+  - key: original_buttons_0076
+    Text: "About us"
+    TranslationText: "关于我们"
+
+  - key: original_buttons_0077
+    Text: "Access Logs"
+    TranslationText: "访问日志"
+
+  - key: original_buttons_0078
+    Text: "Active Tips"
+    TranslationText: "主动提示"
+
+  - key: original_buttons_0079
+    Text: "Active Traces"
+    TranslationText: "主动追踪"
+
+  - key: original_buttons_0080
+    Text: "Admin"
+    TranslationText: "管理员"
+
+  - key: original_buttons_0081
+    Text: "App upgrades"
+    TranslationText: "应用程序升级"
+
+  - key: original_buttons_0082
+    Text: "Basic tools"
+    TranslationText: "基础工具"
+
+  - key: original_buttons_0083
+    Text: "Browse/Search"
+    TranslationText: "浏览/搜索"
+
+  - key: original_buttons_0084
+    Text: "Buy new Apps"
+    TranslationText: "购买新应用"
+
+  - key: original_buttons_0085
+    Text: "Buy new Hardware"
+    TranslationText: "购买新硬件"
+
+  - key: original_buttons_0086
+    Text: "Call bouncing"
+    TranslationText: "线路跳转"
+
+  - key: original_buttons_0087
+    Text: "Click here to modify the database"
+    TranslationText: "点击此处修改数据库"
+
+  - key: original_buttons_0088
+    Text: "Click here to use a list of all known IP's"
+    TranslationText: "点击此处使用所有已知 IP 列表"
+
+  - key: original_buttons_0089
+    Text: "Click here to view access logs"
+    TranslationText: "点击此处查看访问日志"
+
+  - key: original_buttons_0090
+    Text: "Elliptic Curve Systems"
+    TranslationText: "椭圆曲线系统"
+
+  - key: original_buttons_0091
+    Text: "Exit"
+    TranslationText: "退出"
+
+  - key: original_buttons_0092
+    Text: "Gateway Computers"
+    TranslationText: "Gateway 计算机"
+
+  - key: original_buttons_0093
+    Text: "Gateway upgrades"
+    TranslationText: "Gateway 升级"
+
+  - key: original_buttons_0094
+    Text: "Getting Started"
+    TranslationText: "入门指南"
+
+  - key: original_buttons_0095
+    Text: "Hardware upgrades"
+    TranslationText: "硬件升级"
+
+  - key: original_buttons_0096
+    Text: "Help"
+    TranslationText: "帮助"
+
+  - key: original_buttons_0097
+    Text: "Help Menu"
+    TranslationText: "帮助菜单"
+
+  - key: original_buttons_0098
+    Text: "Hide"
+    TranslationText: "隐藏"
+
+  - key: original_buttons_0099
+    Text: "How to avoid being traced by active traces"
+    TranslationText: "如何躲避主动追踪"
+
+  - key: original_buttons_0100
+    Text: "How to avoid being traced by passive traces"
+    TranslationText: "如何躲避被动追踪"
+
+  - key: original_buttons_0101
+    Text: "If you're new to this, you should read this section"
+    TranslationText: "新手建议先阅读本节"
+
+  - key: original_buttons_0102
+    Text: "Info on establishing secure, untraceable connections"
+    TranslationText: "了解如何建立安全且无法被追踪的连接"
+
+  - key: original_buttons_0103
+    Text: "Info on how to maintain your Gateway computer"
+    TranslationText: "了解如何维护你的 Gateway 计算机"
+
+  - key: original_buttons_0104
+    Text: "Info on routing your call through multiple servers"
+    TranslationText: "了解如何通过多台服务器中转连接"
+
+  - key: original_buttons_0105
+    Text: "Info on the Active Traces that can be employed to track you"
+    TranslationText: "了解可能用于追踪你的主动追踪"
+
+  - key: original_buttons_0106
+    Text: "Info on the Passive Traces that can be employed to track you"
+    TranslationText: "了解可能用于追踪你的被动追踪"
+
+  - key: original_buttons_0107
+    Text: "Info on the physical specifications of a Gateway computer"
+    TranslationText: "了解 Gateway 计算机的硬件规格"
+
+  - key: original_buttons_0108
+    Text: "Info on the purpose of the Gateway"
+    TranslationText: "了解 Gateway 的用途"
+
+  - key: original_buttons_0109
+    Text: "Info on the usage of your Gateway computer"
+    TranslationText: "了解如何使用你的 Gateway 计算机"
+
+  - key: original_buttons_0110
+    Text: "Info on the various security systems in use"
+    TranslationText: "了解各种安全系统"
+
+  - key: original_buttons_0111
+    Text: "Info on ways to monitor traces on your connection"
+    TranslationText: "了解如何监控连接追踪"
+
+  - key: original_buttons_0112
+    Text: "Information on breaking the opening password"
+    TranslationText: "了解如何破解初始密码"
+
+  - key: original_buttons_0113
+    Text: "Information on covering your tracks"
+    TranslationText: "了解如何掩盖行动痕迹"
+
+  - key: original_buttons_0114
+    Text: "Information on getting new mission contracts"
+    TranslationText: "了解如何获得新任务"
+
+  - key: original_buttons_0115
+    Text: "Information on opening a connection to a target"
+    TranslationText: "了解如何连接目标计算机"
+
+  - key: original_buttons_0116
+    Text: "Information on stealing the files you need"
+    TranslationText: "了解如何窃取所需文件"
+
+  - key: original_buttons_0117
+    Text: "Information on the Elliptic Curve system"
+    TranslationText: "了解椭圆曲线系统"
+
+  - key: original_buttons_0118
+    Text: "Information on the Firewall security system"
+    TranslationText: "了解防火墙安全系统"
+
+  - key: original_buttons_0119
+    Text: "Information on the Monitor security system"
+    TranslationText: "了解监控安全系统"
+
+  - key: original_buttons_0120
+    Text: "Information on the Proxy security system"
+    TranslationText: "了解代理安全系统"
+
+  - key: original_buttons_0121
+    Text: "Information on the first software tools to buy"
+    TranslationText: "了解应该优先购买哪些软件工具"
+
+  - key: original_buttons_0122
+    Text: "Information on voice print security"
+    TranslationText: "了解声纹安全系统"
+
+  - key: original_buttons_0123
+    Text: "Introduction"
+    TranslationText: "简介"
+
+  - key: original_buttons_0124
+    Text: "Introduction to security systems"
+    TranslationText: "安全系统简介"
+
+  - key: original_buttons_0125
+    Text: "Introduction to the use of Gateway computers"
+    TranslationText: "Gateway 计算机使用入门"
+
+  - key: original_buttons_0126
+    Text: "Main Menu"
+    TranslationText: "主菜单"
+
+  - key: original_buttons_0127
+    Text: "Mission list"
+    TranslationText: "任务列表"
+
+  - key: original_buttons_0128
+    Text: "Missions"
+    TranslationText: "任务"
+
+  - key: original_buttons_0129
+    Text: "News Server"
+    TranslationText: "新闻服务器"
+
+  - key: original_buttons_0130
+    Text: "Passive Tips"
+    TranslationText: "被动提示"
+
+  - key: original_buttons_0131
+    Text: "Passive Traces"
+    TranslationText: "被动追踪"
+
+  - key: original_buttons_0132
+    Text: "Password Breaking"
+    TranslationText: "密码破解"
+
+  - key: original_buttons_0133
+    Text: "Physical specs"
+    TranslationText: "硬件规格"
+
+  - key: original_buttons_0134
+    Text: "Rankings"
+    TranslationText: "排行榜"
+
+  - key: original_buttons_0135
+    Text: "Read documents on a wide range of skills"
+    TranslationText: "阅读涵盖各类技能的文档"
+
+  - key: original_buttons_0136
+    Text: "Read the latest news"
+    TranslationText: "阅读最新新闻"
+
+  - key: original_buttons_0138
+    Text: "Return to Help Menu"
+    TranslationText: "返回帮助菜单"
+
+  - key: original_buttons_0139
+    Text: "Return to help menu"
+    TranslationText: "返回帮助菜单"
+
+  - key: original_buttons_0143
+    Text: "Return to the main menu"
+    TranslationText: "返回主菜单"
+
+  - key: original_buttons_0147
+    Text: "Secure Connections"
+    TranslationText: "安全连接"
+
+  - key: original_buttons_0148
+    Text: "Security Systems"
+    TranslationText: "安全系统"
+
+  - key: original_buttons_0149
+    Text: "Stealing"
+    TranslationText: "窃取"
+
+  - key: original_buttons_0150
+    Text: "The Connection"
+    TranslationText: "连接"
+
+  - key: original_buttons_0151
+    Text: "Trace tracking"
+    TranslationText: "追踪监控"
+
+  - key: original_buttons_0152
+    Text: "Upgrading your Gateway"
+    TranslationText: "升级你的 Gateway"
+
+  - key: original_buttons_0153
+    Text: "View a list of available missions"
+    TranslationText: "查看可用任务列表"
+
+  - key: original_buttons_0154
+    Text: "View the scores of the finest Uplink agents"
+    TranslationText: "查看顶尖 Uplink 黑客的分数"
+
+  - key: original_buttons_0155
+    Text: "Voice print ID Systems"
+    TranslationText: "声纹识别系统"
+
+  - key: original_buttons_0156
+    Text: "What this section is about"
+    TranslationText: "本节内容简介"
+
+  - key: original_buttons_0157
+    Text: "Why use Gateways"
+    TranslationText: "为什么要使用 Gateway"
+
+  - key: original_buttons_0158
+    Text: "the Firewall"
+    TranslationText: "防火墙"
+
+  - key: original_buttons_0159
+    Text: "the Monitor"
+    TranslationText: "监控"
+
+  - key: original_buttons_0160
+    Text: "the Proxy"
+    TranslationText: "代理"

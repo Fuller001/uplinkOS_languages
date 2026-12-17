@@ -12,7 +12,7 @@ entries:
 
   - key: original_texts_0003
     Text: "ARC Public Access Server"
-    TranslationText: "ARC 公共访问服务器"
+    TranslationText: "ARC Public Access Server"
 
   - key: original_texts_0004
     Text: "ATTENTION\n\nThis computer system has been seized\nby the United States Secret Service\nin the interests of National Security.\n\n\nYour IP has been logged."
@@ -24,7 +24,7 @@ entries:
 
   - key: original_texts_0006
     Text: "Advanced Microsystems Public Access Server"
-    TranslationText: "Advanced Microsystems 公共访问服务器"
+    TranslationText: "Advanced Microsystems Public Access Server"
 
   - key: original_texts_0007
     Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator."
@@ -132,11 +132,11 @@ entries:
 
   - key: original_texts_0033
     Text: "Arunmor Public Access Server"
-    TranslationText: "Arunmor 公共接入服务器"
+    TranslationText: "Arunmor Public Access Server"
 
   - key: original_texts_0034
     Text: "Assasination mission. The target is flying on a chartered flight. Agent has to hack into airport system and find out which flight the target is on. Then hack into air-traffic control and cause the plane to crash.\n\nPower grids. A terrorist group is planning to attack a bank, and will cut you in for 10 percent if you can cut the power to the bank vault at just the right moment.\n\nRemote control security drone. The agent takes control of a security drone, viewing the world through a black-and-white CCTV camera in the room.\n\nThe agent takes control of a government owned satellite weapon, and uses it to destroy a target."
-    TranslationText: "暗杀任务。目标正乘坐包机飞行。特工需要入侵机场系统，找出目标乘坐的航班。然后入侵空中交通管制系统，使飞机坠毁。\n\n电网。一个恐怖组织计划攻击银行，如果你能在关键时刻切断银行金库的电源，他们将分给你10%的收益。\n\n遥控安全无人机。特工控制一架安全无人机，通过房间内的黑白闭路电视摄像头观察世界。\n\n特工控制一颗政府拥有的卫星武器，并用它摧毁一个目标。"
+    TranslationText: "暗杀任务。目标正乘坐包机飞行。黑客需要入侵机场系统，找出目标乘坐的航班。然后入侵空中交通管制系统，使飞机坠毁。\n\n电网。一个恐怖组织计划攻击银行，如果你能在关键时刻切断银行金库的电源，他们将分给你10%的收益。\n\n遥控安全无人机。黑客控制一架安全无人机，通过房间内的黑白闭路电视摄像头观察世界。\n\n黑客控制一颗政府拥有的卫星武器，并用它摧毁一个目标。"
 
   - key: original_texts_0035
     Text: "At some point I would like one of our members to perform a postmortem on Uplink itself, and come up with a list of possible improvements.\n\n<todo>"
@@ -144,31 +144,31 @@ entries:
 
   - key: original_texts_0036
     Text: "Atlantic Inc Public Access Server"
-    TranslationText: "Atlantic Inc 公共接入服务器"
+    TranslationText: "Atlantic Inc Public Access Server"
 
   - key: original_texts_0037
     Text: "Bioware Tech Public Access Server"
-    TranslationText: "Bioware Tech 公共接入服务器"
+    TranslationText: "Bioware Tech Public Access Server"
 
   - key: original_texts_0038
     Text: "Bitwise Plc Public Access Server"
-    TranslationText: "Bitwise Plc 公共接入服务器"
+    TranslationText: "Bitwise Plc Public Access Server"
 
   - key: original_texts_0039
     Text: "CDU Systems Public Access Server"
-    TranslationText: "CDU Systems 公共接入服务器"
+    TranslationText: "CDU Systems Public Access Server"
 
   - key: original_texts_0040
     Text: "Compusoft Tech Public Access Server"
-    TranslationText: "Compusoft Tech 公共接入服务器"
+    TranslationText: "Compusoft Tech Public Access Server"
 
   - key: original_texts_0041
     Text: "Concerto Systems Public Access Server"
-    TranslationText: "Concerto Systems 公共访问服务器"
+    TranslationText: "Concerto Systems Public Access Server"
 
   - key: original_texts_0042
     Text: "Congratulations agent - your are now using your new gateway and your old one is already being dismantled.\n\nIf you view your hardware profile you should see the new gateway in place.\nIf you experience any problems with this new system, please get in contact with us at\nProblems@UplinkCorporation.net."
-    TranslationText: "恭喜，特工 - 你现在正在使用新的网关，旧的已经拆除。\n\n查看硬件配置，新网关应已就位。若遇到任何问题，请通过以下邮箱联系我们：Problems@UplinkCorporation.net。"
+    TranslationText: "恭喜，黑客 - 你现在正在使用新的网关，旧的已经拆除。\n\n查看硬件配置，新网关应已就位。若遇到任何问题，请通过以下邮箱联系我们：Problems@UplinkCorporation.net。"
 
   - key: original_texts_0043
     Text: "Connection terminated by Gateway"
@@ -180,7 +180,7 @@ entries:
 
   - key: original_texts_0045
     Text: "Creative Computers Public Access Server"
-    TranslationText: "Creative Computers 公共访问服务器"
+    TranslationText: "Creative Computers Public Access Server"
 
   - key: original_texts_0046
     Text: "Ctrl+O - Open the App Menu\nCtrl+E - Open the E-Mail Window\nCtrl+F - Open the Files Manager Window\nCtrl+L - Open the LAN View\nF1 - Go to this Help Directory\nF2 - Open the User Status Window\nF3 - Open the Gateway Status Window\nQ/W/E/R - Game Speed Paused/Normal/Fast/Very Fast\nAlt+L - Log Out\nAlt+Q - Quit Uplink OS\n\nYou can also assign Hotkeys to the Apps by hovering over one of them in the App Menu and pressing Ctrl and a number."
@@ -188,23 +188,23 @@ entries:
 
   - key: original_texts_0047
     Text: "Darwin Research Associates Public Access Server"
-    TranslationText: "Darwin Research Associates 公共访问服务器"
+    TranslationText: "Darwin Research Associates Public Access Server"
 
   - key: original_texts_0048
     Text: "Datalink Microsystems Public Access Server"
-    TranslationText: "Datalink Microsystems 公共访问服务器"
+    TranslationText: "Datalink Microsystems Public Access Server"
 
   - key: original_texts_0049
     Text: "Diagnostic Developments Public Access Server"
-    TranslationText: "Diagnostic Developments 公共访问服务器"
+    TranslationText: "Diagnostic Developments Public Access Server"
 
   - key: original_texts_0050
     Text: "Digi Corporation Public Access Server"
-    TranslationText: "Digi Corporation 公共访问服务器"
+    TranslationText: "Digi Corporation Public Access Server"
 
   - key: original_texts_0051
     Text: "Digital Technology Public Access Server"
-    TranslationText: "Digital Technology 公共访问服务器"
+    TranslationText: "Digital Technology Public Access Server"
 
   - key: original_texts_0052
     Text: "EXTERNAL ROUTER ACCESSED\n\nYou have accessed the Local Area Network of our company.\nThis system is not open to external connections from the Net.\n\nIf you reached this page in error, please disconnect now.\n\n\nYour IP has been logged.\nIf you continue to connect to this private network\nour system administrators will begin tracing you,\nwhich could result in legal action."
@@ -212,27 +212,27 @@ entries:
 
   - key: original_texts_0053
     Text: "Eclipse Labs Public Access Server"
-    TranslationText: "Eclipse Labs 公共访问服务器"
+    TranslationText: "Eclipse Labs Public Access Server"
 
   - key: original_texts_0054
     Text: "Electronica Networks Public Access Server"
-    TranslationText: "Electronica Networks 公共访问服务器"
+    TranslationText: "Electronica Networks Public Access Server"
 
   - key: original_texts_0055
     Text: "Enzyme Corporation Public Access Server"
-    TranslationText: "Enzyme Corporation 公共访问服务器"
+    TranslationText: "Enzyme Corporation Public Access Server"
 
   - key: original_texts_0056
     Text: "Expert Tech Public Access Server"
-    TranslationText: "Expert Tech 公共访问服务器"
+    TranslationText: "Expert Tech Public Access Server"
 
   - key: original_texts_0057
     Text: "Firstwave Technology Public Access Server"
-    TranslationText: "Firstwave Technology 公共访问服务器"
+    TranslationText: "Firstwave Technology Public Access Server"
 
   - key: original_texts_0058
     Text: "Focus Industries Public Access Server"
-    TranslationText: "Focus Industries 公共访问服务器"
+    TranslationText: "Focus Industries Public Access Server"
 
   - key: original_texts_0059
     Text: "Getting warmmmmm ;)\nWhat was the IP of Introversion Software again?"
@@ -240,15 +240,15 @@ entries:
 
   - key: original_texts_0060
     Text: "Gigabyte Labs Public Access Server"
-    TranslationText: "Gigabyte Labs 公共访问服务器"
+    TranslationText: "Gigabyte Labs Public Access Server"
 
   - key: original_texts_0061
     Text: "Government Public Access Server"
-    TranslationText: "政府公共访问服务器"
+    TranslationText: "Government Public Access Server"
 
   - key: original_texts_0062
     Text: "I-squared Systems Public Access Server"
-    TranslationText: "I-squared Systems 公共访问服务器"
+    TranslationText: "I-squared Systems Public Access Server"
 
   - key: original_texts_0063
     Text: "INTERNAL HUB ACCESSED\n\nHUB Internal Operating system Active\nIncoming connections Active\nOutgoing connections Active\n\nMaximum HUB bandwidth : 1000 Gq/s\nPeak latency : 10ms\nPacket collisions detected : None\n\nAll systems operational"
@@ -260,11 +260,11 @@ entries:
 
   - key: original_texts_0065
     Text: "Jupiter Industries Public Access Server"
-    TranslationText: "Jupiter Industries 公共访问服务器"
+    TranslationText: "Jupiter Industries Public Access Server"
 
   - key: original_texts_0066
     Text: "Keytron Microsystems Public Access Server"
-    TranslationText: "Keytron Microsystems 公共访问服务器"
+    TranslationText: "Keytron Microsystems Public Access Server"
 
   - key: original_texts_0067
     Text: "LAN DIAL-UP ACCESSED\n\nPhone charges incurred will be your own.\nOur company is not responsible for your misuse of this system.\nWelcome to our LAN.\nIf you are not an authorised user you must disconnect now or risk\nlegal action and jail time.\n\nThe local dial-up number is 00310-976421."
@@ -344,7 +344,7 @@ entries:
 
   - key: original_texts_0086
     Text: "Landmark Inc Public Access Server"
-    TranslationText: "Landmark Inc 公共访问服务器"
+    TranslationText: "Landmark Inc Public Access Server"
 
   - key: original_texts_0087
     Text: "MAIN SERVER ACCESSED\n\nExternal connection to Main Server granted.\nThis connection is being logged.\n\nIf you are not authorised to have access to this system\nthen you will be caught and prosecuted under the full force\nof the International Data Security Treaty, 2006."
@@ -352,15 +352,15 @@ entries:
 
   - key: original_texts_0088
     Text: "Micro Corporation Public Access Server"
-    TranslationText: "Micro Corporation 公共访问服务器"
+    TranslationText: "Micro Corporation Public Access Server"
 
   - key: original_texts_0089
     Text: "Moon Corp Public Access Server"
-    TranslationText: "Moon Corp 公共访问服务器"
+    TranslationText: "Moon Corp Public Access Server"
 
   - key: original_texts_0090
     Text: "Network Software Public Access Server"
-    TranslationText: "Network Software 公共访问服务器"
+    TranslationText: "Network Software Public Access Server"
 
   - key: original_texts_0091
     Text: "No external log-ins permitted.\nPlease leave now."
@@ -372,7 +372,7 @@ entries:
 
   - key: original_texts_0093
     Text: "Objective Corporation Public Access Server"
-    TranslationText: "Objective Corporation 公共访问服务器"
+    TranslationText: "Objective Corporation Public Access Server"
 
   - key: original_texts_0094
     Text: "Once connected to the Uplink Test Machine, you will see the main log in screen. Since you do not have security clearance to use this machine, you will need to hack through this screen. Passwords can be broken in one of two ways - either using a dictionary hacker (which tries every english word from a large dictionary) or a password cracker, which takes longer but can break non-english-word passwords.\n\nRun your Password Breaker and target the password box. It will take around 10 seconds to break this password (security is low) and they will begin tracing you immediately."
@@ -384,23 +384,23 @@ entries:
 
   - key: original_texts_0096
     Text: "One possible direction for Uplink to go is shown in the film Mission:Impossible, starring Tom Cruise when he was a much younger actor and long before his terrible accident.\n\nThis film came out in the late 20th century, but the basic idea was that a squad of real people would enter the target site (eg a bank, corporation HQ etc) and they would be assisted by a tech guy on the outside. The tech guy would be running Uplink2, and he would be able to see the agents moving around the target site. He would have voice control over his squad. He would need to open doors, block elevator shafts, override building security, distract guards etc.\n\nSuccess would attract agents with better skills who could rob more advanced buildings and sites. Failure would lead to the arrest of the Agents under the guys command."
-    TranslationText: "Uplink 的一个可能发展方向体现在电影《碟中谍》中，由汤姆·克鲁斯主演，那时他还年轻得多，远在他可怕的事故之前。\n\n这部电影上映于20世纪末，但其基本构想是一队真人进入目标地点（例如银行、公司总部等），由外部的一名技术员协助。技术员运行Uplink2，能够看到特工在目标地点移动。他可以通过语音控制小队。他需要开门、封锁电梯井、覆盖楼宇安保、分散警卫注意力等。\n\n成功会吸引技能更高的特工，从而抢劫更高级的建筑和地点。失败则会导致其指挥下的特工被捕。"
+    TranslationText: "Uplink 的一个可能发展方向体现在电影《碟中谍》中，由汤姆·克鲁斯主演，那时他还年轻得多，远在他可怕的事故之前。\n\n这部电影上映于20世纪末，但其基本构想是一队真人进入目标地点（例如银行、公司总部等），由外部的一名技术员协助。技术员运行Uplink2，能够看到黑客在目标地点移动。他可以通过语音控制小队。他需要开门、封锁电梯井、覆盖楼宇安保、分散警卫注意力等。\n\n成功会吸引技能更高的黑客，从而抢劫更高级的建筑和地点。失败则会导致其指挥下的黑客被捕。"
 
   - key: original_texts_0097
     Text: "Online Labs Public Access Server"
-    TranslationText: "Online Labs 公共访问服务器"
+    TranslationText: "Online Labs Public Access Server"
 
   - key: original_texts_0098
     Text: "Optical Industries Public Access Server"
-    TranslationText: "Optical Industries 公共访问服务器"
+    TranslationText: "Optical Industries Public Access Server"
 
   - key: original_texts_0099
     Text: "PDR-Net Networks Public Access Server"
-    TranslationText: "PDR-Net Networks 公共访问服务器"
+    TranslationText: "PDR-Net Networks Public Access Server"
 
   - key: original_texts_0100
     Text: "Primus Computers Public Access Server"
-    TranslationText: "Primus Computers 公共访问服务器"
+    TranslationText: "Primus Computers Public Access Server"
 
   - key: original_texts_0101
     Text: "Produced by INTROVERSION SOFTWARE\n\nChris 'Abandon' Delay\nMark 'Monkey' Morris\nTom 'Blissfully-ignorant' Arundel\n\nWITH HELP FROM\nJohn 'Rotton-smell' Knottenbelt'\nGareth 'D-V-D' Sidebottom'\n\nDEVELOPMENT TIME : 816 days\nSOURCE CODE SIZE : 93102 lines\n\nA-N-D  C-O-U-N-T-I-N-G"
@@ -408,11 +408,11 @@ entries:
 
   - key: original_texts_0102
     Text: "Protovision Public Access Server"
-    TranslationText: "Protovision 公共访问服务器"
+    TranslationText: "Protovision Public Access Server"
 
   - key: original_texts_0103
     Text: "Realware Associates Public Access Server"
-    TranslationText: "Realware Associates 公共访问服务器"
+    TranslationText: "Realware Associates Public Access Server"
 
   - key: original_texts_0104
     Text: "Removed for security purposes\neffective from 12-02-2026"
@@ -420,15 +420,15 @@ entries:
 
   - key: original_texts_0105
     Text: "Sample Company Public Access Server"
-    TranslationText: "Sample Company 公共访问服务器"
+    TranslationText: "Sample Company Public Access Server"
 
   - key: original_texts_0106
     Text: "SiliconValley Technology Public Access Server"
-    TranslationText: "SiliconValley Technology 公共访问服务器"
+    TranslationText: "SiliconValley Technology Public Access Server"
 
   - key: original_texts_0107
     Text: "Sync Plc Public Access Server"
-    TranslationText: "Sync Plc 公共访问服务器"
+    TranslationText: "Sync Plc Public Access Server"
 
   - key: original_texts_0108
     Text: "TERMINAL ACCESSED\n\nPassword verification will be required\nfor further systems access.  All activity through these\nterminals is logged and analysed on a daily basis.\n\nIf you are not a registered employee of this company\nthen you must disconnect now, or legal charges may be\nbrought against you."
@@ -468,7 +468,7 @@ entries:
 
   - key: original_texts_0117
     Text: "The founder of Introversion Software believes the definitive version of Uplink could only be achieved as an online massively-muliplayer universe. When a player launches Uplink2, it would connect to a global network of Uplink2 clients. Each agent would be able to attack other Agent computer systems and steal things from them. A number of 'core' systems would be run by Introversion Software, including most of the Government systems. Agents would need to work in teams to properly hack the well guarded systems.\n\nAgents would also need to defend their own systems from hackers. In effect, it would be similar in design to Napster - everyone can see everyone else on the Uplink Network.\n\nIt is not clear what the legal situation would be - could anyone actually be prosecuted under this system?"
-    TranslationText: "Introversion Software的创始人认为，Uplink的最终版本只能通过在线大型多人在线宇宙来实现。当玩家启动Uplink2时，它将连接到全球的Uplink2客户端网络。每个特工都可以攻击其他特工的计算机系统并窃取物品。一些'核心'系统将由Introversion Software运行，包括大部分政府系统。特工们需要团队合作才能成功入侵防护严密的系统。\n\n特工们还需要保护自己的系统免受黑客攻击。实际上，它在设计上类似于Napster——每个人都可以在Uplink网络上看到其他人。\n\n目前尚不清楚法律情况——在这种系统下是否真的有人会被起诉？"
+    TranslationText: "Introversion Software的创始人认为，Uplink的最终版本只能通过在线大型多人在线宇宙来实现。当玩家启动Uplink2时，它将连接到全球的Uplink2客户端网络。每个黑客都可以攻击其他黑客的计算机系统并窃取物品。一些'核心'系统将由Introversion Software运行，包括大部分政府系统。黑客们需要团队合作才能成功入侵防护严密的系统。\n\n黑客们还需要保护自己的系统免受黑客攻击。实际上，它在设计上类似于Napster——每个人都可以在Uplink网络上看到其他人。\n\n目前尚不清楚法律情况——在这种系统下是否真的有人会被起诉？"
 
   - key: original_texts_0118
     Text: "The transfer was completed successfully."
@@ -488,11 +488,11 @@ entries:
 
   - key: original_texts_0122
     Text: "This section of the help documents is designed to help new Uplink Agents with their first few hours online.\n\nWe will start with the Uplink Test Mission. You will notice this mission has already been given to you (it is given to all new agents) and you can read the details by clicking on its icon at the bottom right of the screen. This mission is the perfect opportunity to test yourself against real computer defenses, without risking jail time.\n\nWe will go over the basic equipment needed, how to do the mission, and how to aquire more missions afterwards."
-    TranslationText: "本帮助文档部分旨在帮助新Uplink特工在线的最初几个小时。\n\n我们从Uplink测试任务开始。您会注意到该任务已分配给您（所有新特工都会收到），您可以通过点击屏幕右下角的图标查看详细信息。这个任务是测试自己对抗真实计算机防御的绝佳机会，且没有入狱风险。\n\n我们将介绍所需的基本设备、如何执行任务以及之后如何获取更多任务。"
+    TranslationText: "本帮助文档部分旨在帮助新Uplink黑客在线的最初几个小时。\n\n我们从Uplink测试任务开始。您会注意到该任务已分配给您（所有新黑客都会收到），您可以通过点击屏幕右下角的图标查看详细信息。这个任务是测试自己对抗真实计算机防御的绝佳机会，且没有入狱风险。\n\n我们将介绍所需的基本设备、如何执行任务以及之后如何获取更多任务。"
 
   - key: original_texts_0123
     Text: "Unity Inc Public Access Server"
-    TranslationText: "Unity Inc公共访问服务器"
+    TranslationText: "Unity Inc Public Access Server"
 
   - key: original_texts_0124
     Text: "Welcome to the International Stock Market trading System.\nThis system is open to all, however you will need an access account if you wish to trade in shares.\n\nSelect 'new user' from the menu to create a new account.\nLog in as 'guest', password 'guest' to browse share prices.\nOtherwise, use your provided log in name and password."
@@ -500,7 +500,7 @@ entries:
 
   - key: original_texts_0125
     Text: "Welcome to the Uplink Public Access Server.\n\nUplink Corporation maintains the largest list of freelance agents in the world, and we have operated for the last decade with a flawless record of satisfied customers and successful agents. Our company acts as an anonymous job centre, bringing corporations together with agents who can work for them. Our company also provides rental of essential gateway computers to all agents, which allow unparalleled security in a high risk environment.\n\nYou are here because you wish to join this company."
-    TranslationText: "欢迎来到Uplink公共访问服务器。\n\nUplink公司拥有全球最大的自由特工列表，过去十年间，我们以零失误的记录服务客户，并帮助特工成功完成任务。我公司作为匿名工作中心，连接企业与可为其工作的特工。同时，我们为所有特工提供必要的网关计算机租赁服务，在高风险环境中提供无与伦比的安全性。\n\n您在此是因为希望加入本公司。"
+    TranslationText: "欢迎来到Uplink公共访问服务器。\n\nUplink公司拥有全球最大的自由黑客列表，过去十年间，我们以零失误的记录服务客户，并帮助黑客成功完成任务。我公司作为匿名工作中心，连接企业与可为其工作的黑客。同时，我们为所有黑客提供必要的网关计算机租赁服务，在高风险环境中提供无与伦比的安全性。\n\n您在此是因为希望加入本公司。"
 
   - key: original_texts_0126
     Text: "Welcome, employee\nAll design documents relating to the forthcoming Introversion title\ncodenamed 'Uplink2: TERMINAL' are to be copied to this site\nfor easy access by all employees.\n\nAll data on this site is strictly confidential."
@@ -512,7 +512,7 @@ entries:
 
   - key: original_texts_0128
     Text: "Worldwide Associates Public Access Server"
-    TranslationText: "Worldwide Associates 公共访问服务器"
+    TranslationText: "Worldwide Associates Public Access Server"
 
   - key: original_texts_0129
     Text: "Your account has been closed.\nClick OK to return to the main menu."
@@ -528,4 +528,4 @@ entries:
 
   - key: original_texts_0132
     Text: "Zion Computers Public Access Server"
-    TranslationText: "Zion Computers 公共访问服务器"
+    TranslationText: "Zion Computers Public Access Server"

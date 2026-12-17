@@ -16,7 +16,7 @@ entries:
     # Function: FUN_00531cc0 @ 0x531CC0
     # Source: world\\generator\\demoplotgenerator.cpp
     Text: "Thank you for replying Agent.\nWe have some work for you which you can get started on immediately.\nYour skills with the Academic Database will come in useful here.\n\nBreak into the International Social Security Database:\nTARGET COMPUTER DATA :\n   LOCATION: {arg1}{arg2}   IP      : {arg3}{arg4}{arg5}"
-    TranslationText: "感谢回复，特工。\n我们有一些工作可以立即开始。\n你在学术数据库方面的技能将派上用场。\n\n入侵国际社会保障数据库：\n目标计算机数据：\n   位置：{arg1}{arg2}\n   IP：{arg3}{arg4}{arg5}"
+    TranslationText: "感谢回复，黑客。\n我们有一些工作可以立即开始。\n你在学术数据库方面的技能将派上用场。\n\n入侵国际社会保障数据库：\n目标计算机数据：\n   位置：{arg1}{arg2}\n   IP：{arg3}{arg4}{arg5}"
     # Args:
     #   arg1: iVar3 + 0x14
     #   arg2: &DAT_0073ff84
@@ -28,7 +28,7 @@ entries:
     # Function: FUN_00531cc0 @ 0x531CC0
     # Source: world\\generator\\demoplotgenerator.cpp
     Text: "Below you will find the personal details of our target. We have selected this man from a large candidate list due to his suitability to our aims. We wish to make use of his identity for one of our own undercover agents, and in order for this to go ahead we first need to make some changes to his Social Security Record.\n\nYou can help us by making the necessary changes.  All we need you to do is to change his Social Security Number to {arg1}.  We will take care of the rest."
-    TranslationText: "以下是目标个人信息。我们从大量候选人中选中此人，因其适合我们的目标。我们希望利用他的身份为我们的卧底特工服务，为此需要先修改他的社会保障记录。\n\n你可以通过进行必要的修改来帮助我们。我们只需要你将他的社会保障号码改为{arg1}。其余由我们处理。"
+    TranslationText: "以下是目标个人信息。我们从大量候选人中选中此人，因其适合我们的目标。我们希望利用他的身份为我们的卧底人员服务，为此需要先修改他的社会保障记录。\n\n你可以通过进行必要的修改来帮助我们。我们只需要你将他的社会保障号码改为{arg1}。其余由我们处理。"
     # Args:
     #   arg1: iVar8
 
@@ -205,7 +205,7 @@ entries:
     # Function: FUN_005a3bf0 @ 0x5A3BF0
     # Source: world\\generator\\plotgenerator.cpp
     Text: "One of our sources within Andromeda Research Corporation has discovered that ARC are planning on launching Revelation from three primary systems. When the time is right, their Agents will enter these systems and begin running Revelation.\n\nWe already have two of the systems covered, but the third is wide open.  We need you to get inside that system, and install a Tracer program covertly which will send us routine updates, and will give us early warning when Revelation is launched.\n\nFirst, you'll need to download the program from our File Server.  Addresses and log-in details are shown below.\n\nSecond, break into the target system (ARC Internal Services) and compromise all their security systems.  This includes Proxies, Monitors, Firewalls etc.  You have to stop them from seeing what you are doing.\n\nCopy the Tracer into place, then drop into a console.  You can run the tracer from there.  Once it is running it will immediately start hiding itself. Check you can't see it from the File Server screen - this will ensure nobody else can see it.\n\nCover your tracks and get out.  Reply to this email when you are done.\n\nCodename: Tracer\n\nPayment will be {arg1}{arg2}Our FileServer: {arg3}{arg4}Target system: {arg5}{arg6}Target IP: {arg7}{arg8}"
-    TranslationText: "我们在Andromeda Research Corporation内部的一个线人发现，ARC正计划从三个主系统启动Revelation。时机成熟时，他们的特工会进入这些系统并开始运行Revelation。\n\n我们已经覆盖了其中两个系统，但第三个系统完全敞开。我们需要你进入那个系统，并秘密安装一个Tracer程序，它会定期向我们发送更新，并在Revelation启动时发出预警。\n\n首先，你需要从我们的文件服务器下载该程序。地址和登录详情如下所示。\n\n其次，入侵目标系统（ARC Internal Services）并攻破其所有安全系统，包括代理、监控、防火墙等。你必须阻止他们看到你的行动。\n\n将Tracer复制到位，然后进入控制台。你可以从那里运行追踪器。一旦运行，它会立即开始隐藏自己。检查你是否无法从文件服务器屏幕看到它——这将确保其他人也无法看到。\n\n清除痕迹并退出。完成后回复此邮件。\n\n代号：Tracer\n\n报酬为{arg1}{arg2}我们的文件服务器：{arg3}{arg4}目标系统：{arg5}{arg6}目标IP：{arg7}{arg8}"
+    TranslationText: "我们在Andromeda Research Corporation内部的一个线人发现，ARC正计划从三个主系统启动Revelation。时机成熟时，ARC 的行动人员将进入这些系统并启动 Revelation。\n\n我们已经覆盖了其中两个系统，但第三个系统完全敞开。我们需要你进入那个系统，并秘密安装一个Tracer程序，它会定期向我们发送更新，并在Revelation启动时发出预警。\n\n首先，你需要从我们的文件服务器下载该程序。地址和登录详情如下所示。\n\n其次，入侵目标系统（ARC Internal Services）并攻破其所有安全系统，包括代理、监控、防火墙等。你必须阻止他们看到你的行动。\n\n将Tracer复制到位，然后进入控制台。你可以从那里运行追踪器。一旦运行，它会立即开始隐藏自己。检查你是否无法从文件服务器屏幕看到它——这将确保其他人也无法看到。\n\n清除痕迹并退出。完成后回复此邮件。\n\n代号：Tracer\n\n报酬为{arg1}{arg2}我们的文件服务器：{arg3}{arg4}目标系统：{arg5}{arg6}目标IP：{arg7}{arg8}"
     # Args:
     #   arg1: 10000
     #   arg2: &DAT_007595ec
@@ -220,7 +220,7 @@ entries:
     # Function: FUN_005aa8e0 @ 0x5AA8E0
     # Source: world\\generator\\plotgenerator.cpp
     Text: "Agent {arg1}"
-    TranslationText: "特工 {arg1}"
+    TranslationText: "黑客 {arg1}"
     # Args:
     #   arg1: iVar7 + 0x264
 
@@ -241,7 +241,7 @@ entries:
     # Function: FUN_005328c0 @ 0x5328C0
     # Source: world\\generator\\demoplotgenerator.cpp
     Text: "An Uplink Agent going by the handle of {arg1} has been found dead in his house after an apparent suicide.\nPreliminary forensic analysis suggests he overdosed on sleeping pills.\n\nThe agent's real name is {arg2} and he had been working for the controversial Andromeda Research Corporation, otherwise known as ARC.  ARC have been in the news in previous months, responding to allegations that they have been developing some kind of weapon using the expertise of new and naive Uplink Agents.\nIn particular, they have been accused of targeting users of the Demo Uplink Client, who often have little understanding or knowledge of the companies involved.\n\nARC released a statement earlier today, stating 'He was the best programmer we had ever seen and was a lead player in the project.  For something like this happen is a tradgedy of the greatest order.  Our thoughts go out to this mans family and friends.'\n\nDue to the seriousness of these claims, Uplink Corporation has asked all agents not to accept work from ARC while this issue is resolved.{arg3}"
-    TranslationText: "一名代号为{arg1}的Uplink特工被发现死于家中，疑似自杀。\n初步法医分析表明他服用了过量安眠药。\n\n该特工的真实姓名为{arg2}，他一直在为备受争议的Andromeda Research Corporation（简称ARC）工作。ARC在过去几个月中频频出现在新闻中，回应有关他们利用新晋且天真的Uplink特工的专业知识开发某种武器的指控。\n特别是，他们被指控针对使用Demo Uplink Client的用户，这些用户通常对所涉及的公司知之甚少。\n\nARC今天早些时候发布了一份声明，称：“他是我们见过的最优秀的程序员，也是该项目的主要参与者。发生这样的事情是最大的悲剧。我们向此人的家人和朋友表示慰问。”\n\n鉴于这些指控的严重性，Uplink Corporation已要求所有特工在此问题解决之前不接受ARC的工作。{arg3}"
+    TranslationText: "一名代号为{arg1}的Uplink黑客被发现死于家中，疑似自杀。\n初步法医分析表明他服用了过量安眠药。\n\n该黑客的真实姓名为{arg2}，他一直在为备受争议的Andromeda Research Corporation（简称ARC）工作。ARC在过去几个月中频频出现在新闻中，回应有关他们利用新晋且天真的Uplink黑客的专业知识开发某种武器的指控。\n特别是，他们被指控针对使用Demo Uplink Client的用户，这些用户通常对所涉及的公司知之甚少。\n\nARC今天早些时候发布了一份声明，称：“他是我们见过的最优秀的程序员，也是该项目的主要参与者。发生这样的事情是最大的悲剧。我们向此人的家人和朋友表示慰问。”\n\n鉴于这些指控的严重性，Uplink Corporation已要求所有黑客在此问题解决之前不接受ARC的工作。{arg3}"
     # Args:
     #   arg1: iVar4
     #   arg2: in_ECX + 8
@@ -269,7 +269,7 @@ entries:
     # Function: FUN_005a9730 @ 0x5A9730
     # Source: world\\generator\\plotgenerator.cpp
     Text: "In a suprising development in the mystery of Andromeda Research Corporation (ARC), the number one rated Uplink Agent has come forward and tried to re-assure the community.\n\nThis comes two days after Agent {arg1} publicly expressed concern that ARC were hiring agents to work on some kind of weapon.\n\nThe Agent, known amoungst the hacker community as {arg2}, says in his statement that 'I have been working for ARC on a confidential project for the past two weeks.  The project is immensly ambitious in nature but is nothing to worry about.  ARC have been keeping the public in the dark to protect their trade secrets.  Uplink Agents should not be afraid of accepting jobs from this company.'\n'Some people have said they think ARC are building some kind of military weapon - I can say that I have had full access to the ARC Central Mainframe for the past week and there is nothing of the sort on the system.  What they are doing is being kept under wraps but it is definately not a weapon.'\n\nAgent {arg3} is a well respected hacker with years of experience and his comments will certainly re-assure the community.{arg4}"
-    TranslationText: "在仙女座研究公司（ARC）谜团的最新进展中，排名第一的Uplink特工出面试图安抚社区。\n\n这发生在特工{arg1}公开表达对ARC雇佣特工研发某种武器的担忧两天后。\n\n这位在黑客社区中被称为{arg2}的特工在声明中表示：“过去两周我一直在为ARC的一个机密项目工作。该项目规模宏大，但无需担忧。ARC一直对公众保密以保护其商业机密。Uplink特工不应害怕接受这家公司的工作。”\n“有人说他们认为ARC正在制造某种军事武器——我可以肯定地说，过去一周我拥有ARC中央主机的完全访问权限，系统上没有任何此类东西。他们正在做的事情被保密，但绝对不是武器。”\n\n特工{arg3}是一位经验丰富、备受尊敬的黑客，他的评论无疑将安抚社区。{arg4}"
+    TranslationText: "在仙女座研究公司（ARC）谜团的最新进展中，排名第一的Uplink黑客出面试图安抚社区。\n\n这发生在黑客{arg1}公开表达对ARC雇佣黑客研发某种武器的担忧两天后。\n\n这位在黑客社区中被称为{arg2}的黑客在声明中表示：“过去两周我一直在为ARC的一个机密项目工作。该项目规模宏大，但无需担忧。ARC一直对公众保密以保护其商业机密。Uplink黑客不应害怕接受这家公司的工作。”\n“有人说他们认为ARC正在制造某种军事武器——我可以肯定地说，过去一周我拥有ARC中央主机的完全访问权限，系统上没有任何此类东西。他们正在做的事情被保密，但绝对不是武器。”\n\n黑客{arg3}是一位经验丰富、备受尊敬的黑客，他的评论无疑将安抚社区。{arg4}"
     # Args:
     #   arg1: iVar6 + 0x264
     #   arg2: iVar5 + 0x264
@@ -299,7 +299,7 @@ entries:
     # Function: FUN_005a4e00 @ 0x5A4E00
     # Source: world\\generator\\plotgenerator.cpp
     Text: "We can see {arg1} Gigaquads of useful data which will help us perfect Faith.\nCongratulations on your success Agent {arg2}"
-    TranslationText: "我们看到了{arg1}吉夸德的有用数据，这将帮助我们完善Faith。\n祝贺你的成功，特工{arg2}"
+    TranslationText: "我们看到了{arg1}吉夸德的有用数据，这将帮助我们完善Faith。\n祝贺你的成功，黑客{arg2}"
     # Args:
     #   arg1: iVar2
     #   arg2: iVar3 + 0x264
@@ -308,7 +308,7 @@ entries:
     # Function: FUN_005e7580 @ 0x5E7580
     # Source: world\\generator\\worldgenerator.cpp
     Text: "Welcome to the Uplink Public Access Server.\n\nUplink Corporation maintains the largest list of freelance agents in the world, and we have operated for the last decade with a flawless record of satisfied customers and successful agents. Our company acts as an anonymous job centre, bringing corporations together with agents who can work for them. Our company also provides rental of essential gateway computers to all agents, which allow unparalleled security in a high risk environment.\n\nYou are here because you wish to join this company.{arg1}"
-    TranslationText: "欢迎来到Uplink公共访问服务器。\n\nUplink公司拥有世界上最大的自由职业特工数据库，过去十年我们以零失误的客户满意度和成功特工记录运营。我们公司充当匿名工作中心，将企业与能够为其工作的特工联系起来。我们还向所有特工提供必要的网关计算机租赁服务，在高风险环境中提供无与伦比的安全性。\n\n你来到这里是因为你想加入这家公司。{arg1}"
+    TranslationText: "欢迎来到Uplink公共访问服务器。\n\nUplink公司拥有世界上最大的自由黑客数据库，过去十年我们以零失误的客户满意度和成功黑客记录运营。我们公司充当匿名工作中心，将企业与能够为其工作的黑客联系起来。我们还向所有黑客提供必要的网关计算机租赁服务，在高风险环境中提供无与伦比的安全性。\n\n你来到这里是因为你想加入这家公司。{arg1}"
     # Args:
     #   arg1: 0
 
@@ -316,7 +316,7 @@ entries:
     # Function: FUN_005e7580 @ 0x5E7580
     # Source: world\\generator\\worldgenerator.cpp
     Text: "Your Uplink membership package includes : \n\n- A Gateway computer at a secure location. You will connect to this machine from your home computer when you are working for Uplink. You can have it upgraded at a later stage if necessary.\n\n- A low interest loan of {arg1} credits with Uplink International Bank, to get you started.\n\n- Access to our Bulletin Board system - the usual place for Uplink Agents to find work.\n\n- You will be officially rated as an Uplink Agent, and we will monitor your progress. As your rating increases you will find new avenues of work become available.{arg2}"
-    TranslationText: "你的Uplink会员套餐包括：\n\n- 一台位于安全地点的网关计算机。你在为Uplink工作时将从家用电脑连接到这台机器。如有必要，日后可进行升级。\n\n- 一笔来自Uplink国际银行的低息贷款，金额为{arg1}信用点，助你起步。\n\n- 访问我们的公告板系统——Uplink特工找工作的常用场所。\n\n- 你将正式被评定为Uplink特工，我们将监控你的进展。随着你的评级提高，你将发现新的工作机会出现。{arg2}"
+    TranslationText: "你的Uplink会员套餐包括：\n\n- 一台位于安全地点的网关计算机。你在为Uplink工作时将从家用电脑连接到这台机器。如有必要，日后可进行升级。\n\n- 一笔来自Uplink国际银行的低息贷款，金额为{arg1}信用点，助你起步。\n\n- 访问我们的公告板系统——Uplink黑客找工作的常用场所。\n\n- 你将正式被评定为Uplink黑客，我们将监控你的进展。随着你的评级提高，你将发现新的工作机会出现。{arg2}"
     # Args:
     #   arg1: 3000
     #   arg2: 0
@@ -334,7 +334,7 @@ entries:
     # Function: FUN_005a5310 @ 0x5A5310
     # Source: world\\generator\\plotgenerator.cpp
     Text: "Congratulations on your success Agent {arg1}"
-    TranslationText: "恭喜您成功，特工 {arg1}"
+    TranslationText: "恭喜您成功，黑客 {arg1}"
     # Args:
     #   arg1: iVar3 + 0x264
 
@@ -350,7 +350,7 @@ entries:
     # Function: FUN_005a9440 @ 0x5A9440
     # Source: world\\generator\\plotgenerator.cpp
     Text: "One of the top ranking Uplink Agents has broken the silence over the recent activity of ARC (Andromeda Research Corporation) and raised doubts over the morality of the work being done.\n\nThe announcement comes less than a month after ARC began recruiting all the top agents for work on some unspecified project.\n\nThe man in question, known as Agent {arg1}, is on one of the top ranked Agents in the world and is well respected throughout the hacker community.\n\nHe states that 'We don't know anything about this company ARC - some of the work that i've seen done for them is highly suspicious and could be used in a very destructive manner if properly exploited.  ARC are relying on the unofficial code of honour of Uplink Agents - that they won't discuss what they were working on.  Someone needs to come forward and explain what this company is up to.'\n\nOnce again, ARC refused to comment, but did say that a press release was imminent.{arg2}"
-    TranslationText: "一位顶级 Uplink 特工打破了关于 ARC（Andromeda Research Corporation）近期活动的沉默，并对正在进行的工作的道德性提出了质疑。\n\n这一声明是在 ARC 开始招募所有顶级特工从事某个未指定项目不到一个月后发布的。\n\n这位被称为特工 {arg1} 的人士是全球排名最高的特工之一，在黑客社区中备受尊敬。\n\n他表示'我们对 ARC 这家公司一无所知——我看到的为他们所做的一些工作非常可疑，如果被适当利用，可能会以极具破坏性的方式使用。ARC 依赖于 Uplink 特工的非官方荣誉准则——即他们不会讨论自己正在从事的工作。需要有人站出来解释这家公司到底在做什么。'\n\nARC 再次拒绝评论，但表示即将发布新闻稿。{arg2}"
+    TranslationText: "一位顶尖 Uplink 黑客打破了关于 ARC（Andromeda Research Corporation）近期活动的沉默，并对正在进行的工作的道德性提出了质疑。\n\n这一声明是在 ARC 开始招募所有顶尖黑客从事某个未指定项目不到一个月后发布的。\n\n这位被称为黑客 {arg1} 的人士是全球黑客排行榜前列，在黑客社区中备受尊敬。\n\n他表示'我们对 ARC 这家公司一无所知——我看到的为他们所做的一些工作非常可疑，如果被适当利用，可能会以极具破坏性的方式使用。ARC 依赖于 Uplink 黑客的不成文荣誉准则——即他们不会讨论自己正在从事的工作。需要有人站出来解释这家公司到底在做什么。'\n\nARC 再次拒绝评论，但表示即将发布新闻稿。{arg2}"
     # Args:
     #   arg1: iVar5 + 0x264
     #   arg2: 0
@@ -359,7 +359,7 @@ entries:
     # Function: FUN_005a9c90 @ 0x5A9C90
     # Source: world\\generator\\plotgenerator.cpp
     Text: "Agent {arg1} has been found dead in his house after an apparent suicide.\nPreliminary forensic analysis suggests he overdosed on sleeping pills.\n\nHe was at the top of the Agent leaderboard and made the news recently after commenting on the actions of Andromeda Research Corporation (ARC). He had been working for them on their latest product which is currently shrowded in mystery. This latest development will no doubt add to the mystery surrounding the project.\n\nARC released a statement earlier today, stating 'He was the best programmer we had ever seen and was a lead player in the project. For something like this to happen is a tradgedy of the greatest order. Our thoughts go out to this mans family and friends.'{arg2}"
-    TranslationText: "特工 {arg1} 被发现死于家中，疑似自杀。\n初步法医分析表明他服用了过量安眠药。\n\n他曾位居特工排行榜榜首，并在最近评论 Andromeda Research Corporation (ARC) 的行动后登上新闻。他一直在为他们最新的产品工作，该产品目前仍笼罩在神秘之中。这一最新进展无疑将增加围绕该项目的谜团。\n\nARC 今天早些时候发布了一份声明，称'他是我们见过的最优秀的程序员，也是该项目的主要参与者。发生这样的事情是最大的悲剧。我们向这位男子的家人和朋友表示慰问。'{arg2}"
+    TranslationText: "黑客 {arg1} 被发现死于家中，疑似自杀。\n初步法医分析表明他服用了过量安眠药。\n\n他曾位居黑客排行榜榜首，并在最近评论 Andromeda Research Corporation (ARC) 的行动后登上新闻。他一直在为他们最新的产品工作，该产品目前仍笼罩在神秘之中。这一最新进展无疑将增加围绕该项目的谜团。\n\nARC 今天早些时候发布了一份声明，称'他是我们见过的最优秀的程序员，也是该项目的主要参与者。发生这样的事情是最大的悲剧。我们向这位男子的家人和朋友表示慰问。'{arg2}"
     # Args:
     #   arg1: iVar4 + 0x264
     #   arg2: 0
@@ -396,6 +396,6 @@ entries:
     # Function: FUN_005aa2b0 @ 0x5AA2B0
     # Source: world\\generator\\plotgenerator.cpp
     Text: "[Autosend - 7 day delay expired]\n[Sent to ALL-AGENTS]\n\nAgents,\nIf you are reading this email then it means I am dead.  I have been working for Andromeda for the past month on a top secret project - and until yesterday I did not even know what exactly I was coding.\n\nThis story hit the news and I decided that I should try to find out what was happening with project Revelation - and yesterday I managed to gain access to their stand-alone server room and copy the files that we were working on.\n\nUnfortunately they saw what I was doing and I had to leave quick, and I haven't had time to analyse the project files yet.  If you read this then they have already caught me.\n\nARC cannot be trusted.  We must come together as a group and find out what they are up to before something terrible happens.  I don't know if it's already too late.{arg1}"
-    TranslationText: "[自动发送 - 7天延迟已过期]\n[发送至全体特工]\n\n特工们，\n如果你读到这封邮件，那就意味着我已经死了。过去一个月我一直在为Andromeda做一个绝密项目——直到昨天，我甚至不知道自己到底在编写什么代码。\n\n这件事上了新闻，我决定应该设法查明启示录项目的情况——昨天我成功进入了他们的独立服务器机房，复制了我们正在处理的文件。\n\n不幸的是，他们发现了我的行动，我不得不迅速离开，还没来得及分析项目文件。如果你读到这，说明他们已经抓住了我。\n\nARC不可信。我们必须团结起来，在可怕的事情发生之前查明他们的企图。我不知道是否已经太晚了。{arg1}"
+    TranslationText: "[自动发送 - 7天延迟已过期]\n[发送至全体黑客]\n\n黑客们，\n如果你读到这封邮件，那就意味着我已经死了。过去一个月我一直在为Andromeda做一个绝密项目——直到昨天，我甚至不知道自己到底在编写什么代码。\n\n这件事上了新闻，我决定应该设法查明启示录项目的情况——昨天我成功进入了他们的独立服务器机房，复制了我们正在处理的文件。\n\n不幸的是，他们发现了我的行动，我不得不迅速离开，还没来得及分析项目文件。如果你读到这，说明他们已经抓住了我。\n\nARC不可信。我们必须团结起来，在可怕的事情发生之前查明他们的企图。我不知道是否已经太晚了。{arg1}"
     # Args:
     #   arg1: 0

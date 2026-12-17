@@ -135,7 +135,7 @@ entries:
     # Function: FUN_005b1ba0 @ 0x5B1BA0
     # Source: world\\rating.cpp
     Text: "Congratulations Agent {arg1} - you have reached the next Uplink Rating.\n\nYour rating is now {arg2}{arg3}{arg4}"
-    TranslationText: "恭喜特工{arg1}——您已达到下一个Uplink评级。\n\n您当前的评级为{arg2}{arg3}{arg4}"
+    TranslationText: "恭喜黑客{arg1}——您已达到下一个Uplink评级。\n\n您当前的评级为{arg2}{arg3}{arg4}"
     # Args:
     #   arg1: pbVar7
     #   arg2: (&PTR_s_Unregistered_00758978)[iVar9 * 2]
@@ -146,7 +146,7 @@ entries:
     # Function: FUN_005b1ba0 @ 0x5B1BA0
     # Source: world\\rating.cpp
     Text: "This is a warning Agent {arg1} - your performance recently has been unsatisfactory.\nAs such we have been forced to review your case, and have decided to decrease your Uplink rating.\n\nYour rating is now {arg2}.We hope this is sufficient punishment to make our point clear.\nUplink Corporation will not tolerate failure.{arg3}"
-    TranslationText: "这是对特工{arg1}的警告——您近期的表现不尽如人意。\n因此，我们不得不重新评估您的情况，并决定降低您的Uplink评级。\n\n您当前的评级为{arg2}。我们希望这一惩罚足以表明我们的立场。\nUplink Corporation不会容忍失败。{arg3}"
+    TranslationText: "这是对黑客{arg1}的警告——您近期的表现不尽如人意。\n因此，我们不得不重新评估您的情况，并决定降低您的Uplink评级。\n\n您当前的评级为{arg2}。我们希望这一惩罚足以表明我们的立场。\nUplink Corporation不会容忍失败。{arg3}"
     # Args:
     #   arg1: pbVar7
     #   arg2: (&PTR_s_Unregistered_00758978)[iVar9 * 2]
@@ -156,7 +156,7 @@ entries:
     # Function: FUN_005bd920 @ 0x5BD920
     # Source: game\\scriptlibrary.cpp
     Text: "We have recently heard a rumour going around that says the complete Uplink Agent List was stolen from their very own Internal Services System, and that this list includes a mapping of agent Handles to real-world name. If true, this data would be of extreme interest to us and our operations.\n\nWe have also heard a rumour, totally unsubstantiated of course, that you might be the Agent who stole the data. Certainly there are only a handful of agents capable, and you are indeed one.\n\nWe have set up a file Server at the address below, and supplied you with a login.  If the rumour is true, we will be willing to pay you {arg1} for all of the data files and the Agent List program. Payment will be up to the amount specified - if we don't receive all of the data we will reduce payment accordingly.\n\nIf we have made a mistake and you are not the person with whom we should be talking, then we apologise. Your ratings will not change if you choose to abandon this mission - it is totally optional."
-    TranslationText: "我们最近听到一个传言，称完整的Uplink特工名单已从其内部服务系统中被盗，且该名单包含特工代号与真实姓名的映射。如果属实，这些数据对我们及我们的行动将极具价值。\n\n我们还听到一个完全未经证实的传言，称您可能就是窃取数据的特工。当然，有能力做到的特工屈指可数，而您正是其中之一。\n\n我们在以下地址设置了一个文件服务器，并为您提供了登录信息。如果传言属实，我们愿意支付{arg1}以获取所有数据文件和特工名单程序。付款金额将按指定数额——如果我们未收到全部数据，将相应减少付款。\n\n如果我们搞错了，您并非我们应该联系的人，那么我们深表歉意。如果您选择放弃此任务，您的评级不会改变——这完全是可选的。"
+    TranslationText: "我们最近听到一个传言，称完整的Uplink黑客名单已从其内部服务系统中被盗，且该名单包含黑客代号与真实姓名的映射。如果属实，这些数据对我们及我们的行动将极具价值。\n\n我们还听到一个完全未经证实的传言，称您可能就是窃取数据的黑客。当然，有能力做到的黑客屈指可数，而您正是其中之一。\n\n我们在以下地址设置了一个文件服务器，并为您提供了登录信息。如果传言属实，我们愿意支付{arg1}以获取所有数据文件和黑客名单程序。付款金额将按指定数额——如果我们未收到全部数据，将相应减少付款。\n\n如果我们搞错了，您并非我们应该联系的人，那么我们深表歉意。如果您选择放弃此任务，您的评级不会改变——这完全是可选的。"
     # Args:
     #   arg1: 50000
 
@@ -282,7 +282,7 @@ entries:
     # Function: FUN_005a6d70 @ 0x5A6D70
     # Source: 
     Text: "Agent,\nIf you are reading this email then it means your gateway got corrupted beyond any chances of recovery.\n\nYou'll be forced to start under a new agent if you want to continue to work for us.\nIf you do decide to continue under this agent, it will be impossible for you to complete the great challenges that were awaiting you.\n\n\n\n\n\n\n*** Technical info : This is normally appenning when playing with an old agent in a new version of Uplink.\nThe storyline won't work with this agent.\n\nLocation  :\n{arg1}{arg2}Line      : {arg3}{arg4}{arg5}"
-    TranslationText: "特工，\n如果您正在阅读这封邮件，说明您的网关已损坏到无法恢复。\n\n如果您想继续为我们工作，您将被迫以新特工身份重新开始。\n如果您决定继续使用此特工，您将无法完成等待您的伟大挑战。\n\n*** 技术信息：这通常发生在使用旧特工运行新版本Uplink时。\n此特工无法进行剧情线。\n   位置：\n{arg1}{arg2}行：{arg3}{arg4}{arg5}"
+    TranslationText: "黑客，\n如果您正在阅读这封邮件，说明您的网关已损坏到无法恢复。\n\n如果您想继续为我们工作，您将被迫以新的黑客身份重新开始。\n如果您决定继续使用当前存档，您将无法完成等待您的伟大挑战。\n\n*** 技术信息：这通常发生在使用旧存档运行新版本Uplink时。\n此存档无法继续推进剧情。\n   位置：\n{arg1}{arg2}行：{arg3}{arg4}{arg5}"
     # Args:
     #   arg1: param_1
     #   arg2: &DAT_0073ff84
@@ -294,7 +294,7 @@ entries:
     # Function: FUN_005ab080 @ 0x5AB080
     # Source: 
     Text: "Agent {arg1}"
-    TranslationText: "特工 {arg1}"
+    TranslationText: "黑客 {arg1}"
     # Args:
     #   arg1: iVar3 + 0x264
 
@@ -322,7 +322,7 @@ entries:
     # Function: FUN_005a2890 @ 0x5A2890
     # Source: 
     Text: "In your email inbox you will see two emails from us - one containing the final version of the Revelation virus, and the other containing a tracker which will list the systems currently infected.\n\nThis is your green light agent {arg1}"
-    TranslationText: "在你的收件箱中会看到我们发来的两封邮件——一封包含最终版本的Revelation病毒，另一封包含一个追踪器，用于列出当前被感染的系统。\n\n这是你的绿灯，特工{arg1}"
+    TranslationText: "在你的收件箱中会看到我们发来的两封邮件——一封包含最终版本的Revelation病毒，另一封包含一个追踪器，用于列出当前被感染的系统。\n\n这是你的绿灯，黑客{arg1}"
     # Args:
     #   arg1: iVar4 + 0x264
 
