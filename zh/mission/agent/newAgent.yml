@@ -1,0 +1,22 @@
+entries:
+  - key: From
+    From: "Secure connections"
+    TranslationFrom: "安全连接"
+
+  - key: Subject
+    Subject: "Welcome to Uplink"
+    TranslationSubject: "欢迎来到Uplink"
+
+  - key: NewAgent
+    Body: |
+      Your details have been entered into our account. Congratulations, you are now an officially rated Uplink Agent.
+      We recommend you complete the Uplink Test mission before attempting any real work.
+      Your first stopping off point should be the Uplink Internal Services System. Once there, log in and click on 'Help', followed by 'Getting started'. You can also go there, at any time, by pressing 'F1' on your keyboard.
+
+      Good luck.
+    TranslationBody: |
+      你的信息已录入我们的账户，恭喜你正式成为Uplink黑客。建议你先完成Uplink测试任务再尝试正式工作。请联系我们领队，她会告诉你更多。首站建议访问Uplink Internal Services system登录点击“帮助”并阅读“入门指南”。
+
+      是的这是一份礼物。你也可以随时按下键盘上的“F1”前往。
+
+      祝你好运。

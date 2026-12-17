@@ -1,0 +1,20 @@
+entries:
+  - key: HelpMenu
+    Menu: "Help"
+    TranslationMenu: "帮助"
+    MenuTip: "Read documents on a wide range of skills"
+    TranslationMenuTip: "阅读各类技能相关文档"
+    MenuBack: "Help Menu"
+    TranslationMenuBack: "帮助菜单"
+    MenuBackTip: "Return to help menu"
+    TranslationMenuBackTip: "返回帮助菜单"
+    Subtitle: "Help/"
+    TranslationSubtitle: "帮助/"
+    MenuTitle: "Uplink Help"
+    TranslationMenuTitle: "猴子也能懂的Uplink指南"
+
+  - key: Main Menu
+    Menu: "Main Menu"
+    TranslationMenu: "主菜单"
+    MenuTip: "Return to the main menu"
+    TranslationMenuTip: "返回主菜单"

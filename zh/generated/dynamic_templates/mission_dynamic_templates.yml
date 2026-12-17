@@ -1,0 +1,519 @@
+# Generated from UplinkOS.exe string concatenation sites.
+# Fill TranslationText/TranslationBody and keep {argN} placeholders.
+entries:
+  - key: mission_dyn_0001
+    # Function: FUN_00582860 @ 0x582860
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "Payment for this job is {arg1} credits.\nThis job has been assigned an Uplink difficulty of {arg2}{arg3}An UplinkRating of {arg4}"
+    TranslationBody: "此任务的报酬为{arg1}信用点。\n该任务被分配了Uplink难度{arg2}{arg3}Uplink评级为{arg4}"
+    # Args:
+    #   arg1: local_310
+    #   arg2: local_304
+    #   arg3: &DAT_00753b5c
+    #   arg4: uVar7
+
+  - key: mission_dyn_0002
+    # Function: FUN_00582860 @ 0x582860
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "Break into the following well known financial institute:\nTARGET COMPUTER DATA :\n   LOCATION: {arg1}{arg2}   IP      : {arg3}{arg4}{arg5}"
+    TranslationBody: "入侵以下知名金融机构：\n目标计算机数据：\n   位置：{arg1}{arg2}\n   IP：{arg3}{arg4}{arg5}"
+    # Args:
+    #   arg1: param_2 + 5
+    #   arg2: &DAT_0073ff84
+    #   arg3: param_2 + 0x25
+    #   arg4: &DAT_0073ff84
+    #   arg5: &DAT_007595ec
+
+  - key: mission_dyn_0003
+    # Function: FUN_00582860 @ 0x582860
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "{arg1}{arg2}NAME : {arg3}{arg4}ACCNO: {arg5}{arg6}"
+    TranslationBody: "{arg1}{arg2}\n   姓名：{arg3}{arg4}\n   账号：{arg5}{arg6}"
+    # Args:
+    #   arg1: pcVar13
+    #   arg2: pcVar14
+    #   arg3: _Source
+    #   arg4: &DAT_0073ff84
+    #   arg5: uVar7
+    #   arg6: &DAT_0073ff84
+
+  - key: mission_dyn_0004
+    # Function: FUN_00582860 @ 0x582860
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "This individual is the subject of an internal investigation into corruption:\nNAME : {arg1}{arg2}ACCNO: {arg3}{arg4}{arg5}Trace this account and find the name of the receiver of this money."
+    TranslationBody: "此人是内部腐败调查的对象：\n   姓名：{arg1}{arg2}\n   账号：{arg3}{arg4}{arg5}追踪此账户，找出这笔钱的接收者姓名。"
+    # Args:
+    #   arg1: _Source
+    #   arg2: &DAT_0073ff84
+    #   arg3: uVar7
+    #   arg4: &DAT_0073ff84
+    #   arg5: pcVar13
+
+  - key: mission_dyn_0005
+    # Function: FUN_00582860 @ 0x582860
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "Send a notice of completion to\n{arg1}{arg2}{arg3}{arg4}{arg5}"
+    TranslationBody: "发送完成通知至\n{arg1}{arg2}{arg3}{arg4}{arg5}"
+    # Args:
+    #   arg1: local_1f4
+    #   arg2: &DAT_0073ff84
+    #   arg3: &DAT_0073ff84
+    #   arg4: &DAT_00759918
+    #   arg5: 0
+
+  - key: mission_dyn_0006
+    # Function: FUN_0057fcb0 @ 0x57FCB0
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "Break into the Global Criminal Database:\nTARGET COMPUTER DATA :\n   LOCATION: {arg1}{arg2}   IP      : {arg3}{arg4}{arg5}"
+    TranslationBody: "入侵全球犯罪数据库：\n目标计算机数据：\n   位置：{arg1}{arg2}\n   IP：{arg3}{arg4}{arg5}"
+    # Args:
+    #   arg1: iVar4 + 0x14
+    #   arg2: &DAT_0073ff84
+    #   arg3: local_2f0
+    #   arg4: &DAT_0073ff84
+    #   arg5: &DAT_007595ec
+
+  - key: mission_dyn_0007
+    # Function: FUN_0057fcb0 @ 0x57FCB0
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "We need {arg1} discredited so that any {arg2}{arg3}Robbery."
+    TranslationBody: "我们需要让{arg1}名誉扫地，以便任何{arg2}{arg3}抢劫。"
+    # Args:
+    #   arg1: pbVar6
+    #   arg2: pcVar15
+    #   arg3: pcVar13
+
+  - key: mission_dyn_0008
+    # Function: FUN_0057fcb0 @ 0x57FCB0
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "We have suspected that {arg1} was guilty of hacking one of our systems for some time now, but have been unable to aquire sufficient proof.\n{arg2}{arg3}{arg4}High Tech Fraud."
+    TranslationBody: "我们怀疑{arg1}长期入侵我们的系统，但一直无法获得足够证据。\n{arg2}{arg3}{arg4}高科技欺诈。"
+    # Args:
+    #   arg1: pbVar6
+    #   arg2: pcVar15
+    #   arg3: pcVar13
+    #   arg4: pcVar14
+
+  - key: mission_dyn_0009
+    # Function: FUN_0057fcb0 @ 0x57FCB0
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "One of our friends in the industry is having some trouble {arg1}{arg2}{arg3}Target individual : {arg4}"
+    TranslationBody: "我们的一位业内朋友遇到了一些麻烦{arg1}{arg2}{arg3}\n目标个人：\n{arg4}"
+    # Args:
+    #   arg1: pcVar15
+    #   arg2: pcVar13
+    #   arg3: &DAT_007595ec
+    #   arg4: pbVar6
+
+  - key: mission_dyn_0010
+    # Function: FUN_0057eb70 @ 0x57EB70
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "Gain access to the International Academic Database:\nTARGET COMPUTER DATA :\n   LOCATION: {arg1}{arg2}   IP      : {arg3}{arg4}{arg5}"
+    TranslationBody: "获取国际学术数据库的访问权限：\n目标计算机数据：\n   位置：{arg1}{arg2}\n   IP：{arg3}{arg4}{arg5}"
+    # Args:
+    #   arg1: iVar4 + 0x14
+    #   arg2: &DAT_0073ff84
+    #   arg3: pcVar16
+    #   arg4: &DAT_0073ff84
+    #   arg5: &DAT_007595ec
+
+  - key: mission_dyn_0011
+    # Function: FUN_0057eb70 @ 0x57EB70
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "Provide this person with the following University Degree:\nUNIVERSITY DEGREE :\n   SUBJECT : {arg1}{arg2}   CLASS   : {arg3}{arg4}"
+    TranslationBody: "向此人提供以下大学学位：\n大学学位：\n   科目：{arg1}{arg2}   等级：{arg3}{arg4}"
+    # Args:
+    #   arg1: local_34
+    #   arg2: &DAT_0073ff84
+    #   arg3: 1
+    #   arg4: &DAT_0073ff84
+
+  - key: mission_dyn_0012
+    # Function: FUN_0057eb70 @ 0x57EB70
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "This individual urgently requires a \n{arg1}{arg2}{arg3}"
+    TranslationBody: "此人急需\n{arg1}{arg2}{arg3}"
+    # Args:
+    #   arg1: &DAT_00745780
+    #   arg2: local_74
+    #   arg3: pcVar9
+
+  - key: mission_dyn_0013
+    # Function: FUN_0057eb70 @ 0x57EB70
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "TARGET INDIVIDUAL :\n   NAME    : {arg1}{arg2}{arg3}Send a notice of completion to\n{arg4}{arg5}{arg6}{arg7}{arg8}"
+    TranslationBody: "目标个人：\n   姓名：{arg1}{arg2}{arg3}发送完成通知至\n{arg4}{arg5}{arg6}{arg7}{arg8}"
+    # Args:
+    #   arg1: pcVar9
+    #   arg2: &DAT_0073ff84
+    #   arg3: &DAT_007595ec
+    #   arg4: local_30c
+    #   arg5: &DAT_0073ff84
+    #   arg6: &DAT_0073ff84
+    #   arg7: &DAT_00759918
+    #   arg8: 0
+
+  - key: mission_dyn_0014
+    # Function: FUN_0057e000 @ 0x57E000
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "Break into the following well known financial institute:\nTARGET COMPUTER DATA :\n   LOCATION: {arg1}{arg2}   IP      : {arg3}{arg4}{arg5}Gain access to account number {arg6}{arg7}which is in the name of {arg8}{arg9}Transfer {arg10} credits to the following account:\n   LOCATION: {arg11}{arg12}   IP      : {arg13}{arg14}   ACCNO   : {arg15}{arg16}{arg17}Send a notice of completion to\n{arg18}{arg19}{arg20}{arg21}{arg22}"
+    TranslationBody: "入侵以下知名金融机构：\n目标计算机数据：\n   位置：{arg1}{arg2}\n   IP：{arg3}{arg4}{arg5}\n获取账号{arg6}{arg7}的访问权限，该账号户名为{arg8}{arg9}将{arg10}信用点转账至以下账户：\n   位置：{arg11}{arg12}\n   IP：{arg13}{arg14}\n   账号：{arg15}{arg16}{arg17}\n发送完成通知至\n{arg18}{arg19}{arg20}{arg21}{arg22}"
+    # Args:
+    #   arg1: _Source
+    #   arg2: &DAT_0073ff84
+    #   arg3: local_248
+    #   arg4: &DAT_0073ff84
+    #   arg5: &DAT_007595ec
+    #   arg6: uVar9
+    #   arg7: &DAT_00759c38
+    #   arg8: iVar3 + 4
+    #   arg9: &DAT_00753b5c
+    #   arg10: local_24c
+    #   arg11: local_254 + 5
+    #   arg12: &DAT_0073ff84
+    #   arg13: local_260
+    #   arg14: &DAT_0073ff84
+    #   arg15: uVar7
+    #   arg16: &DAT_0073ff84
+    #   arg17: &DAT_007595ec
+    #   arg18: local_144
+    #   arg19: &DAT_0073ff84
+    #   arg20: &DAT_0073ff84
+    #   arg21: &DAT_00759918
+    #   arg22: 0
+
+  - key: mission_dyn_0015
+    # Function: FUN_005853d0 @ 0x5853D0
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "Our establishment is very anxious to find out more about the inner workings of one of our rivals, and we have determined after several weeks of investigation that their primary corporate database is stored at the location shown below.  We want you to enter this system and steal all of the data files, uploaded on {arg1}"
+    TranslationBody: "我们机构非常渴望了解一家竞争对手的内部运作，经过数周调查，我们确定其主要公司数据库存储于下方所示位置。我们希望您进入该系统并窃取所有数据文件，上传至{arg1}"
+    # Args:
+    #   arg1: uVar5
+
+  - key: mission_dyn_0016
+    # Function: FUN_005853d0 @ 0x5853D0
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "Target computer : {arg1}{arg2}IP : {arg3}{arg4}Once complete, dump the files you have to this computer:\n{arg5}{arg6}IP : {arg7}{arg8}USERNAME : {arg9}{arg10}PASSWORD : {arg11}{arg12}{arg13}{arg14}"
+    TranslationBody: "目标计算机：\n{arg1}{arg2}\n   IP：{arg3}{arg4}完成后，将文件转储至以下计算机：\n{arg5}{arg6}\n   IP：{arg7}{arg8}\n   用户名：{arg9}{arg10}\n   密码：{arg11}{arg12}{arg13}{arg14}"
+    # Args:
+    #   arg1: pcVar7
+    #   arg2: &DAT_0073ff84
+    #   arg3: pcVar8
+    #   arg4: &DAT_007595ec
+    #   arg5: local_344 + 0x14
+    #   arg6: &DAT_0073ff84
+    #   arg7: _Source
+    #   arg8: &DAT_007595ec
+    #   arg9: local_38
+    #   arg10: &DAT_0073ff84
+    #   arg11: local_358
+    #   arg12: &DAT_007595ec
+    #   arg13: &DAT_00759918
+    #   arg14: 0
+
+  - key: mission_dyn_0017
+    # Function: FUN_00587540 @ 0x587540
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "One of our bank accounts was recently hacked, and funds were transfered to an unknown account. Use any methods necessary to trace this hacker.\nOur compromised account is at:\n{arg1}{arg2} IP    : {arg3}{arg4} ACCNO : {arg5}{arg6}The access code to the hacked account is {arg7}{arg8}(The username is the account number)\nThe amount transfered was {arg9} credits.\nThis occured around {arg10}"
+    TranslationBody: "我们的一家银行账户最近被黑，资金被转至未知账户。使用任何必要方法追踪此黑客。\n我们被入侵的账户位于：\n{arg1}{arg2}\n   IP：{arg3}{arg4}\n   账号：{arg5}{arg6}被黑账户的访问代码为{arg7}{arg8}（用户名为账号）\n转账金额为{arg9}信用点。\n此事发生在{arg10}左右"
+    # Args:
+    #   arg1: local_21c + 0x14
+    #   arg2: &DAT_0073ff84
+    #   arg3: local_21c + 0x94
+    #   arg4: &DAT_0073ff84
+    #   arg5: uVar5
+    #   arg6: &DAT_0073ff84
+    #   arg7: iVar8
+    #   arg8: &DAT_0073ff84
+    #   arg9: local_228
+    #   arg10: uVar6
+
+  - key: mission_dyn_0018
+    # Function: FUN_00586390 @ 0x586390
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "Payment for this job is {arg1} credits.\nYou will require {arg2} GQs of storage space.\nThis job has been assigned an Uplink difficulty of {arg3}{arg4}An UplinkRating of {arg5}"
+    TranslationBody: "此任务报酬为{arg1}信用点。\n您需要{arg2} GQ的存储空间。\n此任务的Uplink难度为{arg3}{arg4}Uplink评级为{arg5}"
+    # Args:
+    #   arg1: local_130
+    #   arg2: iVar8
+    #   arg3: local_134
+    #   arg4: &DAT_00753b5c
+    #   arg5: uVar7
+
+  - key: mission_dyn_0019
+    # Function: FUN_00586390 @ 0x586390
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "Thank you for working for {arg1}{arg2}{arg3}TARGET COMPUTER DATA:\n   LOCATION: {arg4}{arg5}   IP      : {arg6}{arg7}   FILENAME: {arg8}{arg9}   FILESIZE: {arg10} GigaQuads\n{arg11}"
+    TranslationBody: "感谢您为{arg1}{arg2}{arg3}工作。\n目标计算机数据：\n   位置：{arg4}{arg5}\n   IP：{arg6}{arg7}\n   文件名：{arg8}{arg9}\n   文件大小：{arg10} GigaQuads\n{arg11}"
+    # Args:
+    #   arg1: pbVar9
+    #   arg2: &DAT_00753b5c
+    #   arg3: &DAT_0073ff84
+    #   arg4: local_128
+    #   arg5: &DAT_0073ff84
+    #   arg6: local_118
+    #   arg7: &DAT_0073ff84
+    #   arg8: local_120
+    #   arg9: &DAT_0073ff84
+    #   arg10: iVar6
+    #   arg11: &DAT_0073ff84
+
+  - key: mission_dyn_0020
+    # Function: FUN_00586390 @ 0x586390
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "Return the file via email to\n{arg1}{arg2}{arg3}{arg4}{arg5}"
+    TranslationBody: "将文件通过电子邮件发送至\n{arg1}{arg2}{arg3}{arg4}{arg5}"
+    # Args:
+    #   arg1: local_114
+    #   arg2: &DAT_0073ff84
+    #   arg3: &DAT_0073ff84
+    #   arg4: &DAT_00759918
+    #   arg5: 0
+
+  - key: mission_dyn_0021
+    # Function: FUN_00583510 @ 0x583510
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "{arg1}{arg2}\nIP: {arg3}{arg4}"
+    TranslationBody: "{arg1}{arg2}\nIP：{arg3}{arg4}"
+    # Args:
+    #   arg1: pcVar9
+    #   arg2: local_1e8 + 0x14
+    #   arg3: pcVar7
+    #   arg4: &DAT_0073ff84
+
+  - key: mission_dyn_0022
+    # Function: FUN_00583510 @ 0x583510
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "{arg1}Target individual :\n{arg2}{arg3}{arg4}{arg5}{arg6}{arg7}{arg8}{arg9} and we will transfer the payment.\n{arg10}Good luck.\n{arg11}"
+    TranslationBody: "{arg1}\n目标个人：\n{arg2}{arg3}{arg4}{arg5}{arg6}{arg7}{arg8}{arg9}，我们将转账付款。\n{arg10}祝好运。\n{arg11}"
+    # Args:
+    #   arg1: &DAT_0073ff84
+    #   arg2: pcVar9
+    #   arg3: &DAT_0073ff84
+    #   arg4: pcVar7
+    #   arg5: local_1dc
+    #   arg6: &DAT_007595ec
+    #   arg7: pcVar11
+    #   arg8: &DAT_00767720
+    #   arg9: local_194
+    #   arg10: pcVar12
+    #   arg11: 0
+
+  - key: mission_dyn_0023
+    # Function: FUN_00581fa0 @ 0x581FA0
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "Thank you for working for {arg1}{arg2}{arg3}TARGET COMPUTER DATA :\n   LOCATION: {arg4}{arg5}   IP      : {arg6}{arg7}   FILENAME: {arg8}{arg9}   FILESIZE: {arg10} GigaQuads\n{arg11}Destroy this data and all backups.\nSend a notice of completion to\n{arg12}{arg13}{arg14}{arg15}{arg16}"
+    TranslationBody: "感谢您为{arg1}{arg2}{arg3}工作。\n目标计算机数据：\n   位置：{arg4}{arg5}\n   IP：{arg6}{arg7}\n   文件名：{arg8}{arg9}\n   文件大小：{arg10} GigaQuads\n{arg11}销毁此数据及所有备份。\n将完成通知发送至\n{arg12}{arg13}{arg14}{arg15}{arg16}"
+    # Args:
+    #   arg1: local_178
+    #   arg2: &DAT_00753b5c
+    #   arg3: &DAT_0073ff84
+    #   arg4: local_170
+    #   arg5: &DAT_0073ff84
+    #   arg6: _Source
+    #   arg7: &DAT_0073ff84
+    #   arg8: local_180
+    #   arg9: &DAT_0073ff84
+    #   arg10: local_184
+    #   arg11: &DAT_0073ff84
+    #   arg12: local_16c
+    #   arg13: &DAT_0073ff84
+    #   arg14: &DAT_0073ff84
+    #   arg15: &DAT_00759918
+    #   arg16: 0
+
+  - key: mission_dyn_0024
+    # Function: FUN_00580950 @ 0x580950
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "Break into the International Social Security Database:\nTARGET COMPUTER DATA :\n   LOCATION: {arg1}{arg2}   IP      : {arg3}{arg4}{arg5}"
+    TranslationBody: "入侵国际社会保障数据库：\n目标计算机数据：\n   位置：{arg1}{arg2}\n   IP：{arg3}{arg4}{arg5}"
+    # Args:
+    #   arg1: iVar4 + 0x14
+    #   arg2: &DAT_0073ff84
+    #   arg3: pcVar14
+    #   arg4: &DAT_0073ff84
+    #   arg5: &DAT_007595ec
+
+  - key: mission_dyn_0025
+    # Function: FUN_00583f30 @ 0x583F30
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "{arg1}{arg2}As a result of this action you are legally required to pay a fine to the following account. Failure to pay this fine before the due date could result in imprisonment.{arg3}BANK : {arg4}{arg5}IP : {arg6}{arg7}ACCNO : {arg8}{arg9}FINE : {arg10} credits{arg11}BEFORE : {arg12}"
+    TranslationBody: "{arg1}{arg2}由于此行为，您依法必须向以下账户支付罚款。若未能在截止日期前支付罚款，可能导致监禁。{arg3}\n   银行：{arg4}{arg5}\n   IP：{arg6}{arg7}\n   账号：{arg8}{arg9}\n   罚款：{arg10} 信用点{arg11}\n   截止日期：{arg12}"
+    # Args:
+    #   arg1: local_1b0
+    #   arg2: &DAT_007595ec
+    #   arg3: &DAT_007595ec
+    #   arg4: iVar4 + 0x14
+    #   arg5: &DAT_0073ff84
+    #   arg6: iVar4 + 0x94
+    #   arg7: &DAT_0073ff84
+    #   arg8: uVar9
+    #   arg9: &DAT_0073ff84
+    #   arg10: local_1a8
+    #   arg11: &DAT_0073ff84
+    #   arg12: uVar8
+
+  - key: mission_dyn_0026
+    # Function: FUN_00581340 @ 0x581340
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "It would be in your interests to remove any traces of your actions, as the company will not be pleased when they discover what you have done.Once their loss is reported in the news, contact us for your compensation.\n\nTARGET COMPUTER : \nLOCATION: {arg1}{arg2}IP      : {arg3}{arg4}{arg5}Send a notice of completion to\n{arg6}{arg7}{arg8}{arg9}{arg10}"
+    TranslationBody: "建议您清除所有行动痕迹，因为公司发现您的所作所为后不会高兴。一旦他们的损失在新闻中报道，请联系我们领取报酬。\n目标计算机：\n   位置：{arg1}{arg2}\n   IP：{arg3}{arg4}{arg5}\n将完成通知发送至\n{arg6}{arg7}{arg8}{arg9}{arg10}"
+    # Args:
+    #   arg1: pcVar9
+    #   arg2: &DAT_0073ff84
+    #   arg3: local_250[0]
+    #   arg4: &DAT_0073ff84
+    #   arg5: &DAT_0073ff84
+    #   arg6: local_1bc
+    #   arg7: &DAT_0073ff84
+    #   arg8: &DAT_0073ff84
+    #   arg9: &DAT_00759918
+    #   arg10: 0
+
+  - key: mission_dyn_0027
+    # Function: FUN_00586d70 @ 0x586D70
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "Our computer systems were recently compromised by a computer hacker.\nFind this hacker and send their name to us. We will deal with them in our own way.\n\nThe compromised system is :\n{arg1}{arg2}IP : {arg3}\n\nThe hack occured around {arg4}"
+    TranslationBody: "我们的计算机系统最近被一名黑客入侵。\n请找到这名黑客并将其姓名发送给我们。我们会用自己的方式处理他们。\n\n被入侵的系统是：\n{arg1}{arg2}\n   IP：{arg3}\n\n入侵发生在 {arg4} 左右"
+    # Args:
+    #   arg1: pcVar9
+    #   arg2: &DAT_0073ff84
+    #   arg3: local_1b0
+    #   arg4: uVar6
+
+  - key: mission_dyn_0028
+    # Function: FUN_00586d70 @ 0x586D70
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "We have provided you with level 3 clearance to our system.\nYour username is {arg1}\nAnd your password is {arg2}{arg3}"
+    TranslationBody: "我们已为您提供系统的三级权限。\n您的用户名是 {arg1}\n您的密码是 {arg2}{arg3}"
+    # Args:
+    #   arg1: local_20
+    #   arg2: uVar5
+    #   arg3: &DAT_007595ec
+
+  - key: mission_dyn_0029
+    # Function: FUN_00586d70 @ 0x586D70
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "Once completed, send the name of the hacker to {arg1} and payment will be delivered.\nEND{arg2}"
+    TranslationBody: "完成后，将黑客姓名发送至 {arg1}，报酬将随后支付。\nEND{arg2}"
+    # Args:
+    #   arg1: local_a0
+    #   arg2: 0
+
+  - key: mission_dyn_0030
+    # Function: FUN_0057d100 @ 0x57D100
+    # Source: interface\\localinterface\\mission_interface.cpp
+    Body: "DArray::GetData called, referenced unused data.  (Index = {arg1}{arg2}"
+    TranslationBody: "DArray::GetData 被调用，引用了未使用的数据。（索引 = {arg1}{arg2}"
+    # Args:
+    #   arg1: iVar3
+    #   arg2: &DAT_00740fc0
+
+  - key: mission_dyn_0031
+    # Function: FUN_005846b0 @ 0x5846B0
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "One of our competitors has made the critical mistake of becoming over dependent on one of their primary computer systems, and we intend to take advantage of this oversight.\nWe want you to put the computer system below out of action, permenantly.\nUse any means necessary, including virus attacks or system resets, but all data must be destroyed and the system itself must be shut down.\n\nTarget : {arg1}\nIP : {arg2}\nOnce you have completed the task and the company has reported its loss to the public, send a mail to {arg3} and we will determine if you have been successful.\nEND{arg4}"
+    TranslationBody: "我们的一名竞争对手犯了一个严重错误，过度依赖其一个主要计算机系统，我们打算利用这一疏忽。\n我们希望您永久性地使以下计算机系统瘫痪。\n可以使用任何必要手段，包括病毒攻击或系统重置，但所有数据必须销毁，系统本身必须关闭。\n\n目标：{arg1}\nIP：{arg2}\n完成任务且该公司向公众报告损失后，请发送邮件至 {arg3}，我们将确认您是否成功。\nEND{arg4}"
+    # Args:
+    #   arg1: _Source
+    #   arg2: pcVar6
+    #   arg3: local_d4
+    #   arg4: 0
+
+  - key: mission_dyn_0032
+    # Function: FUN_00584d80 @ 0x584D80
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "{arg1}{arg2}\n\nOnce you have completed the task and we hear about it in the news, send a mail to {arg3} and we will determine if you have been successful.\nEND{arg4}"
+    TranslationBody: "{arg1}{arg2}\n\n完成任务且我们在新闻中看到相关报道后，请发送邮件至 {arg3}，我们将确认您是否成功。\nEND{arg4}"
+    # Args:
+    #   arg1: pcVar9
+    #   arg2: _Source
+    #   arg3: local_d4
+    #   arg4: 0
+
+  - key: mission_dyn_0033
+    # Function: FUN_00589b70 @ 0x589B70
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "In the end we were able to achieve roughly {arg1} percent of the Uplink Agent names."
+    TranslationBody: "最终我们成功获取了大约 {arg1}% 的 Uplink 代理人姓名。"
+    # Args:
+    #   arg1: iVar11
+
+  - key: mission_dyn_0034
+    # Function: FUN_00589b70 @ 0x589B70
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "Based on this, we will only be paying you {arg1} credits for the mission, out of an available {arg2}{arg3}"
+    TranslationBody: "基于此，我们将仅支付您 {arg1} 信用点作为任务报酬，而可用总额为 {arg2}{arg3}"
+    # Args:
+    #   arg1: iVar5
+    #   arg2: 50000
+    #   arg3: &DAT_007691e0
+
+  - key: mission_dyn_0035
+    # Function: FUN_0058ad50 @ 0x58AD50
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "{arg1}Thank you for working for {arg2}{arg3}THIS IS AN AUTOMATED RESPONSE. PLEASE DO NOT REPLY.{arg4}"
+    TranslationBody: "{arg1}感谢您为{arg2}工作{arg3}此为自动回复，请勿回复。{arg4}"
+    # Args:
+    #   arg1: &DAT_0073ff84
+    #   arg2: param_1 + 0x20
+    #   arg3: &DAT_007691e0
+    #   arg4: 0
+
+  - key: mission_dyn_0036
+    # Function: FUN_005890e0 @ 0x5890E0
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "We have still not received payment for the following fine: \n{arg1}"
+    TranslationBody: "我们仍未收到以下罚款的付款：\n{arg1}"
+    # Args:
+    #   arg1: uVar5
+
+  - key: mission_dyn_0037
+    # Function: FUN_005890e0 @ 0x5890E0
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "Payment of your fine has been received for the following offence: \n{arg1}"
+    TranslationBody: "以下违规行为的罚款已收到：\n{arg1}"
+    # Args:
+    #   arg1: uVar5
+
+  - key: mission_dyn_0038
+    # Function: FUN_0058b0d0 @ 0x58B0D0
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "You have failed the following mission: \n{arg1}{arg2}{arg3}{arg4}In future we will employ someone more qualified.\n\nTHIS IS AN AUTOMATED RESPONSE.  PLEASE DO NOT REPLY.{arg5}"
+    TranslationBody: "您未能完成以下任务：\n{arg1}{arg2}{arg3}{arg4}今后我们将雇佣更合格的人选。\n\n此为自动回复，请勿回复。{arg5}"
+    # Args:
+    #   arg1: param_1 + 0xe0
+    #   arg2: &DAT_0073ff84
+    #   arg3: param_3
+    #   arg4: &DAT_007595ec
+    #   arg5: 0
+
+  - key: mission_dyn_0039
+    # Function: FUN_005155b0 @ 0x5155B0
+    # Source: world\\scheduler\\attemptmissionevent.cpp
+    Body: "Attempt Mission Event:\nAgent : {arg1}{arg2}Agents next mission : {arg3}{arg4}"
+    TranslationBody: "尝试任务事件：\n代理人：{arg1}{arg2}代理人的下一个任务：{arg3}{arg4}"
+    # Args:
+    #   arg1: iVar1
+    #   arg2: &DAT_0073ff84
+    #   arg3: iVar2 + 0xe0
+    #   arg4: 0
+
+  - key: mission_dyn_0040
+    # Function: FUN_0057dae0 @ 0x57DAE0
+    # Source: interface\\localinterface\\mission_interface.cpp
+    Body: "I have completed the following mission:\n{arg1}{arg2}Please credit my account with the remaining payment ASAP.\nAdditional requested data:\n{arg3}"
+    TranslationBody: "我已完成以下任务：\n{arg1}{arg2}请尽快将剩余款项存入我的账户。\n额外请求的数据：\n{arg3}"
+    # Args:
+    #   arg1: *(int *)(iVar3 + 0x18) + 0xe0
+    #   arg2: &DAT_007595ec
+    #   arg3: 0
+
+  - key: mission_dyn_0041
+    # Function: FUN_0058a9d0 @ 0x58A9D0
+    # Source: world\\generator\\missiongenerator.cpp
+    Body: "Your mission is not yet complete.\nThe data you sent us is encrypted with level {arg1} encryption, which we are unable to break.\n\nPlease break the encryption on the file and send it too us again.\nYou will not be paid until this has been accomplished.{arg2}"
+    TranslationBody: "您的任务尚未完成。\n您发送的数据使用了{arg1}级加密，我们无法破解。\n\n请破解文件加密后重新发送。\n在完成此操作前，您将不会获得报酬。{arg2}"
+    # Args:
+    #   arg1: uVar4
+    #   arg2: 0

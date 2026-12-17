@@ -1,0 +1,93 @@
+# Software store strings extracted from OriginalText.
+entries:
+  - key: software_store_0001
+    Text: "Bypassers"
+    TranslationText: "绕过工具"
+
+  - key: software_store_0002
+    Text: "Crackers"
+    TranslationText: "破解工具"
+
+  - key: software_store_0003
+    Text: "HUD Tools"
+    TranslationText: "界面工具"
+
+  - key: software_store_0004
+    Text: "LAN Tools"
+    TranslationText: "局域网工具"
+
+  - key: software_store_0005
+    Text: "Cyphers.\nUses a Quadratic Decryption Algorithm to force crack an Elliptic-curve Encryption Cypher."
+    TranslationText: "密文。\n使用二次解密算法强行破解椭圆曲线加密密文。"
+
+  - key: software_store_0006
+    Text: "DECRYPTER V1.0\nTYPE: software.Cracker\n\nDecrypts any file encrypted with an Encrypter V1.0."
+    TranslationText: "解密器 V1.0\n类型：破解工具\n\n解密由 Encrypter V1.0 加密的任意文件。"
+
+  - key: software_store_0007
+    Text: "DECYPHER V1.0\nTYPE: software.Cracker\n\nBreaks through Encryption Cyphers.\nUses a Quadratic Decryption Algorithm to force crack an Elliptic-curve Encryption Cypher."
+    TranslationText: "解码器 V1.0\n类型：破解工具\n\n突破加密密文。\n使用二次解密算法强行破解椭圆曲线加密密文。"
+
+  - key: software_store_0008
+    Text: "DICTIONARY HACKER V1.0\nTYPE: software.Cracker\n\nA cheap and fast method of breaking passwords, this software tool tries every word in a ten-thousand word dictionary as a password. Not guaranteed to find an answer."
+    TranslationText: "字典破解 V1.0\n类型：破解工具\n\n一种廉价快速的密码破解方法，会将一万词词典中的每个词逐一作为密码尝试。不保证一定找到答案。"
+
+  - key: software_store_0009
+    Text: "Decrypter"
+    TranslationText: "Decrypter"
+
+  - key: software_store_0010
+    Text: "Decypher"
+    TranslationText: "Decypher"
+
+  - key: software_store_0011
+    Text: "Dictionary_Hacker"
+    TranslationText: "Dictionary_Hacker"
+
+  - key: software_store_0012
+    Text: "Faced with the growing threat of hackers, many companies have begun using Elliptic Curve Cryptography. A user on a system must input a large block of data in sequence, synchronised with the system. This cannot be done by hand - the timings must be perfect. Elliptic Curve Cryptography is popular due to the large amount of CPU power needed to force crack it.\n\nHowever, as with all cryptography, even this system can be broken given enough time and CPU cycles. Agents can use the Decypher software tool to force crack one of these systems, but a fast CPU rig will be required."
+    TranslationText: "面对日益增长的黑客威胁，许多公司开始使用椭圆曲线密码学。系统用户必须按顺序输入大量数据块，并与系统同步。手动无法完成这一过程，时机必须完全准确。椭圆曲线密码学之所以流行，是因为强行破解它需要大量 CPU 算力。\n\n不过和所有密码系统一样，只要有足够时间和 CPU 周期，它依然可以被破解。特工可以使用 Decypher 工具强行破解这类系统，但需要一套速度足够快的 CPU 设备。"
+
+  - key: software_store_0013
+    Text: "PASSWORD BREAKER V1.0\nTYPE: software.Cracker\n\nHacks past password protection screens. Can also be used with a given username.\nIt's guaranteed it finds the password eventually."
+    TranslationText: "密码破解 V1.0\n类型：破解工具\n\n突破密码保护界面。也可配合指定用户名使用。\n最终一定能找到密码。"
+
+  - key: software_store_0014
+    Text: "Password_Breaker"
+    TranslationText: "Password_Breaker"
+
+  - key: software_store_0015
+    Text: "The basic tools that you will require for the Uplink Test mission will also be required for almost every other type of mission, so you will not be wasting your money when you buy these. We recommend you purchase these tools immediately as they will be essential.\n\nPassword Breaker (V1.0) - You will need this to break through password protection screens.\nLog Deleter (V1.0) - For removing traces of your actions.\nTrace Tracker (V2.0) - Will allow you to monitor your communication lines, so you will know when you are about to be traced. We recommend version 2.0 for beginners as it will show you the percentage of your connection that has been traced.\n\nYou can purchase all of these items with your starting loan, from the 'App Upgrades' section of this site."
+    TranslationText: "Uplink 测试任务所需的基础工具，几乎也会用于其他所有类型的任务，所以购买它们不会浪费资金。我们建议你立刻购买这些必备工具。\n\nPassword Breaker（V1.0）- 用于突破密码保护界面。\nLog Deleter（V1.0）- 用于清除你的行动痕迹。\nTrace Tracker（V2.0）- 用于监控通信线路，让你知道何时即将被追踪。我们建议新手使用 2.0 版本，因为它会显示连接被追踪的百分比。\n\n你可以使用初始贷款，在本站的“应用升级”区域购买这些项目。"
+
+  - key: software_store_0016
+    Text: "Uses a Quadratic Decryption Algorithm to force crack an Elliptic-curve Encryption Cypher."
+    TranslationText: "使用二次解密算法强行破解椭圆曲线加密密文。"
+
+  - key: software_store_0017
+    Text: "of breaking passwords, this software tool tries every word in a ten-thousand word dictionary as a password. Not guaranteed to find an answer."
+    TranslationText: "密码破解方法，会将一万词词典中的每个词逐一作为密码尝试。不保证一定找到答案。"
+
+  - key: software_store_0018
+    Text: "to force crack an Elliptic-curve Encryption Cypher."
+    TranslationText: "以强行破解椭圆曲线加密密文。"
+
+  - key: software_store_0019
+    Text: "tool tries every word in a ten-thousand word dictionary as a password. Not guaranteed to find an answer."
+    TranslationText: "工具会将一万词词典中的每个词逐一作为密码尝试。不保证一定找到答案。"
+
+  - key: software_store_0020
+    Text: "v1.0 | 2 GQs | Breaks through Encryption Cyphers.\nUses a Quadratic Decryption Algorithm to force crack an Elliptic-curve Encryption Cypher."
+    TranslationText: "v1.0 | 2 GQs | 突破加密密文。\n使用二次解密算法强行破解椭圆曲线加密密文。"
+
+  - key: software_store_0021
+    Text: "v1.0 | 2 GQs | Decrypts any file encrypted with an Encrypter V1.0."
+    TranslationText: "v1.0 | 2 GQs | 解密由 Encrypter V1.0 加密的任意文件。"
+
+  - key: software_store_0022
+    Text: "v1.0 | 2 GQs | Hacks past password protection screens. Can also be used with a given username.\nIt's guaranteed it finds the password eventually."
+    TranslationText: "v1.0 | 2 GQs | 突破密码保护界面。也可配合指定用户名使用。\n最终一定能找到密码。"
+
+  - key: software_store_0023
+    Text: "v1.0 | 4 GQs | A cheap and fast method of breaking passwords, this software tool tries every word in a ten-thousand word dictionary as a password. Not guaranteed to find an answer."
+    TranslationText: "v1.0 | 4 GQs | 廉价快速的密码破解方法，会将一万词词典中的每个词逐一作为密码尝试。不保证一定找到答案。"

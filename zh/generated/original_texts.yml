@@ -1,0 +1,531 @@
+# Generated from OriginalText.
+# Source: OriginalTexts.yml
+# Translation values intentionally mirror the original text as placeholders.
+entries:
+  - key: original_texts_0001
+    Text: "\n\n\n\n\n\n\nServe the public trust\nProtect the innocent\nUphold the law\n(Classified)"
+    TranslationText: "\n\n服务公众信任保护无辜维护法律（机密）"
+
+  - key: original_texts_0002
+    Text: "\n\n\n\n\n                            THE TIME IS NEAR"
+    TranslationText: "\n\n                            时机已近"
+
+  - key: original_texts_0003
+    Text: "ARC Public Access Server"
+    TranslationText: "ARC 公共访问服务器"
+
+  - key: original_texts_0004
+    Text: "ATTENTION\n\nThis computer system has been seized\nby the United States Secret Service\nin the interests of National Security.\n\n\nYour IP has been logged."
+    TranslationText: "注意\n\n此计算机系统已被美国特勤局查封出于国家安全利益。\n\n你的IP已被记录。"
+
+  - key: original_texts_0005
+    Text: "AUTHENTICATION SERVER ACCESSED\n\nAuthentication Server dedicated server software running\nOne user currently detected online\nIncoming ports check OK\nOutgoing ports check OK\nTarget Lock systems check OK\n\nIf you are not the system administrator you must disconnect now\nor you will be punished to the full extent of the law.\nAll access to this system is logged and checked on a daily basis."
+    TranslationText: "认证服务器已访问\n\n认证服务器专用服务器软件运行中当前检测到一名在线用户入站端口检查正常出站端口检查正常目标锁定系统检查正常\n\n如果您不是系统管理员，请立即断开连接否则您将受到法律的严惩。本系统的所有访问均被记录并每日检查。"
+
+  - key: original_texts_0006
+    Text: "Advanced Microsystems Public Access Server"
+    TranslationText: "Advanced Microsystems 公共访问服务器"
+
+  - key: original_texts_0007
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator."
+    TranslationText: "所有安全验证检查正常。您现在被授权使用本终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。"
+
+  - key: original_texts_0008
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nA little bit more placed text"
+    TranslationText: "所有安全验证检查正常。您现在被授权使用本终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n还有一点额外的文本"
+
+  - key: original_texts_0009
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nKnown Radio Receiver Frequencies :\n\nReceiver A : 161.9 Ghz\nReceiver B : 159.1 Ghz\nReceiver C : 153.5 Ghz"
+    TranslationText: "所有安全验证检查正常。您现在被授权使用本终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n已知无线电接收器频率：\n\n接收器A: 161.9 GHz接收器B: 159.1 GHz接收器C: 153.5 GHz"
+
+  - key: original_texts_0010
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nKnown Radio Receiver Frequencies :\n\nReceiver A : 165.0 Ghz\nReceiver B : 174.5 Ghz\nReceiver C : 167.1 Ghz"
+    TranslationText: "所有安全验证检查正常。您现在被授权使用本终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n已知无线电接收器频率：\n\n接收器A: 165.0 GHz接收器B: 174.5 GHz接收器C: 167.1 GHz"
+
+  - key: original_texts_0011
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nKnown Radio Receiver Frequencies :\n\nReceiver A : 179.0 Ghz\nReceiver B : 148.5 Ghz\nReceiver C : 145.6 Ghz"
+    TranslationText: "所有安全验证检查正常。您现在被授权使用本终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n已知无线电接收器频率：\n\n接收器A: 179.0 GHz接收器B: 148.5 GHz接收器C: 145.6 GHz"
+
+  - key: original_texts_0012
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nLocal Dial up number: 09191-924105"
+    TranslationText: "所有安全验证检查正常。您现在被授权使用本终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n本地拨号号码: 09191-924105"
+
+  - key: original_texts_0013
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nLocal Dial-up number : 00310-976421"
+    TranslationText: "所有安全验证检查正常。您现在被授权使用本终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n本地拨号号码: 00310-976421"
+
+  - key: original_texts_0014
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nLocal Dial-up number : 01047-934282"
+    TranslationText: "所有安全验证检查正常。您现在被授权使用本终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n本地拨号号码: 01047-934282"
+
+  - key: original_texts_0015
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nLocal Dial-up number : 01226-863263"
+    TranslationText: "所有安全验证检查正常。您现在被授权使用本终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n本地拨号号码: 01226-863263"
+
+  - key: original_texts_0016
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nLocal Dial-up number : 02208-108767"
+    TranslationText: "所有安全验证检查正常。您现在被授权使用本终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n本地拨号号码: 02208-108767"
+
+  - key: original_texts_0017
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nLocal Dial-up number : 02496-749356"
+    TranslationText: "所有安全验证通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的需求和意愿，如有可疑非法活动，请向系统管理员报告。\n\n本地拨号号码 : 02496-749356"
+
+  - key: original_texts_0018
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nLocal Dial-up number : 02754-990867"
+    TranslationText: "所有安全验证通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的需求和意愿，如有可疑非法活动，请向系统管理员报告。\n\n本地拨号号码 : 02754-990867"
+
+  - key: original_texts_0019
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nLocal Dial-up number : 04002-901665"
+    TranslationText: "所有安全验证通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的需求和意愿，如有可疑非法活动，请向系统管理员报告。\n\n本地拨号号码 : 04002-901665"
+
+  - key: original_texts_0020
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nLocal Dial-up number : 04124-529691"
+    TranslationText: "所有安全验证通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的需求和意愿，如有可疑非法活动，请向系统管理员报告。\n\n本地拨号号码 : 04124-529691"
+
+  - key: original_texts_0021
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nLocal Dial-up number : 04712-982853"
+    TranslationText: "所有安全验证通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的需求和意愿，如有可疑非法活动，请向系统管理员报告。\n\n本地拨号号码 : 04712-982853"
+
+  - key: original_texts_0022
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nLocal Dial-up number : 09334-450876"
+    TranslationText: "所有安全验证通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的需求和意愿，如有可疑非法活动，请向系统管理员报告。\n\n本地拨号号码 : 09334-450876"
+
+  - key: original_texts_0023
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nRadio Receiver Frequency : 142.1 Ghz"
+    TranslationText: "所有安全验证通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的需求和意愿，如有可疑非法活动，请向系统管理员报告。\n\n无线电接收频率 : 142.1 Ghz"
+
+  - key: original_texts_0024
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nRadio Receiver Frequency : 147.9 Ghz"
+    TranslationText: "所有安全验证通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的需求和意愿，如有可疑非法活动，请向系统管理员报告。\n\n无线电接收频率 : 147.9 Ghz"
+
+  - key: original_texts_0025
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nRadio Receiver Frequency : 158.0 Ghz"
+    TranslationText: "所有安全验证通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的需求和意愿，如有可疑非法活动，请向系统管理员报告。\n\n无线电接收频率 : 158.0 Ghz"
+
+  - key: original_texts_0026
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nRadio Receiver Frequency : 162.3 Ghz"
+    TranslationText: "所有安全验证通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的需求和意愿，如有可疑非法活动，请向系统管理员报告。\n\n无线电接收频率 : 162.3 Ghz"
+
+  - key: original_texts_0027
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nRadio Receiver Frequency : 163.6 Ghz"
+    TranslationText: "所有安全验证通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的需求和意愿，如有可疑非法活动，请向系统管理员报告。\n\n无线电接收频率 : 163.6 Ghz"
+
+  - key: original_texts_0028
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nRadio Receiver Frequency : 169.1 Ghz"
+    TranslationText: "所有安全验证通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的需求和意愿，如有可疑非法活动，请向系统管理员报告。\n\n无线电接收频率 : 169.1 Ghz"
+
+  - key: original_texts_0029
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nRadio Receiver Frequency : 175.6 Ghz"
+    TranslationText: "所有安全验证通过。您现在被授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n无线电接收器频率：175.6 GHz"
+
+  - key: original_texts_0030
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nRadio Receiver Frequency : 179.6 Ghz"
+    TranslationText: "所有安全验证通过。您现在被授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n无线电接收器频率：179.6 GHz"
+
+  - key: original_texts_0031
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nSome specially placed text"
+    TranslationText: "所有安全验证通过。您现在被授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n一些特别放置的文字"
+
+  - key: original_texts_0032
+    Text: "Around 15 years ago a film was released in what was then called Hollywood, called Johnny Mnemonic. The film was almost universally hated, however it did contain some fantastic visulisations of the Internet of 2010. It is frequently hilarious to see how inaccurate those predictions were.\n\nNevertheless, Uplink2 would look fantastic with a similar look. The Internet would be rendered in 3D, with major corporate computer systems appearing as huge 3D sky-scrapers. Every tool and action would be extremely visual.\n\nIt is thought that this feel would give Uplink2 a broader appeal, but would alienate the hard-core Uplink player who values its (semi) realism. In addition, it would require a team of artists to produce the 3d models."
+    TranslationText: "大约15年前，一部名为《Johnny Mnemonic》的电影在当时的好莱坞上映。这部电影几乎被普遍厌恶，但它确实包含了一些对2010年互联网的精彩可视化。现在看到那些预测有多么不准确，常常令人捧腹。\n\n尽管如此，如果采用类似风格，Uplink2看起来会非常棒。互联网将以3D形式呈现，主要公司计算机系统会表现为巨大的3D摩天大楼。每个工具和操作都将极具视觉化。\n\n有人认为这种感受会让Uplink2更具广泛吸引力，但会疏远那些珍视其（半）真实性的核心Uplink玩家。此外，这将需要一个艺术家团队来制作3D模型。"
+
+  - key: original_texts_0033
+    Text: "Arunmor Public Access Server"
+    TranslationText: "Arunmor 公共接入服务器"
+
+  - key: original_texts_0034
+    Text: "Assasination mission. The target is flying on a chartered flight. Agent has to hack into airport system and find out which flight the target is on. Then hack into air-traffic control and cause the plane to crash.\n\nPower grids. A terrorist group is planning to attack a bank, and will cut you in for 10 percent if you can cut the power to the bank vault at just the right moment.\n\nRemote control security drone. The agent takes control of a security drone, viewing the world through a black-and-white CCTV camera in the room.\n\nThe agent takes control of a government owned satellite weapon, and uses it to destroy a target."
+    TranslationText: "暗杀任务。目标正乘坐包机飞行。特工需要入侵机场系统，找出目标乘坐的航班。然后入侵空中交通管制系统，使飞机坠毁。\n\n电网。一个恐怖组织计划攻击银行，如果你能在关键时刻切断银行金库的电源，他们将分给你10%的收益。\n\n遥控安全无人机。特工控制一架安全无人机，通过房间内的黑白闭路电视摄像头观察世界。\n\n特工控制一颗政府拥有的卫星武器，并用它摧毁一个目标。"
+
+  - key: original_texts_0035
+    Text: "At some point I would like one of our members to perform a postmortem on Uplink itself, and come up with a list of possible improvements.\n\n<todo>"
+    TranslationText: "我希望某个时候，我们的成员能对Uplink本身进行一次事后分析，并提出一份可能的改进清单。\n\n<todo>"
+
+  - key: original_texts_0036
+    Text: "Atlantic Inc Public Access Server"
+    TranslationText: "Atlantic Inc 公共接入服务器"
+
+  - key: original_texts_0037
+    Text: "Bioware Tech Public Access Server"
+    TranslationText: "Bioware Tech 公共接入服务器"
+
+  - key: original_texts_0038
+    Text: "Bitwise Plc Public Access Server"
+    TranslationText: "Bitwise Plc 公共接入服务器"
+
+  - key: original_texts_0039
+    Text: "CDU Systems Public Access Server"
+    TranslationText: "CDU Systems 公共接入服务器"
+
+  - key: original_texts_0040
+    Text: "Compusoft Tech Public Access Server"
+    TranslationText: "Compusoft Tech 公共接入服务器"
+
+  - key: original_texts_0041
+    Text: "Concerto Systems Public Access Server"
+    TranslationText: "Concerto Systems 公共访问服务器"
+
+  - key: original_texts_0042
+    Text: "Congratulations agent - your are now using your new gateway and your old one is already being dismantled.\n\nIf you view your hardware profile you should see the new gateway in place.\nIf you experience any problems with this new system, please get in contact with us at\nProblems@UplinkCorporation.net."
+    TranslationText: "恭喜，特工 - 你现在正在使用新的网关，旧的已经拆除。\n\n查看硬件配置，新网关应已就位。若遇到任何问题，请通过以下邮箱联系我们：Problems@UplinkCorporation.net。"
+
+  - key: original_texts_0043
+    Text: "Connection terminated by Gateway"
+    TranslationText: "连接由网关终止"
+
+  - key: original_texts_0044
+    Text: "Connection terminated by remote host"
+    TranslationText: "连接由远程主机终止"
+
+  - key: original_texts_0045
+    Text: "Creative Computers Public Access Server"
+    TranslationText: "Creative Computers 公共访问服务器"
+
+  - key: original_texts_0046
+    Text: "Ctrl+O - Open the App Menu\nCtrl+E - Open the E-Mail Window\nCtrl+F - Open the Files Manager Window\nCtrl+L - Open the LAN View\nF1 - Go to this Help Directory\nF2 - Open the User Status Window\nF3 - Open the Gateway Status Window\nQ/W/E/R - Game Speed Paused/Normal/Fast/Very Fast\nAlt+L - Log Out\nAlt+Q - Quit Uplink OS\n\nYou can also assign Hotkeys to the Apps by hovering over one of them in the App Menu and pressing Ctrl and a number."
+    TranslationText: "Ctrl+O - 打开应用菜单Ctrl+E - 打开邮件窗口Ctrl+F - 打开文件管理器Ctrl+L - 打开局域网视图F1 - 查看帮助目录F2 - 打开用户状态窗口F3 - 打开网关状态窗口Q/W/E/R - 游戏速度：暂停/普通/快速/极快Alt+L - 注销Alt+Q - 退出 Uplink OS\n\n也可以通过将鼠标悬停在应用菜单中的某个应用上，然后按 Ctrl 和数字键来分配快捷键。"
+
+  - key: original_texts_0047
+    Text: "Darwin Research Associates Public Access Server"
+    TranslationText: "Darwin Research Associates 公共访问服务器"
+
+  - key: original_texts_0048
+    Text: "Datalink Microsystems Public Access Server"
+    TranslationText: "Datalink Microsystems 公共访问服务器"
+
+  - key: original_texts_0049
+    Text: "Diagnostic Developments Public Access Server"
+    TranslationText: "Diagnostic Developments 公共访问服务器"
+
+  - key: original_texts_0050
+    Text: "Digi Corporation Public Access Server"
+    TranslationText: "Digi Corporation 公共访问服务器"
+
+  - key: original_texts_0051
+    Text: "Digital Technology Public Access Server"
+    TranslationText: "Digital Technology 公共访问服务器"
+
+  - key: original_texts_0052
+    Text: "EXTERNAL ROUTER ACCESSED\n\nYou have accessed the Local Area Network of our company.\nThis system is not open to external connections from the Net.\n\nIf you reached this page in error, please disconnect now.\n\n\nYour IP has been logged.\nIf you continue to connect to this private network\nour system administrators will begin tracing you,\nwhich could result in legal action."
+    TranslationText: "外部路由器已访问\n\n您已进入本公司的局域网。该系统不对外部网络连接开放。\n\n如果您误入此页面，请立即断开连接。\n\n您的 IP 已被记录。若您继续连接此私有网络，我们的系统管理员将开始追踪您，可能导致法律诉讼。"
+
+  - key: original_texts_0053
+    Text: "Eclipse Labs Public Access Server"
+    TranslationText: "Eclipse Labs 公共访问服务器"
+
+  - key: original_texts_0054
+    Text: "Electronica Networks Public Access Server"
+    TranslationText: "Electronica Networks 公共访问服务器"
+
+  - key: original_texts_0055
+    Text: "Enzyme Corporation Public Access Server"
+    TranslationText: "Enzyme Corporation 公共访问服务器"
+
+  - key: original_texts_0056
+    Text: "Expert Tech Public Access Server"
+    TranslationText: "Expert Tech 公共访问服务器"
+
+  - key: original_texts_0057
+    Text: "Firstwave Technology Public Access Server"
+    TranslationText: "Firstwave Technology 公共访问服务器"
+
+  - key: original_texts_0058
+    Text: "Focus Industries Public Access Server"
+    TranslationText: "Focus Industries 公共访问服务器"
+
+  - key: original_texts_0059
+    Text: "Getting warmmmmm ;)\nWhat was the IP of Introversion Software again?"
+    TranslationText: "快热了mmmm ;)Introversion Software的IP是什么来着？"
+
+  - key: original_texts_0060
+    Text: "Gigabyte Labs Public Access Server"
+    TranslationText: "Gigabyte Labs 公共访问服务器"
+
+  - key: original_texts_0061
+    Text: "Government Public Access Server"
+    TranslationText: "政府公共访问服务器"
+
+  - key: original_texts_0062
+    Text: "I-squared Systems Public Access Server"
+    TranslationText: "I-squared Systems 公共访问服务器"
+
+  - key: original_texts_0063
+    Text: "INTERNAL HUB ACCESSED\n\nHUB Internal Operating system Active\nIncoming connections Active\nOutgoing connections Active\n\nMaximum HUB bandwidth : 1000 Gq/s\nPeak latency : 10ms\nPacket collisions detected : None\n\nAll systems operational"
+    TranslationText: "内部集线器已访问\n\n集线器内部操作系统活跃传入连接活跃传出连接活跃\n\n最大集线器带宽 : 1000 Gq/s峰值延迟 : 10ms检测到的数据包冲突 : 无\n\n所有系统运行正常"
+
+  - key: original_texts_0064
+    Text: "It is heartening to know that we are not alone in our beliefs.\n\nThe Andromeda group has the support of a number of high profile people and organisations.\n\nThis puts us in a situation where we can make a real difference.\n\nThe time is near."
+    TranslationText: "得知我们并非孤军奋战，这令人振奋。\n\nAndromeda小组得到了许多知名人士和组织的支持。\n\n这使我们能够真正有所作为。\n\n时机已近。"
+
+  - key: original_texts_0065
+    Text: "Jupiter Industries Public Access Server"
+    TranslationText: "Jupiter Industries 公共访问服务器"
+
+  - key: original_texts_0066
+    Text: "Keytron Microsystems Public Access Server"
+    TranslationText: "Keytron Microsystems 公共访问服务器"
+
+  - key: original_texts_0067
+    Text: "LAN DIAL-UP ACCESSED\n\nPhone charges incurred will be your own.\nOur company is not responsible for your misuse of this system.\nWelcome to our LAN.\nIf you are not an authorised user you must disconnect now or risk\nlegal action and jail time.\n\nThe local dial-up number is 00310-976421."
+    TranslationText: "LAN 拨号接入\n\n产生的电话费由您自行承担。我公司不对您滥用本系统负责。欢迎进入本局域网。如果您不是授权用户，请立即断开连接，否则将面临法律诉讼和监禁风险。\n\n本地拨号号码为 00310-976421。"
+
+  - key: original_texts_0068
+    Text: "LAN DIAL-UP ACCESSED\n\nPhone charges incurred will be your own.\nOur company is not responsible for your misuse of this system.\nWelcome to our LAN.\nIf you are not an authorised user you must disconnect now or risk\nlegal action and jail time.\n\nThe local dial-up number is 01047-934282."
+    TranslationText: "LAN 拨号接入\n\n产生的电话费由您自行承担。我公司不对您滥用本系统负责。欢迎进入本局域网。如果您不是授权用户，请立即断开连接，否则将面临法律诉讼和监禁风险。\n\n本地拨号号码为 01047-934282。"
+
+  - key: original_texts_0069
+    Text: "LAN DIAL-UP ACCESSED\n\nPhone charges incurred will be your own.\nOur company is not responsible for your misuse of this system.\nWelcome to our LAN.\nIf you are not an authorised user you must disconnect now or risk\nlegal action and jail time.\n\nThe local dial-up number is 01226-863263."
+    TranslationText: "LAN 拨号接入\n\n产生的电话费由您自行承担。我公司不对您滥用本系统负责。欢迎进入本局域网。如果您不是授权用户，请立即断开连接，否则将面临法律诉讼和监禁风险。\n\n本地拨号号码为 01226-863263。"
+
+  - key: original_texts_0070
+    Text: "LAN DIAL-UP ACCESSED\n\nPhone charges incurred will be your own.\nOur company is not responsible for your misuse of this system.\nWelcome to our LAN.\nIf you are not an authorised user you must disconnect now or risk\nlegal action and jail time.\n\nThe local dial-up number is 02208-108767."
+    TranslationText: "LAN 拨号接入\n\n产生的电话费由您自行承担。我公司不对您滥用本系统负责。欢迎进入本局域网。如果您不是授权用户，请立即断开连接，否则将面临法律诉讼和监禁风险。\n\n本地拨号号码为 02208-108767。"
+
+  - key: original_texts_0071
+    Text: "LAN DIAL-UP ACCESSED\n\nPhone charges incurred will be your own.\nOur company is not responsible for your misuse of this system.\nWelcome to our LAN.\nIf you are not an authorised user you must disconnect now or risk\nlegal action and jail time.\n\nThe local dial-up number is 02496-749356."
+    TranslationText: "LAN 拨号接入\n\n产生的电话费由您自行承担。我公司不对您滥用本系统负责。欢迎进入本局域网。如果您不是授权用户，请立即断开连接，否则将面临法律诉讼和监禁风险。\n\n本地拨号号码为 02496-749356。"
+
+  - key: original_texts_0072
+    Text: "LAN DIAL-UP ACCESSED\n\nPhone charges incurred will be your own.\nOur company is not responsible for your misuse of this system.\nWelcome to our LAN.\nIf you are not an authorised user you must disconnect now or risk\nlegal action and jail time.\n\nThe local dial-up number is 02754-990867."
+    TranslationText: "LAN 拨号接入\n\n产生的电话费由您自行承担。我公司不对您滥用本系统负责。欢迎进入本局域网。如果您不是授权用户，请立即断开连接，否则将面临法律诉讼和监禁风险。\n\n本地拨号号码为 02754-990867。"
+
+  - key: original_texts_0073
+    Text: "LAN DIAL-UP ACCESSED\n\nPhone charges incurred will be your own.\nOur company is not responsible for your misuse of this system.\nWelcome to our LAN.\nIf you are not an authorised user you must disconnect now or risk\nlegal action and jail time.\n\nThe local dial-up number is 03734-311322."
+    TranslationText: "LAN 拨号接入\n\n产生的电话费由您自行承担。我公司不对您滥用本系统负责。欢迎进入本局域网。如果您不是授权用户，请立即断开连接，否则将面临法律诉讼和监禁风险。\n\n本地拨号号码为 03734-311322。"
+
+  - key: original_texts_0074
+    Text: "LAN DIAL-UP ACCESSED\n\nPhone charges incurred will be your own.\nOur company is not responsible for your misuse of this system.\nWelcome to our LAN.\nIf you are not an authorised user you must disconnect now or risk\nlegal action and jail time.\n\nThe local dial-up number is 03939-133486."
+    TranslationText: "LAN 拨号接入\n\n产生的电话费由您自行承担。我公司不对您滥用本系统负责。欢迎进入本局域网。如果您不是授权用户，请立即断开连接，否则将面临法律诉讼和监禁风险。\n\n本地拨号号码为 03939-133486。"
+
+  - key: original_texts_0075
+    Text: "LAN DIAL-UP ACCESSED\n\nPhone charges incurred will be your own.\nOur company is not responsible for your misuse of this system.\nWelcome to our LAN.\nIf you are not an authorised user you must disconnect now or risk\nlegal action and jail time.\n\nThe local dial-up number is 04002-901665."
+    TranslationText: "LAN 拨号接入\n\n产生的电话费由您自行承担。我公司不对您滥用本系统负责。欢迎进入本局域网。如果您不是授权用户，请立即断开连接，否则将面临法律诉讼和监禁风险。\n\n本地拨号号码为 04002-901665。"
+
+  - key: original_texts_0076
+    Text: "LAN DIAL-UP ACCESSED\n\nPhone charges incurred will be your own.\nOur company is not responsible for your misuse of this system.\nWelcome to our LAN.\nIf you are not an authorised user you must disconnect now or risk\nlegal action and jail time.\n\nThe local dial-up number is 04124-529691."
+    TranslationText: "LAN 拨号接入\n\n产生的电话费由您自行承担。我公司不对您滥用本系统负责。欢迎进入本局域网。如果您不是授权用户，请立即断开连接，否则将面临法律诉讼和监禁风险。\n\n本地拨号号码为 04124-529691。"
+
+  - key: original_texts_0077
+    Text: "LAN DIAL-UP ACCESSED\n\nPhone charges incurred will be your own.\nOur company is not responsible for your misuse of this system.\nWelcome to our LAN.\nIf you are not an authorised user you must disconnect now or risk\nlegal action and jail time.\n\nThe local dial-up number is 04225-411468."
+    TranslationText: "局域网拨号接入\n\n产生的电话费用由您自行承担。本公司不对您滥用此系统负责。欢迎使用我们的局域网。如果您不是授权用户，请立即断开连接，否则将面临法律诉讼和监禁。\n\n本地拨号号码为 04225-411468。"
+
+  - key: original_texts_0078
+    Text: "LAN DIAL-UP ACCESSED\n\nPhone charges incurred will be your own.\nOur company is not responsible for your misuse of this system.\nWelcome to our LAN.\nIf you are not an authorised user you must disconnect now or risk\nlegal action and jail time.\n\nThe local dial-up number is 04712-982853."
+    TranslationText: "局域网拨号接入\n\n产生的电话费用由您自行承担。本公司不对您滥用此系统负责。欢迎使用我们的局域网。如果您不是授权用户，请立即断开连接，否则将面临法律诉讼和监禁。\n\n本地拨号号码为 04712-982853。"
+
+  - key: original_texts_0079
+    Text: "LAN DIAL-UP ACCESSED\n\nPhone charges incurred will be your own.\nOur company is not responsible for your misuse of this system.\nWelcome to our LAN.\nIf you are not an authorised user you must disconnect now or risk\nlegal action and jail time.\n\nThe local dial-up number is 07650-403749."
+    TranslationText: "局域网拨号接入\n\n产生的电话费用由您自行承担。本公司不对您滥用此系统负责。欢迎使用我们的局域网。如果您不是授权用户，请立即断开连接，否则将面临法律诉讼和监禁。\n\n本地拨号号码为 07650-403749。"
+
+  - key: original_texts_0080
+    Text: "LAN DIAL-UP ACCESSED\n\nPhone charges incurred will be your own.\nOur company is not responsible for your misuse of this system.\nWelcome to our LAN.\nIf you are not an authorised user you must disconnect now or risk\nlegal action and jail time.\n\nThe local dial-up number is 07764-588892."
+    TranslationText: "局域网拨号接入\n\n产生的电话费用由您自行承担。本公司不对您滥用此系统负责。欢迎使用我们的局域网。如果您不是授权用户，请立即断开连接，否则将面临法律诉讼和监禁。\n\n本地拨号号码为 07764-588892。"
+
+  - key: original_texts_0081
+    Text: "LAN DIAL-UP ACCESSED\n\nPhone charges incurred will be your own.\nOur company is not responsible for your misuse of this system.\nWelcome to our LAN.\nIf you are not an authorised user you must disconnect now or risk\nlegal action and jail time.\n\nThe local dial-up number is 07926-264480."
+    TranslationText: "局域网拨号接入\n\n产生的电话费用由您自行承担。本公司不对您滥用此系统负责。欢迎使用我们的局域网。如果您不是授权用户，请立即断开连接，否则将面临法律诉讼和监禁。\n\n本地拨号号码为 07926-264480。"
+
+  - key: original_texts_0082
+    Text: "LAN DIAL-UP ACCESSED\n\nPhone charges incurred will be your own.\nOur company is not responsible for your misuse of this system.\nWelcome to our LAN.\nIf you are not an authorised user you must disconnect now or risk\nlegal action and jail time.\n\nThe local dial-up number is 08790-166158."
+    TranslationText: "局域网拨号接入\n\n产生的电话费用由您自行承担。本公司不对您滥用此系统负责。欢迎使用我们的局域网。如果您不是授权用户，请立即断开连接，否则将面临法律诉讼和监禁。\n\n本地拨号号码为 08790-166158。"
+
+  - key: original_texts_0083
+    Text: "LAN DIAL-UP ACCESSED\n\nPhone charges incurred will be your own.\nOur company is not responsible for your misuse of this system.\nWelcome to our LAN.\nIf you are not an authorised user you must disconnect now or risk\nlegal action and jail time.\n\nThe local dial-up number is 09191-924105."
+    TranslationText: "局域网拨号接入\n\n产生的电话费用由您自行承担。本公司不对您滥用此系统负责。欢迎使用我们的局域网。如果您不是授权用户，请立即断开连接，否则将面临法律诉讼和监禁。\n\n本地拨号号码为 09191-924105。"
+
+  - key: original_texts_0084
+    Text: "LAN DIAL-UP ACCESSED\n\nPhone charges incurred will be your own.\nOur company is not responsible for your misuse of this system.\nWelcome to our LAN.\nIf you are not an authorised user you must disconnect now or risk\nlegal action and jail time.\n\nThe local dial-up number is 09334-450876."
+    TranslationText: "局域网拨号接入\n\n产生的电话费用由您自行承担。本公司不对您滥用此系统负责。欢迎使用我们的局域网。如果您不是授权用户，请立即断开连接，否则将面临法律诉讼和监禁。\n\n本地拨号号码为 09334-450876。"
+
+  - key: original_texts_0085
+    Text: "LOCK ACCESSED\n\nFull systems check: OK\nMaximum simultanious clients: 16\nMaximum available bandwidth: 200 Gq/sSecurity checks valid\n\nThis lock is DISABLED"
+    TranslationText: "锁访问\n\n系统全面检查：正常最大同时客户端数：16最大可用带宽：200 Gq/s安全检查有效\n\n此锁已禁用"
+
+  - key: original_texts_0086
+    Text: "Landmark Inc Public Access Server"
+    TranslationText: "Landmark Inc 公共访问服务器"
+
+  - key: original_texts_0087
+    Text: "MAIN SERVER ACCESSED\n\nExternal connection to Main Server granted.\nThis connection is being logged.\n\nIf you are not authorised to have access to this system\nthen you will be caught and prosecuted under the full force\nof the International Data Security Treaty, 2006."
+    TranslationText: "主服务器访问\n\n外部连接至主服务器已获授权。此连接将被记录。\n\n如果您未被授权访问此系统，您将被抓获并根据《国际数据安全条约》(2006) 受到起诉。"
+
+  - key: original_texts_0088
+    Text: "Micro Corporation Public Access Server"
+    TranslationText: "Micro Corporation 公共访问服务器"
+
+  - key: original_texts_0089
+    Text: "Moon Corp Public Access Server"
+    TranslationText: "Moon Corp 公共访问服务器"
+
+  - key: original_texts_0090
+    Text: "Network Software Public Access Server"
+    TranslationText: "Network Software 公共访问服务器"
+
+  - key: original_texts_0091
+    Text: "No external log-ins permitted.\nPlease leave now."
+    TranslationText: "禁止外部登录。请立即离开。"
+
+  - key: original_texts_0092
+    Text: "No public log-ons permitted"
+    TranslationText: "禁止公共登录"
+
+  - key: original_texts_0093
+    Text: "Objective Corporation Public Access Server"
+    TranslationText: "Objective Corporation 公共访问服务器"
+
+  - key: original_texts_0094
+    Text: "Once connected to the Uplink Test Machine, you will see the main log in screen. Since you do not have security clearance to use this machine, you will need to hack through this screen. Passwords can be broken in one of two ways - either using a dictionary hacker (which tries every english word from a large dictionary) or a password cracker, which takes longer but can break non-english-word passwords.\n\nRun your Password Breaker and target the password box. It will take around 10 seconds to break this password (security is low) and they will begin tracing you immediately."
+    TranslationText: "连接到 Uplink 测试机后，你将看到主登录画面。由于你没有使用该机的安全许可，你需要破解这个画面。密码可以通过两种方式破解：要么使用字典破解器（它会从一个大型词典中尝试所有英文单词），要么使用密码破解器，后者耗时更长但能破解非英文单词的密码。\n\n运行你的密码破解器并瞄准密码框。破解这个密码大约需要10秒（安全性较低），他们会立即开始追踪你。"
+
+  - key: original_texts_0095
+    Text: "Once you are in the system, you should have no trouble accessing the file server and downloading the file you need. (Just right-click on the file 'uplink test data' and select download, to copy it into your memory banks). In many cases this might not be so easy - you may find that Firewall or Proxy systems are running, which will prevent you from just copying files easily. You will learn to bypass these in time.\n\nOnce you've got the file, disconnect from the system as soon as possible.\nYou can now send it to the employer (by clicking on 'Reply' on the mission e-mail) and receive your payment, which in this case will be zero (it was only a test after all)."
+    TranslationText: "一旦进入系统，你应该能轻松访问文件服务器并下载所需文件。（只需右键点击文件“uplink test data”，选择下载，将其复制到你的内存库中）。很多情况下这并不容易——你可能会发现防火墙或代理系统正在运行，阻止你轻松复制文件。你会在日后学会绕过它们。\n\n拿到文件后，尽快断开与系统的连接。现在你可以将文件发送给雇主（点击任务邮件中的“回复”），并接收报酬，本例中为零（毕竟只是个测试）。"
+
+  - key: original_texts_0096
+    Text: "One possible direction for Uplink to go is shown in the film Mission:Impossible, starring Tom Cruise when he was a much younger actor and long before his terrible accident.\n\nThis film came out in the late 20th century, but the basic idea was that a squad of real people would enter the target site (eg a bank, corporation HQ etc) and they would be assisted by a tech guy on the outside. The tech guy would be running Uplink2, and he would be able to see the agents moving around the target site. He would have voice control over his squad. He would need to open doors, block elevator shafts, override building security, distract guards etc.\n\nSuccess would attract agents with better skills who could rob more advanced buildings and sites. Failure would lead to the arrest of the Agents under the guys command."
+    TranslationText: "Uplink 的一个可能发展方向体现在电影《碟中谍》中，由汤姆·克鲁斯主演，那时他还年轻得多，远在他可怕的事故之前。\n\n这部电影上映于20世纪末，但其基本构想是一队真人进入目标地点（例如银行、公司总部等），由外部的一名技术员协助。技术员运行Uplink2，能够看到特工在目标地点移动。他可以通过语音控制小队。他需要开门、封锁电梯井、覆盖楼宇安保、分散警卫注意力等。\n\n成功会吸引技能更高的特工，从而抢劫更高级的建筑和地点。失败则会导致其指挥下的特工被捕。"
+
+  - key: original_texts_0097
+    Text: "Online Labs Public Access Server"
+    TranslationText: "Online Labs 公共访问服务器"
+
+  - key: original_texts_0098
+    Text: "Optical Industries Public Access Server"
+    TranslationText: "Optical Industries 公共访问服务器"
+
+  - key: original_texts_0099
+    Text: "PDR-Net Networks Public Access Server"
+    TranslationText: "PDR-Net Networks 公共访问服务器"
+
+  - key: original_texts_0100
+    Text: "Primus Computers Public Access Server"
+    TranslationText: "Primus Computers 公共访问服务器"
+
+  - key: original_texts_0101
+    Text: "Produced by INTROVERSION SOFTWARE\n\nChris 'Abandon' Delay\nMark 'Monkey' Morris\nTom 'Blissfully-ignorant' Arundel\n\nWITH HELP FROM\nJohn 'Rotton-smell' Knottenbelt'\nGareth 'D-V-D' Sidebottom'\n\nDEVELOPMENT TIME : 816 days\nSOURCE CODE SIZE : 93102 lines\n\nA-N-D  C-O-U-N-T-I-N-G"
+    TranslationText: "由INTROVERSION SOFTWARE制作\n\nChris 'Abandon' Delay\nMark 'Monkey' Morris\nTom 'Blissfully-ignorant' Arundel\n\n特别感谢\nJohn 'Rotton-smell' Knottenbelt'\nGareth 'D-V-D' Sidebottom'\n\n开发时间：816天\n源代码行数：93102行\n\nA-N-D  C-O-U-N-T-I-N-G"
+
+  - key: original_texts_0102
+    Text: "Protovision Public Access Server"
+    TranslationText: "Protovision 公共访问服务器"
+
+  - key: original_texts_0103
+    Text: "Realware Associates Public Access Server"
+    TranslationText: "Realware Associates 公共访问服务器"
+
+  - key: original_texts_0104
+    Text: "Removed for security purposes\neffective from 12-02-2026"
+    TranslationText: "因安全原因移除，自2026-02-12起生效"
+
+  - key: original_texts_0105
+    Text: "Sample Company Public Access Server"
+    TranslationText: "Sample Company 公共访问服务器"
+
+  - key: original_texts_0106
+    Text: "SiliconValley Technology Public Access Server"
+    TranslationText: "SiliconValley Technology 公共访问服务器"
+
+  - key: original_texts_0107
+    Text: "Sync Plc Public Access Server"
+    TranslationText: "Sync Plc 公共访问服务器"
+
+  - key: original_texts_0108
+    Text: "TERMINAL ACCESSED\n\nPassword verification will be required\nfor further systems access.  All activity through these\nterminals is logged and analysed on a daily basis.\n\nIf you are not a registered employee of this company\nthen you must disconnect now, or legal charges may be\nbrought against you."
+    TranslationText: "终端已接入\n\n密码验证将是访问其他系统所必需的。所有通过这些终端的活动每天都会被记录和分析。\n\n如果您不是本公司的注册员工，请立即断开连接，否则可能面临法律诉讼。"
+
+  - key: original_texts_0109
+    Text: "THE ANDROMEDA FOUNDATION IS BUILT ON ITS CORE FIVE BELIEFS\n\n1. The Internet, once the saviour of free speech and anonymity, has been completely taken over by the evils of capitalism.\n\n2. The common man has been reduced to a series of numbers and his life has been made an item of public record.\n\n3. The Government is using the Internet to catalogue and control the population.\n\n4. The destruction of the Anonymity of the Internet has removed with it the last remnants of Human creativity.\n\n5. Fundamentally, the wide-spread usage of the Internet has led to a new class divide - Those that know, and those that do not."
+    TranslationText: "仙女座基金会建立在其五大核心信念之上\n\n1. 互联网曾是言论自由和匿名的救星，但现已完全被资本主义的邪恶所占据。\n\n2. 普通人被简化为一系列数字，其生活成为公开记录的一部分。\n\n3. 政府正利用互联网对人口进行分类和控制。\n\n4. 互联网匿名性的毁灭也随之带走了人类创造力的最后残余。\n\n5. 从根本上说，互联网的广泛使用导致了一种新的阶级分化——知道的人与不知道的人。"
+
+  - key: original_texts_0110
+    Text: "The IP address you specified did not \nhave a valid computer host.\n\nThe system may be temporarily out of action\nand may return shortly."
+    TranslationText: "您指定的IP地址没有有效的主机。该系统可能暂时不可用，但可能很快恢复。"
+
+  - key: original_texts_0111
+    Text: "The Uplink Test Mission requires you to connect to the Uplink Test Machine and steal a file. You should not connect directly to it - they would be able to trace you very quickly. Instead, you should bounce our call around the world.\nOpen the Communications map by clicking on the world map, top right. Click on a few other nodes to bounce through them. Bounce through at least 3 other nodes before the Uplink Test Machine. Click on the connect button to connect to the target computer.\n\nNow would be a good time to start up your TraceTracker (click the software menu bottom left). This tool will tell you if you are being traced. Once you start hacking, you'll have a couple of minutes before they trace you and cut you off. In the real world, this would get you in trouble."
+    TranslationText: "Uplink测试任务要求你连接到Uplink测试机并窃取一个文件。你不应该直接连接——他们会很快追踪到你。相反，你应该通过世界各地的节点反弹你的连接。点击右上角的世界地图打开通讯地图。点击几个其他节点来反弹通过它们。在连接Uplink测试机之前至少反弹3个节点。点击连接按钮连接到目标电脑。现在是启动TraceTracker的好时机（点击左下角的软件菜单）。这个工具会告诉你是否被追踪。一旦开始入侵，你将有几分钟时间在他们追踪并切断你之前完成任务。在现实中，这会让你陷入麻烦。"
+
+  - key: original_texts_0112
+    Text: "The Uplink test mission is the easiest mission you will ever attempt. Once you feel good enough, connect to the Uplink Internal Services Machine and go to the Missions section. You will see some missions that are already available. You may be able to auto-accept some of them, and you will need to contact the employer to accept others. As your rating increases, more and more missions will appear here. You will find that you will need to upgrade your hardware and software before the more complex missions can be attempted."
+    TranslationText: "Uplink测试任务是你将尝试的最简单任务。当你觉得足够熟练后，连接到Uplink内部服务机并前往任务区。你会看到一些已经可用的任务。有些任务可以自动接受，有些则需要联系雇主来接受。随着你的等级提升，更多任务将出现在这里。你会发现在尝试更复杂的任务之前需要升级你的硬件和软件。"
+
+  - key: original_texts_0113
+    Text: "The aim of this site is to serve as a repository for all ideas and documents relating to the design of the next Uplink product, to be released by Introversion Software.\n\nCurrently nothing is finalised, other than the sequel to Uplink must be a hacking tool of a similar nature to Uplink itself.\n\nIf any employees have any good ideas, please email them to the company designer. Please use his real-world address, as his Uplink email address is under almost constant surveillance from federal agents and hackers, and any good ideas will no doubt be stolen.\n\nContact Chris at chris@introversion.co.uk"
+    TranslationText: "本网站旨在作为所有与Introversion Software即将发布的下一代Uplink产品设计相关的想法和文档的存储库。\n\n目前除了Uplink的续作必须是与Uplink本身性质相似的黑客工具外，其他尚未确定。\n\n如果任何员工有好主意，请通过电子邮件发送给公司设计师。请使用他的真实地址，因为他的Uplink电子邮件地址几乎一直受到联邦特工和黑客的监视，任何好主意无疑都会被窃取。\n\n联系Chris：chris@introversion.co.uk"
+
+  - key: original_texts_0114
+    Text: "The basic tools that you will require for the Uplink Test mission will also be required for almost every other type of mission, so you will not be wasting your money when you buy these. We recommend you purchase these tools immediately as they will be essential.\n\nPassword Breaker (V1.0) - You will need this to break through password protection screens.\nLog Deleter (V1.0) - For removing traces of your actions.\nTrace Tracker (V2.0) - Will allow you to monitor your communication lines, so you will know when you are about to be traced. We recommend version 2.0 for beginners as it will show you the percentage of your connection that has been traced.\n\nYou can purchase all of these items with your starting loan, from the 'App Upgrades' section of this site."
+    TranslationText: "执行Uplink测试任务所需的基本工具几乎也是其他所有任务类型所必需的，因此购买它们不会浪费钱。我们建议您立即购买这些工具，因为它们至关重要。\n\nPassword Breaker (V1.0) - 用于突破密码保护屏幕。Log Deleter (V1.0) - 用于清除操作痕迹。Trace Tracker (V2.0) - 允许您监控通信线路，从而知道何时将被追踪。我们建议初学者使用2.0版，因为它会显示连接被追踪的百分比。\n\n您可以使用启动贷款从本网站的'App Upgrades'部分购买所有这些物品。"
+
+  - key: original_texts_0115
+    Text: "The computer you tried to access will not accept external connections.\nOnly connections from trusted internal systems will be allowed to connect.\n\nIf you wish to establish a connection to this system,\nyou must first route your connection through a trusted system owned by the same company."
+    TranslationText: "您尝试访问的计算机不接受外部连接。仅允许来自可信内部系统的连接。\n\n如果您希望与此系统建立连接，必须首先通过同一公司拥有的可信系统路由您的连接。"
+
+  - key: original_texts_0116
+    Text: "The final step in any hack is to cover your tracks. Access the log banks and run your log deleter. Remember to keep an eye on the trace tracker. Locate the logs that you have created from your actions (especially the ones that detail where your connection came from) and target your log deleter on them. The logs will be deleted but will leave a clear marker behind. More advanced versions of the log deleter can cover your tracks better, but this will be sufficient for now.\n\nIn the real world of hacking, you would probably not delete the logs on the target machine - you would not have time. Instead, you would bounce your connection through a system on which you have admin access. After the hack, you would connect to that system and remove those logs in safety - breaking the chain of logs between yourself and the target."
+    TranslationText: "任何入侵的最后一步都是消除痕迹。访问日志库并运行日志删除器。记得注意追踪追踪器。找到您操作产生的日志（特别是那些详细记录连接来源的日志），并将日志删除器对准它们。日志将被删除，但会留下明显的标记。更高级的日志删除器能更好地掩盖痕迹，但目前这个也足够。\n\n在现实的黑客世界中，您可能不会删除目标机器上的日志——没有时间。相反，您会通过一个拥有管理员权限的系统跳转连接。入侵后，您再连接到那个系统并安全地删除那些日志——切断您与目标之间的日志链。"
+
+  - key: original_texts_0117
+    Text: "The founder of Introversion Software believes the definitive version of Uplink could only be achieved as an online massively-muliplayer universe. When a player launches Uplink2, it would connect to a global network of Uplink2 clients. Each agent would be able to attack other Agent computer systems and steal things from them. A number of 'core' systems would be run by Introversion Software, including most of the Government systems. Agents would need to work in teams to properly hack the well guarded systems.\n\nAgents would also need to defend their own systems from hackers. In effect, it would be similar in design to Napster - everyone can see everyone else on the Uplink Network.\n\nIt is not clear what the legal situation would be - could anyone actually be prosecuted under this system?"
+    TranslationText: "Introversion Software的创始人认为，Uplink的最终版本只能通过在线大型多人在线宇宙来实现。当玩家启动Uplink2时，它将连接到全球的Uplink2客户端网络。每个特工都可以攻击其他特工的计算机系统并窃取物品。一些'核心'系统将由Introversion Software运行，包括大部分政府系统。特工们需要团队合作才能成功入侵防护严密的系统。\n\n特工们还需要保护自己的系统免受黑客攻击。实际上，它在设计上类似于Napster——每个人都可以在Uplink网络上看到其他人。\n\n目前尚不清楚法律情况——在这种系统下是否真的有人会被起诉？"
+
+  - key: original_texts_0118
+    Text: "The transfer was completed successfully."
+    TranslationText: "转账成功完成。"
+
+  - key: original_texts_0119
+    Text: "The transfer was not completed successfully.\nPlease contact the bank administrator."
+    TranslationText: "转账未成功完成。请联系银行管理员。"
+
+  - key: original_texts_0120
+    Text: "This is a Government owned computer system - all attempts at\nillegal access will be severely punished to the full extent of the law.\n\nAn Elliptic-Curve encryption cypher will be required for full system access.\n\nValid User Accounts\n====================\n\nadmin     - Complete system wide access\nreadwrite  - Read/Write access to all records\nreadonly   - Read only access to all records"
+    TranslationText: "这是政府拥有的计算机系统——所有非法访问的企图都将受到法律的严惩。\n\n完全系统访问需要椭圆曲线加密密码。\n\n有效用户账号====================\n\nadmin     - 完全系统级访问readwrite  - 所有记录的读/写访问readonly   - 所有记录的只读访问"
+
+  - key: original_texts_0121
+    Text: "This is a Government owned computer system - all attempts at\nillegal access will be severely punished to the full extent of the law.\n\nValid User Accounts\n====================\n\nadmin    - Complete system wide access\nreadwrite  - Read/Write access to all records\nreadonly  - Read only access to all records"
+    TranslationText: "这是政府拥有的计算机系统——所有非法访问的企图都将受到法律的严惩。\n\n有效用户账号====================\n\nadmin    - 完全系统级访问readwrite  - 所有记录的读/写访问readonly  - 所有记录的只读访问"
+
+  - key: original_texts_0122
+    Text: "This section of the help documents is designed to help new Uplink Agents with their first few hours online.\n\nWe will start with the Uplink Test Mission. You will notice this mission has already been given to you (it is given to all new agents) and you can read the details by clicking on its icon at the bottom right of the screen. This mission is the perfect opportunity to test yourself against real computer defenses, without risking jail time.\n\nWe will go over the basic equipment needed, how to do the mission, and how to aquire more missions afterwards."
+    TranslationText: "本帮助文档部分旨在帮助新Uplink特工在线的最初几个小时。\n\n我们从Uplink测试任务开始。您会注意到该任务已分配给您（所有新特工都会收到），您可以通过点击屏幕右下角的图标查看详细信息。这个任务是测试自己对抗真实计算机防御的绝佳机会，且没有入狱风险。\n\n我们将介绍所需的基本设备、如何执行任务以及之后如何获取更多任务。"
+
+  - key: original_texts_0123
+    Text: "Unity Inc Public Access Server"
+    TranslationText: "Unity Inc公共访问服务器"
+
+  - key: original_texts_0124
+    Text: "Welcome to the International Stock Market trading System.\nThis system is open to all, however you will need an access account if you wish to trade in shares.\n\nSelect 'new user' from the menu to create a new account.\nLog in as 'guest', password 'guest' to browse share prices.\nOtherwise, use your provided log in name and password."
+    TranslationText: "欢迎来到国际股票市场交易系统。本系统对所有人开放，但如果您希望交易股票，则需要一个访问账户。\n\n从菜单中选择'new user'创建新账户。以'guest'登录，密码'guest'浏览股价。否则，使用提供的登录名和密码。"
+
+  - key: original_texts_0125
+    Text: "Welcome to the Uplink Public Access Server.\n\nUplink Corporation maintains the largest list of freelance agents in the world, and we have operated for the last decade with a flawless record of satisfied customers and successful agents. Our company acts as an anonymous job centre, bringing corporations together with agents who can work for them. Our company also provides rental of essential gateway computers to all agents, which allow unparalleled security in a high risk environment.\n\nYou are here because you wish to join this company."
+    TranslationText: "欢迎来到Uplink公共访问服务器。\n\nUplink公司拥有全球最大的自由特工列表，过去十年间，我们以零失误的记录服务客户，并帮助特工成功完成任务。我公司作为匿名工作中心，连接企业与可为其工作的特工。同时，我们为所有特工提供必要的网关计算机租赁服务，在高风险环境中提供无与伦比的安全性。\n\n您在此是因为希望加入本公司。"
+
+  - key: original_texts_0126
+    Text: "Welcome, employee\nAll design documents relating to the forthcoming Introversion title\ncodenamed 'Uplink2: TERMINAL' are to be copied to this site\nfor easy access by all employees.\n\nAll data on this site is strictly confidential."
+    TranslationText: "欢迎，雇员所有与即将推出的Introversion作品（代号'Uplink2: TERMINAL'）相关的设计文档均需复制至此站点，以便所有员工访问。\n\n此站点上的所有数据均为严格保密。"
+
+  - key: original_texts_0127
+    Text: "Wireless connection successfully established.\nChecking receiver systems : OK\nChecking frequency range : OK\nIncoming signal strength : 90%\n\nMaximum system bandwidth : 50Gq/s\nMaximum system latency : 400ms"
+    TranslationText: "无线连接已成功建立。检查接收系统：OK检查频率范围：OK传入信号强度：90%\n\n最大系统带宽：50Gq/s最大系统延迟：400ms"
+
+  - key: original_texts_0128
+    Text: "Worldwide Associates Public Access Server"
+    TranslationText: "Worldwide Associates 公共访问服务器"
+
+  - key: original_texts_0129
+    Text: "Your account has been closed.\nClick OK to return to the main menu."
+    TranslationText: "您的账户已关闭。点击OK返回主菜单。"
+
+  - key: original_texts_0130
+    Text: "Your new account has been created."
+    TranslationText: "您的新账户已创建。"
+
+  - key: original_texts_0131
+    Text: "Your new user account has been created successfully.\nYou are now authorised to trade shares on this system."
+    TranslationText: "您的新用户账户已成功创建。您现在可以在此系统上交易股票。"
+
+  - key: original_texts_0132
+    Text: "Zion Computers Public Access Server"
+    TranslationText: "Zion Computers 公共访问服务器"

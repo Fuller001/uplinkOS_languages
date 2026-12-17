@@ -1,0 +1,499 @@
+# Generated from OriginalText.
+# Source: OriginalScreensText.yml
+# Translation values intentionally mirror the original text as placeholders.
+entries:
+  - key: original_screens_0001
+    Text: "\n\n\n\n\n\n\nServe the public trust\nProtect the innocent\nUphold the law\n(Classified)"
+    TranslationText: "\n\n服务公众信任保护无辜者维护法律（机密）"
+
+  - key: original_screens_0002
+    Text: "\n\n\n\n\n                            THE TIME IS NEAR"
+    TranslationText: "\n\n                            时刻将至"
+
+  - key: original_screens_0003
+    Text: "A gateway computer gives total physical anonymity to all Uplink Agents who use them. A gateway computer is programmed to automatically disconnect any connection that has been traced back to the Gateway, thus ensuring that an agents physical location can n"
+    TranslationText: "网关计算机为所有使用它的Uplink用户提供完全物理匿名。网关计算机被编程为自动断开任何追踪到网关的连接，从而确保用户的物理位置无法被追踪。"
+
+  - key: original_screens_0004
+    Text: "ARC Public Access Server"
+    TranslationText: "ARC公共接入服务器"
+
+  - key: original_screens_0005
+    Text: "ATTENTION\n\nThis computer system has been seized\nby the United States Secret Service\nin the interests of National Security.\n\n\nYour IP has been logged."
+    TranslationText: "注意\n\n本计算机系统已被美国特勤局以国家安全为由查封。\n\n您的IP已被记录。"
+
+  - key: original_screens_0006
+    Text: "AUTHENTICATION SERVER ACCESSED\n\nAuthentication Server dedicated server software running\nOne user currently detected online\nIncoming ports check OK\nOutgoing ports check OK\nTarget Lock systems check OK\n\nIf you are not the system administrator you must disco"
+    TranslationText: "认证服务器已访问\n\n认证服务器专用软件运行中当前检测到一名在线用户入站端口检查正常出站端口检查正常目标锁定系统检查正常\n\n如果您不是系统管理员，必须立即断开连接。"
+
+  - key: original_screens_0007
+    Text: "Adelphi Inc Public Access Server"
+    TranslationText: "Adelphi Inc公共接入服务器"
+
+  - key: original_screens_0008
+    Text: "Advanced Solutions Public Access Server"
+    TranslationText: "Advanced Solutions公共接入服务器"
+
+  - key: original_screens_0009
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator."
+    TranslationText: "所有安全验证均已通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。"
+
+  - key: original_screens_0010
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nA little bit more placed text"
+    TranslationText: "所有安全验证均已通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n额外添加的文字"
+
+  - key: original_screens_0011
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nLocal Dial up number: 06272-544949"
+    TranslationText: "所有安全验证均已通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n本地拨号号码：06272-544949"
+
+  - key: original_screens_0012
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nLocal Dial-up number : 00136-484659"
+    TranslationText: "所有安全验证均已通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n本地拨号号码：00136-484659"
+
+  - key: original_screens_0013
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nLocal Dial-up number : 01849-461106"
+    TranslationText: "所有安全验证均已通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n本地拨号号码：01849-461106"
+
+  - key: original_screens_0014
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nLocal Dial-up number : 04321-389545"
+    TranslationText: "所有安全验证均已通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n本地拨号号码：04321-389545"
+
+  - key: original_screens_0015
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nLocal Dial-up number : 06626-580235"
+    TranslationText: "所有安全验证均已通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n本地拨号号码：06626-580235"
+
+  - key: original_screens_0016
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nLocal Dial-up number : 07209-719127"
+    TranslationText: "所有安全验证均已通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n本地拨号号码：07209-719127"
+
+  - key: original_screens_0017
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nLocal Dial-up number : 07405-527102"
+    TranslationText: "所有安全验证均已通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n本地拨号号码：07405-527102"
+
+  - key: original_screens_0018
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nRadio Receiver Frequency : 140.3 Ghz"
+    TranslationText: "所有安全验证均已通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n无线电接收频率：140.3 Ghz"
+
+  - key: original_screens_0019
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nRadio Receiver Frequency : 145.8 Ghz"
+    TranslationText: "所有安全验证均已通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n无线电接收频率：145.8 Ghz"
+
+  - key: original_screens_0020
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nRadio Receiver Frequency : 147.0 Ghz"
+    TranslationText: "所有安全验证均已通过。您现在已被授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n无线电接收频率：147.0 Ghz"
+
+  - key: original_screens_0021
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nRadio Receiver Frequency : 159.4 Ghz"
+    TranslationText: "所有安全验证通过。您现在已获授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n无线电接收频率：159.4 Ghz"
+
+  - key: original_screens_0022
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nRadio Receiver Frequency : 160.2 Ghz"
+    TranslationText: "所有安全验证通过。您现在已获授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n无线电接收频率：160.2 Ghz"
+
+  - key: original_screens_0023
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nRadio Receiver Frequency : 163.5 Ghz"
+    TranslationText: "所有安全验证通过。您现在已获授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n无线电接收频率：163.5 Ghz"
+
+  - key: original_screens_0024
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nRadio Receiver Frequency : 163.7 Ghz"
+    TranslationText: "所有安全验证通过。您现在已获授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n无线电接收频率：163.7 Ghz"
+
+  - key: original_screens_0025
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nRadio Receiver Frequency : 166.1 Ghz"
+    TranslationText: "所有安全验证通过。您现在已获授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n无线电接收频率：166.1 Ghz"
+
+  - key: original_screens_0026
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nRadio Receiver Frequency : 168.2 Ghz"
+    TranslationText: "所有安全验证通过。您现在已获授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n无线电接收频率：168.2 Ghz"
+
+  - key: original_screens_0027
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nRadio Receiver Frequency : 169.8 Ghz"
+    TranslationText: "所有安全验证通过。您现在已获授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n无线电接收频率：169.8 Ghz"
+
+  - key: original_screens_0028
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nRadio Receiver Frequency : 171.8 Ghz"
+    TranslationText: "所有安全验证通过。您现在已获授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n无线电接收频率：171.8 Ghz"
+
+  - key: original_screens_0029
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nRadio Receiver Frequency : 172.5 Ghz"
+    TranslationText: "所有安全验证通过。您现在已获授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n无线电接收频率：172.5 Ghz"
+
+  - key: original_screens_0030
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nRadio Receiver Frequency : 173.2 Ghz"
+    TranslationText: "所有安全验证通过。您现在已获授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n无线电接收频率：173.2 Ghz"
+
+  - key: original_screens_0031
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nRadio Receiver Frequency : 175.8 Ghz"
+    TranslationText: "所有安全验证通过。您现在已获授权使用此终端系统。\n\n请尊重其他用户的意愿和需求，并向系统管理员报告任何可疑的非法活动。\n\n无线电接收频率：175.8 Ghz"
+
+  - key: original_screens_0032
+    Text: "All security verification checks out OK.\nYou are now authorised to use this Terminal system.\n\nPlease respect the wishes and needs of other users,\nand report any suspected illegal activity to the\nsystem administrator.\n\nSome specially placed text"
+    TranslationText: "一些特殊放置的文本"
+
+  - key: original_screens_0033
+    Text: "Angel Systems Public Access Server"
+    TranslationText: "Angel Systems 公共访问服务器"
+
+  - key: original_screens_0034
+    Text: "Around 15 years ago a film was released in what was then called Hollywood, called Johnny Mnemonic. The film was almost universally hated, however it did contain some fantastic visulisations of the Internet of 2010. It is frequently hilarious to see how in"
+    TranslationText: "大约15年前，一部电影在当时的所谓好莱坞上映，名为《Johnny Mnemonic》。这部电影几乎普遍不受欢迎，但它确实包含了一些对2010年互联网的精彩可视化表现。经常让人忍俊不禁的是，看到"
+
+  - key: original_screens_0035
+    Text: "Arunmor Public Access Server"
+    TranslationText: "Arunmor 公共访问服务器"
+
+  - key: original_screens_0036
+    Text: "As you accept more work from Uplink Corporation you will encounter more and more security systems of different types and strengths. All security systems are designed with one primary goal - to keep you out, and as an Agent you must learn to bypass them."
+    TranslationText: "随着你接受Uplink Corporation的更多工作，你将遇到越来越多不同类型和强度的安全系统。所有安全系统都旨在实现一个主要目标——阻止你进入，作为特工，你必须学会绕过它们。"
+
+  - key: original_screens_0037
+    Text: "Assasination mission. The target is flying on a chartered flight. Agent has to hack into airport system and find out which flight the target is on. Then hack into air-traffic control and cause the plane to crash.\n\nPower grids. A terrorist group is plannin"
+    TranslationText: "暗杀任务。目标乘坐包机飞行。特工需入侵机场系统找出目标所在航班，然后入侵空中交通管制系统导致飞机坠毁。\n\n电网。一个恐怖组织正在计划"
+
+  - key: original_screens_0038
+    Text: "At some point I would like one of our members to perform a postmortem on Uplink itself, and come up with a list of possible improvements.\n\n<todo>"
+    TranslationText: "我希望我们中的某位成员能在某个时候对Uplink本身进行事后分析，并提出可能的改进列表。\n\n<todo>"
+
+  - key: original_screens_0039
+    Text: "Atlantic Corporation Public Access Server"
+    TranslationText: "Atlantic Corporation 公共访问服务器"
+
+  - key: original_screens_0040
+    Text: "Biometric Developments Public Access Server"
+    TranslationText: "Biometric Developments 公共访问服务器"
+
+  - key: original_screens_0041
+    Text: "CDU Developments Public Access Server"
+    TranslationText: "CDU Developments 公共访问服务器"
+
+  - key: original_screens_0042
+    Text: "Congratulations agent - your are now using your new gateway and your old one is already being dismantled.\n\nIf you view your hardware profile you should see the new gateway in place.\nIf you experience any problems with this new system, please get in contac"
+    TranslationText: "祝贺你，特工——你现在正在使用新的网关，旧的网关正在被拆除。\n\n如果你查看硬件配置文件，应该会看到新的网关已就位。如果你在使用新系统时遇到任何问题，请联系"
+
+  - key: original_screens_0043
+    Text: "Connection terminated by Gateway"
+    TranslationText: "连接已由网关终止"
+
+  - key: original_screens_0044
+    Text: "Connection terminated by remote host"
+    TranslationText: "连接已由远程主机终止"
+
+  - key: original_screens_0045
+    Text: "Creative Tech Public Access Server"
+    TranslationText: "Creative Tech 公共访问服务器"
+
+  - key: original_screens_0046
+    Text: "Ctrl+O - Open the App Menu\nCtrl+E - Open the E-Mail Window\nCtrl+F - Open the Files Manager Window\nCtrl+L - Open the LAN View\nF1 - Go to this Help Directory\nF2 - Open the User Status Window\nF3 - Open the Gateway Status Window\nQ/W/E/R - Game Speed Paused/No"
+    TranslationText: "Ctrl+O - 打开应用菜单Ctrl+E - 打开邮件窗口Ctrl+F - 打开文件管理器窗口Ctrl+L - 打开局域网视图F1 - 转到此帮助目录F2 - 打开用户状态窗口F3 - 打开网关状态窗口Q/W/E/R - 游戏速度暂停/正常"
+
+  - key: original_screens_0047
+    Text: "Cyberlink Microsystems Public Access Server"
+    TranslationText: "Cyberlink Microsystems 公共访问服务器"
+
+  - key: original_screens_0048
+    Text: "Darwin Research Associates Public Access Server"
+    TranslationText: "Darwin Research Associates 公共访问服务器"
+
+  - key: original_screens_0049
+    Text: "Datatek Computers Public Access Server"
+    TranslationText: "Datatek Computers 公共访问服务器"
+
+  - key: original_screens_0050
+    Text: "Digital Solutions Public Access Server"
+    TranslationText: "Digital Solutions 公共访问服务器"
+
+  - key: original_screens_0051
+    Text: "EXTERNAL ROUTER ACCESSED\n\nYou have accessed the Local Area Network of our company.\nThis system is not open to external connections from the Net.\n\nIf you reached this page in error, please disconnect now.\n\n\nYour IP has been logged.\nIf you continue to conne"
+    TranslationText: "外部路由器已访问\n\n您已访问本公司的局域网。此系统不允许来自网络的的外部连接。\n\n如果您误入此页面，请立即断开连接。\n\n您的IP已被记录。如果您继续连接"
+
+  - key: original_screens_0052
+    Text: "Elite Tech Public Access Server"
+    TranslationText: "Elite Tech 公共访问服务器"
+
+  - key: original_screens_0053
+    Text: "Excel Systems Public Access Server"
+    TranslationText: "Excel Systems 公共访问服务器"
+
+  - key: original_screens_0054
+    Text: "Faced with the growing threat of hackers, many companies have begun using Elliptic Curve Cryptography. A user on a system must input a large block of data in sequence, synchronised with the system. This cannot be done by hand - the timings must be perfect"
+    TranslationText: "面对日益增长的黑客威胁，许多公司开始使用椭圆曲线密码学。系统用户必须按顺序输入大量数据块，并与系统同步。这无法手动完成 - 时间必须完美配合"
+
+  - key: original_screens_0055
+    Text: "Genetic Computers Public Access Server"
+    TranslationText: "Genetic Computers 公共访问服务器"
+
+  - key: original_screens_0056
+    Text: "Getting warmmmmm ;)\nWhat was the IP of Introversion Software again?"
+    TranslationText: "越来越近了 ;)Introversion Software 的IP是多少来着？"
+
+  - key: original_screens_0057
+    Text: "Global Networks Public Access Server"
+    TranslationText: "Global Networks 公共接入服务器"
+
+  - key: original_screens_0058
+    Text: "Government Public Access Server"
+    TranslationText: "政府公共接入服务器"
+
+  - key: original_screens_0059
+    Text: "HighEnd Corporation Public Access Server"
+    TranslationText: "HighEnd Corporation 公共接入服务器"
+
+  - key: original_screens_0060
+    Text: "Hummingbird Developments Public Access Server"
+    TranslationText: "Hummingbird Developments 公共接入服务器"
+
+  - key: original_screens_0061
+    Text: "INTERNAL HUB ACCESSED\n\nHUB Internal Operating system Active\nIncoming connections Active\nOutgoing connections Active\n\nMaximum HUB bandwidth : 1000 Gq/s\nPeak latency : 10ms\nPacket collisions detected : None\n\nAll systems operational"
+    TranslationText: "内部中枢已接入\n\n中枢内部操作系统 激活传入连接 激活传出连接 激活\n\n最大中枢带宽：1000 Gq/s峰值延迟：10ms检测到数据包冲突：无\n\n所有系统运行正常"
+
+  - key: original_screens_0062
+    Text: "Ingenius Software Public Access Server"
+    TranslationText: "Ingenius Software 公共接入服务器"
+
+  - key: original_screens_0063
+    Text: "Intraware Systems Public Access Server"
+    TranslationText: "Intraware Systems 公共接入服务器"
+
+  - key: original_screens_0064
+    Text: "It is heartening to know that we are not alone in our beliefs.\n\nThe Andromeda group has the support of a number of high profile people and organisations.\n\nThis puts us in a situation where we can make a real difference.\n\nThe time is near."
+    TranslationText: "得知我们的信念并不孤单，令人振奋。\n\n安德洛墨达集团得到了许多知名人士和组织的支持。\n\n这使我们能够真正有所作为。\n\n时机已近。"
+
+  - key: original_screens_0065
+    Text: "Jupiter Plc Public Access Server"
+    TranslationText: "Jupiter Plc 公共接入服务器"
+
+  - key: original_screens_0066
+    Text: "LAN DIAL-UP ACCESSED\n\nPhone charges incurred will be your own.\nOur company is not responsible for your misuse of this system.\nWelcome to our LAN.\nIf you are not an authorised user you must disconnect now or risk\nlegal action and jail time.\n\nThe local dial"
+    TranslationText: "局域网拨号已接入\n\n产生的电话费用由您自行承担。本公司不对您滥用此系统负责。欢迎使用我们的局域网。如果您不是授权用户，请立即断开连接，否则将面临法律诉讼和监禁。\n\n本地拨号"
+
+  - key: original_screens_0067
+    Text: "LOCK ACCESSED\n\nFull systems check: OK\nMaximum simultanious clients: 16\nMaximum available bandwidth: 200 Gq/sSecurity checks valid\n\nThis lock is DISABLED"
+    TranslationText: "锁定已接入\n\n全面系统检查：正常最大同时客户端数：16最大可用带宽：200 Gq/s安全检查有效\n\n此锁定已禁用"
+
+  - key: original_screens_0068
+    Text: "Logical Technology Public Access Server"
+    TranslationText: "Logical Technology 公共接入服务器"
+
+  - key: original_screens_0069
+    Text: "MAF Associates Public Access Server"
+    TranslationText: "MAF Associates 公共访问服务器"
+
+  - key: original_screens_0070
+    Text: "MAIN SERVER ACCESSED\n\nExternal connection to Main Server granted.\nThis connection is being logged.\n\nIf you are not authorised to have access to this system\nthen you will be caught and prosecuted under the full force\nof the International Data Security Trea"
+    TranslationText: "主服务器已访问\n\n已获准外部连接到主服务器。此连接正在被记录。\n\n如果你未经授权访问此系统，你将根据《国际数据安全条约》的全部效力被逮捕并起诉。"
+
+  - key: original_screens_0071
+    Text: "Many systems that require a specific person to log in use Voice Print technology. The users voice is first sampled and analysed by the company, then digitised and encrypted onto their system. When that person logs in, he reproduces a certain phrase or set"
+    TranslationText: "许多需要特定人员登录的系统使用声纹技术。用户的语音首先由公司采样和分析，然后数字化并加密到其系统中。当该人员登录时，他会复述某个短语或一组词语。"
+
+  - key: original_screens_0072
+    Text: "MediaNet Associates Public Access Server"
+    TranslationText: "MediaNet Associates 公共访问服务器"
+
+  - key: original_screens_0073
+    Text: "Monitor systems are designed to detect unauthorised activity. They are usually triggered when a user attempts to hack a password, or makes use of the Admin account, or starts deleting files. Once they have detected illegal activity they will sound the ala"
+    TranslationText: "监控系统旨在检测未授权活动。它们通常在用户尝试破解密码、使用管理员账户或开始删除文件时触发。一旦检测到非法活动，它们就会发出警报。"
+
+  - key: original_screens_0074
+    Text: "Moon Computers Public Access Server"
+    TranslationText: "Moon Computers 公共访问服务器"
+
+  - key: original_screens_0075
+    Text: "Neoware Corp Public Access Server"
+    TranslationText: "Neoware Corp 公共访问服务器"
+
+  - key: original_screens_0076
+    Text: "No external log-ins permitted.\nPlease leave now."
+    TranslationText: "禁止外部登录。请立即离开。"
+
+  - key: original_screens_0077
+    Text: "No public log-ons permitted"
+    TranslationText: "禁止公共登录"
+
+  - key: original_screens_0078
+    Text: "One possible direction for Uplink to go is shown in the film Mission:Impossible, starring Tom Cruise when he was a much younger actor and long before his terrible accident.\n\nThis film came out in the late 20th century, but the basic idea was that a squad "
+    TranslationText: "Uplink 可能的一个发展方向在电影《碟中谍》中有所展现，该片由汤姆·克鲁斯主演，那时他还是个年轻得多的演员，且远在他那可怕的事故之前。\n\n这部电影于20世纪末上映，但其基本概念是一个小队..."
+
+  - key: original_screens_0079
+    Text: "Optical Computers Public Access Server"
+    TranslationText: "Optical Computers 公共访问服务器"
+
+  - key: original_screens_0080
+    Text: "P-Logic Tech Public Access Server"
+    TranslationText: "P-Logic Tech 公共访问服务器"
+
+  - key: original_screens_0081
+    Text: "PDR-Net Technology Public Access Server"
+    TranslationText: "PDR-Net 技术公共访问服务器"
+
+  - key: original_screens_0082
+    Text: "Primus Technology Public Access Server"
+    TranslationText: "Primus 技术公共访问服务器"
+
+  - key: original_screens_0083
+    Text: "Produced by INTROVERSION SOFTWARE\n\nChris 'Abandon' Delay\nMark 'Monkey' Morris\nTom 'Blissfully-ignorant' Arundel\n\nWITH HELP FROM\nJohn 'Rotton-smell' Knottenbelt'\nGareth 'D-V-D' Sidebottom'\n\nDEVELOPMENT TIME : 816 days\nSOURCE CODE SIZE : 93102 lines\n\nA-N-D "
+    TranslationText: "由INTROVERSION SOFTWARE制作\n\nChris 'Abandon' Delay\nMark 'Monkey' Morris\nTom 'Blissfully-ignorant' Arundel\n\n特别感谢\nJohn 'Rotton-smell' Knottenbelt'\nGareth 'D-V-D' Sidebottom'\n\n开发时间：816天\n源代码行数：93102行\n\nA-N-D "
+
+  - key: original_screens_0084
+    Text: "Protovision Public Access Server"
+    TranslationText: "Protovision 公共访问服务器"
+
+  - key: original_screens_0085
+    Text: "Quadra Microsystems Public Access Server"
+    TranslationText: "Quadra Microsystems 公共访问服务器"
+
+  - key: original_screens_0086
+    Text: "Removed for security purposes\neffective from 12-02-2026"
+    TranslationText: "因安全原因已移除自 12-02-2026 起生效"
+
+  - key: original_screens_0087
+    Text: "SIM Networks Public Access Server"
+    TranslationText: "SIM Networks 公共访问服务器"
+
+  - key: original_screens_0088
+    Text: "Sample Company Public Access Server"
+    TranslationText: "Sample Company 公共访问服务器"
+
+  - key: original_screens_0089
+    Text: "Signi Developments Public Access Server"
+    TranslationText: "Signi Developments 公共访问服务器"
+
+  - key: original_screens_0090
+    Text: "SiliconValley Industries Public Access Server"
+    TranslationText: "SiliconValley Industries 公共访问服务器"
+
+  - key: original_screens_0091
+    Text: "TERMINAL ACCESSED\n\nPassword verification will be required\nfor further systems access.  All activity through these\nterminals is logged and analysed on a daily basis.\n\nIf you are not a registered employee of this company\nthen you must disconnect now, or leg"
+    TranslationText: "终端已接入\n\n访问其他系统需要密码验证。通过这些终端的所有活动都会被记录并每日分析。\n\n如果您不是本公司的注册员工则必须立即断开连接，否则将面临法律"
+
+  - key: original_screens_0092
+    Text: "THE ANDROMEDA FOUNDATION IS BUILT ON ITS CORE FIVE BELIEFS\n\n1. The Internet, once the saviour of free speech and anonymity, has been completely taken over by the evils of capitalism.\n\n2. The common man has been reduced to a series of numbers and his life "
+    TranslationText: "ANDROMEDA FOUNDATION 基于其五大核心信念\n\n1. 互联网，曾经是言论自由和匿名的救星，已被资本主义的邪恶完全接管。\n\n2. 普通人已被简化为一系列数字，他的生活 "
+
+  - key: original_screens_0093
+    Text: "Terra Software Public Access Server"
+    TranslationText: "Terra Software 公共访问服务器"
+
+  - key: original_screens_0094
+    Text: "The IP address you specified did not \nhave a valid computer host.\n\nThe system may be temporarily out of action\nand may return shortly."
+    TranslationText: "您指定的IP地址没有有效的计算机主机。\n\n系统可能暂时离线不久后可能会恢复。"
+
+  - key: original_screens_0095
+    Text: "The aim of this site is to serve as a repository for all ideas and documents relating to the design of the next Uplink product, to be released by Introversion Software.\n\nCurrently nothing is finalised, other than the sequel to Uplink must be a hacking too"
+    TranslationText: "本网站旨在作为所有与Introversion Software即将发布的下一个Uplink产品设计相关的想法和文档的存储库。\n\n目前除Uplink续作必须是一款黑客游戏外，尚未最终确定任何内容。"
+
+  - key: original_screens_0096
+    Text: "The computer you tried to access will not accept external connections.\nOnly connections from trusted internal systems will be allowed to connect.\n\nIf you wish to establish a connection to this system,\nyou must first route your connection through a trusted"
+    TranslationText: "您尝试访问的计算机不接受外部连接。仅允许来自受信任内部系统的连接。\n\n如果您希望与该系统建立连接，必须先将连接路由通过受信任的"
+
+  - key: original_screens_0097
+    Text: "The first step in establishing a secure untracable connection is to route your connection through multiple servers all over the world. In order to trace you, the agents on the target machine will be forced to trace each link individually, which takes time"
+    TranslationText: "建立安全不可追踪连接的第一步是将连接路由到世界各地的多个服务器。为了追踪您，目标机器上的代理将不得不逐个追踪每个链接，这需要时间。"
+
+  - key: original_screens_0098
+    Text: "The founder of Introversion Software believes the definitive version of Uplink could only be achieved as an online massively-muliplayer universe. When a player launches Uplink2, it would connect to a global network of Uplink2 clients. Each agent would be "
+    TranslationText: "Introversion Software的创始人认为，Uplink的最终版本只能作为一个在线大型多人宇宙来实现。当玩家启动Uplink2时，它将连接到Uplink2客户端的全球网络。每个代理都将"
+
+  - key: original_screens_0099
+    Text: "The primary purpose of the Proxy server is to stop unauthorised users from modifying records or logs. A system with a good Proxy server will permit you to examine records and logs but will not allow you to change them. As such, you will not be able to rem"
+    TranslationText: "代理服务器的主要目的是阻止未授权用户修改记录或日志。拥有良好代理服务器的系统允许您查看记录和日志，但不允许更改。因此，您将无法"
+
+  - key: original_screens_0100
+    Text: "The primary purpose of the firewall is to prevent unauthorised usage of files on the target system. A good Firewall will stop you from copying, deleting or downloading any files in existence on the target computer.\n\nFirewalls are common on File Servers or"
+    TranslationText: "防火墙的主要目的是防止未授权使用目标系统上的文件。良好的防火墙将阻止您复制、删除或下载目标计算机上的任何现有文件。\n\n防火墙在文件服务器或"
+
+  - key: original_screens_0101
+    Text: "The transfer was completed successfully."
+    TranslationText: "传输已成功完成。"
+
+  - key: original_screens_0102
+    Text: "The transfer was not completed successfully.\nPlease contact the bank administrator."
+    TranslationText: "传输未成功完成。请联系银行管理员。"
+
+  - key: original_screens_0103
+    Text: "There are several important points to keep in mind when setting up connections. If done correctly, you can give yourself the extra few seconds need to get the job done without being caught.\n\nFirstly, bouncing through a random computer will not work agains"
+    TranslationText: "设置连接时需记住几个要点。如果操作正确，您可以为自己争取额外的几秒钟来完成任务而不被抓住。\n\n首先，通过随机计算机跳转无法对抗"
+
+  - key: original_screens_0104
+    Text: "There are several methods of preventing Passive traces from coming back to you. Here are some suggestions. \nFirst, it is best to delete any logs left behind on the target machine. This is not always possible though, (you may be forced to disconnect quickl"
+    TranslationText: "有几种方法可以防止被动追踪追溯到您。以下是一些建议。首先，最好删除目标机器上留下的任何日志。但这并不总是可能的（您可能被迫快速断开连接）。"
+
+  - key: original_screens_0105
+    Text: "This is a Government owned computer system - all attempts at\nillegal access will be severely punished to the full extent of the law.\n\nAn Elliptic-Curve encryption cypher will be required for full system access.\n\nValid User Accounts\n====================\n\na"
+    TranslationText: "这是一个政府拥有的计算机系统 - 所有非法访问尝试都将受到法律的严惩。\n\n需要椭圆曲线加密密码才能完全访问系统。\n\n有效用户账户====================\n\na"
+
+  - key: original_screens_0106
+    Text: "This is a Government owned computer system - all attempts at\nillegal access will be severely punished to the full extent of the law.\n\nValid User Accounts\n====================\n\nadmin    - Complete system wide access\nreadwrite  - Read/Write access to all re"
+    TranslationText: "这是一个政府拥有的计算机系统 - 所有非法访问尝试都将受到法律的严惩。\n\n有效用户账户====================\n\nadmin    - 完全系统范围访问readwrite  - 对所有 re 的读写访问"
+
+  - key: original_screens_0107
+    Text: "This will be your first opportunity to hack into a real computer system with real defenses. There is no point in trying to hack a real computer system until you can do the Uplink Test in your sleep.\n\nYou will be traced during your attempts, so remember to"
+    TranslationText: "这将是您第一次有机会入侵一个拥有真实防御的真实计算机系统。在您能闭着眼睛完成Uplink测试之前，尝试入侵真实计算机系统是没有意义的。\n\n在尝试过程中您将被追踪，所以请记住"
+
+  - key: original_screens_0108
+    Text: "Uniphase Computers Public Access Server"
+    TranslationText: "Uniphase Computers 公共访问服务器"
+
+  - key: original_screens_0109
+    Text: "Universal Corp Public Access Server"
+    TranslationText: "Universal Corp 公共访问服务器"
+
+  - key: original_screens_0110
+    Text: "Uplink Corporation owns several large offices around the world, which are used to house hundreds of Gateway computers. These computers are openly connected to the phone network, allowing Agents to connect to them from any local computer. The buildings are"
+    TranslationText: "Uplink Corporation 在全球拥有多个大型办事处，用于容纳数百台Gateway计算机。这些计算机开放连接到电话网络，允许特工从任何本地计算机接入。这些建筑"
+
+  - key: original_screens_0111
+    Text: "Voxel Software Public Access Server"
+    TranslationText: "Voxel Software 公共访问服务器"
+
+  - key: original_screens_0112
+    Text: "Welcome to the International Stock Market trading System.\nThis system is open to all, however you will need an access account if you wish to trade in shares.\n\nSelect 'new user' from the menu to create a new account.\nLog in as 'guest', password 'guest' to "
+    TranslationText: "欢迎来到国际股票市场交易系统。本系统对所有人开放，但如果您想交易股票，则需要一个访问账户。\n\n从菜单中选择'新用户'来创建新账户。以'guest'身份登录，密码为'guest'，以"
+
+  - key: original_screens_0113
+    Text: "Welcome, employee\nAll design documents relating to the forthcoming Introversion title\ncodenamed 'Uplink2: TERMINAL' are to be copied to this site\nfor easy access by all employees.\n\nAll data on this site is strictly confidential."
+    TranslationText: "欢迎，员工所有与即将发布的Introversion作品相关的设计文档代号为'Uplink2: TERMINAL'，需复制到此站点以便所有员工轻松访问。\n\n此站点上的所有数据均为严格保密。"
+
+  - key: original_screens_0114
+    Text: "When an Uplink agent logs on to his local machine, the Uplink software on his computer establishes a direct connection to his Gateway computer and runs the Uplink Operating System on that Gateway. This allows each agent to retain a safe distance from his "
+    TranslationText: "当Uplink特工登录到本地计算机时，其计算机上的Uplink软件会与其Gateway计算机建立直接连接，并在该Gateway上运行Uplink操作系统。这使得每位特工能够与他的"
+
+  - key: original_screens_0115
+    Text: "When you connect to a computer from your links screen, a direct connection is established between  your Gateway and the computer. This type of connection is very easy to trace back to your Gateway. If a connection is traced back to your Gateway, you will "
+    TranslationText: "当您从链接屏幕连接到计算机时，您的Gateway与计算机之间会建立直接连接。这种连接非常容易追踪回您的Gateway。如果连接被追踪回您的Gateway，您将"
+
+  - key: original_screens_0116
+    Text: "Whenever you begin to act suspiciously, the target machine will begin to trace you. Many computers are running security software which begins a trace on certain key actions - such as trying hundreds of passwords very fast (eg a Dictionary Hacker), deletin"
+    TranslationText: "每当您开始行为可疑时，目标机器将开始追踪您。许多计算机运行的安全软件会在某些关键操作上开始追踪 - 例如尝试快速输入数百个密码（如Dictionary Hacker），删除"
+
+  - key: original_screens_0117
+    Text: "Whenever you use call bouncing to connect to a computer, you will leave logs behind on each computer used. Normally this is not a problem, but this information can be used against you. If you disconnect before an active trace has completed, the company th"
+    TranslationText: "当你使用呼叫反弹连接到计算机时，每经一台计算机都会留下日志。通常这不是问题，但这些信息可能被用来对付你。如果在活跃追踪完成前断开连接，公司会"
+
+  - key: original_screens_0118
+    Text: "Whilst you are hacking, it is inevitable that people will attempt to trace you. It is very important that you avoid being traced - this of course requires that you know how close you are to being traced at any point.\n\nIf you purchase the relevent HUD upgr"
+    TranslationText: "当你进行黑客攻击时，难免会有人试图追踪你。避免被追踪非常重要——这当然需要你随时了解自己被追踪的进度。\n\n如果你购买了相关的HUD升级"
+
+  - key: original_screens_0119
+    Text: "Wireless connection successfully established.\nChecking receiver systems : OK\nChecking frequency range : OK\nIncoming signal strength : 90%\n\nMaximum system bandwidth : 50Gq/s\nMaximum system latency : 400ms"
+    TranslationText: "无线连接已成功建立。检查接收系统：正常检查频率范围：正常输入信号强度：90%\n\n最大系统带宽：50Gq/s最大系统延迟：400ms"
+
+  - key: original_screens_0120
+    Text: "You can order new hardware upgrades for your Gateway from the Hardware Menu on the Uplink Internal Services Machine. All hardware will be installed within 24 hours by a certified Uplink technician. Available upgrades include faster processors, more memory"
+    TranslationText: "你可以从Uplink内部服务机器的硬件菜单订购新的网关硬件升级。所有硬件将在24小时内由认证的Uplink技术人员安装。可用升级包括更快的处理器、更大的内存"
+
+  - key: original_screens_0121
+    Text: "Your account has been closed.\nClick OK to return to the main menu."
+    TranslationText: "你的账户已被关闭。点击确定返回主菜单。"
+
+  - key: original_screens_0122
+    Text: "Your new account has been created."
+    TranslationText: "你的新账户已创建。"
+
+  - key: original_screens_0123
+    Text: "Your new user account has been created successfully.\nYou are now authorised to trade shares on this system."
+    TranslationText: "你的新用户账户已成功创建。你现在被授权在此系统上交易股票。"
+
+  - key: original_screens_0124
+    Text: "e-trade Plc Public Access Server"
+    TranslationText: "e-trade Plc 公共访问服务器"

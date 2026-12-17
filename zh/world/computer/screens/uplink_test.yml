@@ -1,0 +1,6 @@
+entries:
+  - key: Intro
+    Subtitle: Welcome to the Uplink Test Machine
+    TranslationSubtitle: "欢迎来到Uplink测试机"
+    Text: "This will be your first opportunity to hack into a real computer system with real defenses. There is no point in trying to hack a real computer system until you can do the Uplink Test in your sleep.\n\nYou will be traced during your attempts, so remember to monitor the communications lines, however no action will be taken against you should you be traced.\n\nHINT: Never connect directly to your target server. Bounce your connection around the world - it will make you much harder to track and give you longer to complete your work.\nRemember that you will leave logs on the computers you use as relays (which can be traced back to you) - ideally your connection should use a computer which allows you easy and risk free log access, so you can erase your tracks without fear of punishment.\n"
+    TranslationText: "这是你第一次有机会入侵一个真实的计算机系统，面对真实的防御措施。在你能熟练完成Uplink测试之前，没有必要尝试入侵真正的计算机系统。\n\n在你的尝试过程中，你会被追踪，所以记得监控通信线路，然而如果你被追踪，也不会对你采取任何行动。\n\n提示：永远不要直接连接到你的目标服务器。让你的连接在全球范围内跳转 - 这会使你更难被追踪，并给你更多时间完成工作。记住，你在用作中继的计算机上会留下日志（可以追溯到你） - 理想情况下，你的连接应该使用一个允许你轻松且无风险访问日志的计算机，这样你就可以毫无惧怕地清除你的踪迹。"

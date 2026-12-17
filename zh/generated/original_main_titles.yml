@@ -1,0 +1,587 @@
+# Generated from OriginalText.
+# Source: OriginalMainTitlesText.yml
+# Translation values intentionally mirror the original text as placeholders.
+entries:
+  - key: original_main_titles_0001
+    Text: "ARC"
+    TranslationText: "ARC"
+
+  - key: original_main_titles_0002
+    Text: "Abdel-Rahman Wood"
+    TranslationText: "Abdel-Rahman Wood"
+
+  - key: original_main_titles_0003
+    Text: "Adam Golubev"
+    TranslationText: "Adam Golubev"
+
+  - key: original_main_titles_0004
+    Text: "Adelphi Corp"
+    TranslationText: "Adelphi Corp"
+
+  - key: original_main_titles_0005
+    Text: "Aiden Gelashvili"
+    TranslationText: "Aiden Gelashvili"
+
+  - key: original_main_titles_0006
+    Text: "Ajla Cadwell"
+    TranslationText: "Ajla Cadwell"
+
+  - key: original_main_titles_0007
+    Text: "Ajla Lock"
+    TranslationText: "Ajla Lock"
+
+  - key: original_main_titles_0008
+    Text: "Aleksandra Vargas"
+    TranslationText: "Aleksandra Vargas"
+
+  - key: original_main_titles_0009
+    Text: "Alexis Alvarez"
+    TranslationText: "Alexis Alvarez"
+
+  - key: original_main_titles_0010
+    Text: "Alfa Developments"
+    TranslationText: "Alfa Developments"
+
+  - key: original_main_titles_0011
+    Text: "Altere Microsystems"
+    TranslationText: "Altere Microsystems"
+
+  - key: original_main_titles_0012
+    Text: "Andromeda"
+    TranslationText: "仙女座"
+
+  - key: original_main_titles_0013
+    Text: "Arthur Evans"
+    TranslationText: "Arthur Evans"
+
+  - key: original_main_titles_0014
+    Text: "Arunmor"
+    TranslationText: "Arunmor"
+
+  - key: original_main_titles_0015
+    Text: "Atlantic Corporation"
+    TranslationText: "大西洋公司"
+
+  - key: original_main_titles_0016
+    Text: "Authentication Server"
+    TranslationText: "认证服务器"
+
+  - key: original_main_titles_0017
+    Text: "Beshoi Paton"
+    TranslationText: "Beshoi Paton"
+
+  - key: original_main_titles_0018
+    Text: "Bin Van"
+    TranslationText: "Bin Van"
+
+  - key: original_main_titles_0019
+    Text: "Broad Systems"
+    TranslationText: "Broad Systems"
+
+  - key: original_main_titles_0020
+    Text: "Broadband Tech"
+    TranslationText: "宽带科技"
+
+  - key: original_main_titles_0021
+    Text: "Cai Curtis"
+    TranslationText: "Cai Curtis"
+
+  - key: original_main_titles_0022
+    Text: "Carl Girard"
+    TranslationText: "Carl Girard"
+
+  - key: original_main_titles_0023
+    Text: "Center Associates"
+    TranslationText: "中心联合"
+
+  - key: original_main_titles_0024
+    Text: "Clarence Page"
+    TranslationText: "Clarence Page"
+
+  - key: original_main_titles_0025
+    Text: "Creative Associates"
+    TranslationText: "创意联合"
+
+  - key: original_main_titles_0026
+    Text: "Cristian Martin"
+    TranslationText: "Cristian Martin"
+
+  - key: original_main_titles_0027
+    Text: "Cyberlink Microsystems"
+    TranslationText: "赛博链接微系统"
+
+  - key: original_main_titles_0028
+    Text: "Cybernet Industries"
+    TranslationText: "Cybernet Industries"
+
+  - key: original_main_titles_0029
+    Text: "Darwin Research Associates"
+    TranslationText: "Darwin Research Associates"
+
+  - key: original_main_titles_0030
+    Text: "Datalink Technology"
+    TranslationText: "Datalink Technology"
+
+  - key: original_main_titles_0031
+    Text: "Diya Gao"
+    TranslationText: "Diya Gao"
+
+  - key: original_main_titles_0032
+    Text: "Diya Harris"
+    TranslationText: "Diya Harris"
+
+  - key: original_main_titles_0033
+    Text: "Eclipse Computers"
+    TranslationText: "Eclipse Computers"
+
+  - key: original_main_titles_0034
+    Text: "Eleni Saar"
+    TranslationText: "Eleni Saar"
+
+  - key: original_main_titles_0035
+    Text: "Error 404"
+    TranslationText: "错误 404"
+
+  - key: original_main_titles_0036
+    Text: "Extreme Corp"
+    TranslationText: "Extreme Corp"
+
+  - key: original_main_titles_0037
+    Text: "Failed to establish connection"
+    TranslationText: "连接失败"
+
+  - key: original_main_titles_0038
+    Text: "Gabriel Omer"
+    TranslationText: "Gabriel Omer"
+
+  - key: original_main_titles_0039
+    Text: "Gateway"
+    TranslationText: "网关"
+
+  - key: original_main_titles_0040
+    Text: "Global Criminal Database"
+    TranslationText: "全球犯罪数据库"
+
+  - key: original_main_titles_0041
+    Text: "Global Microsystems"
+    TranslationText: "Global Microsystems"
+
+  - key: original_main_titles_0042
+    Text: "Government"
+    TranslationText: "政府"
+
+  - key: original_main_titles_0043
+    Text: "HighEnd Systems"
+    TranslationText: "HighEnd Systems"
+
+  - key: original_main_titles_0044
+    Text: "Hui Ferreira"
+    TranslationText: "Hui Ferreira"
+
+  - key: original_main_titles_0045
+    Text: "Hyun-woo Dimitrov"
+    TranslationText: "Hyun-woo Dimitrov"
+
+  - key: original_main_titles_0046
+    Text: "Ian Attard"
+    TranslationText: "Ian Attard"
+
+  - key: original_main_titles_0047
+    Text: "Ian Ito"
+    TranslationText: "Ian Ito"
+
+  - key: original_main_titles_0048
+    Text: "Ibai Karlsson"
+    TranslationText: "Ibai Karlsson"
+
+  - key: original_main_titles_0049
+    Text: "Ibrahim Lam"
+    TranslationText: "Ibrahim Lam"
+
+  - key: original_main_titles_0050
+    Text: "Immutex Developments"
+    TranslationText: "Immutex Developments"
+
+  - key: original_main_titles_0051
+    Text: "Ingenius Tech"
+    TranslationText: "Ingenius Tech"
+
+  - key: original_main_titles_0052
+    Text: "InterNIC"
+    TranslationText: "InterNIC"
+
+  - key: original_main_titles_0053
+    Text: "International Academic Database"
+    TranslationText: "国际学术数据库"
+
+  - key: original_main_titles_0054
+    Text: "International Stock Market System"
+    TranslationText: "国际股票市场系统"
+
+  - key: original_main_titles_0055
+    Text: "Introversion Software"
+    TranslationText: "Introversion Software"
+
+  - key: original_main_titles_0056
+    Text: "Ioana Pennington"
+    TranslationText: "Ioana Pennington"
+
+  - key: original_main_titles_0057
+    Text: "Ivalu Babic"
+    TranslationText: "Ivalu Babic"
+
+  - key: original_main_titles_0058
+    Text: "Jackson Gheorghe"
+    TranslationText: "Jackson Gheorghe"
+
+  - key: original_main_titles_0059
+    Text: "Jan Rogers"
+    TranslationText: "Jan Rogers"
+
+  - key: original_main_titles_0060
+    Text: "Ji-woo Gomes"
+    TranslationText: "Ji-woo Gomes"
+
+  - key: original_main_titles_0061
+    Text: "Ji-woo Jeong"
+    TranslationText: "Ji-woo Jeong"
+
+  - key: original_main_titles_0062
+    Text: "Jian Chislett-Trim"
+    TranslationText: "Jian Chislett-Trim"
+
+  - key: original_main_titles_0063
+    Text: "Jing Jayant"
+    TranslationText: "Jing Jayant"
+
+  - key: original_main_titles_0064
+    Text: "Joel Mitchell"
+    TranslationText: "Joel Mitchell"
+
+  - key: original_main_titles_0065
+    Text: "Joo-won Varga"
+    TranslationText: "Joo-won Varga"
+
+  - key: original_main_titles_0066
+    Text: "Joseph Boyer"
+    TranslationText: "Joseph Boyer"
+
+  - key: original_main_titles_0067
+    Text: "Joseph Krasniqi"
+    TranslationText: "Joseph Krasniqi"
+
+  - key: original_main_titles_0068
+    Text: "Joshua Almonte"
+    TranslationText: "Joshua Almonte"
+
+  - key: original_main_titles_0069
+    Text: "Jovana Widley"
+    TranslationText: "Jovana Widley"
+
+  - key: original_main_titles_0070
+    Text: "Juan Magi"
+    TranslationText: "Juan Magi"
+
+  - key: original_main_titles_0071
+    Text: "Julie Gilmour"
+    TranslationText: "Julie Gilmour"
+
+  - key: original_main_titles_0072
+    Text: "Jun Bird"
+    TranslationText: "Jun Bird"
+
+  - key: original_main_titles_0073
+    Text: "Jupiter Computers"
+    TranslationText: "Jupiter Computers"
+
+  - key: original_main_titles_0074
+    Text: "Kaede Jesus"
+    TranslationText: "Kaede Jesus"
+
+  - key: original_main_titles_0075
+    Text: "Keyboard Hotkeys"
+    TranslationText: "键盘快捷键"
+
+  - key: original_main_titles_0076
+    Text: "Kheira Pop"
+    TranslationText: "Kheira Pop"
+
+  - key: original_main_titles_0077
+    Text: "LAN Terminal"
+    TranslationText: "局域网终端"
+
+  - key: original_main_titles_0078
+    Text: "Landmark Corp"
+    TranslationText: "Landmark Corp"
+
+  - key: original_main_titles_0079
+    Text: "Lea Heinonen"
+    TranslationText: "Lea Heinonen"
+
+  - key: original_main_titles_0080
+    Text: "Leon Popov"
+    TranslationText: "Leon Popov"
+
+  - key: original_main_titles_0081
+    Text: "Leon Sepp"
+    TranslationText: "Leon Sepp"
+
+  - key: original_main_titles_0082
+    Text: "Log Server"
+    TranslationText: "日志服务器"
+
+  - key: original_main_titles_0083
+    Text: "MAF Software"
+    TranslationText: "MAF 软件"
+
+  - key: original_main_titles_0084
+    Text: "Main Server"
+    TranslationText: "主服务器"
+
+  - key: original_main_titles_0085
+    Text: "Mamadou Abbasov"
+    TranslationText: "Mamadou Abbasov"
+
+  - key: original_main_titles_0086
+    Text: "Mamadou Clark"
+    TranslationText: "Mamadou Clark"
+
+  - key: original_main_titles_0087
+    Text: "Marius Khutsishvili"
+    TranslationText: "Marius Khutsishvili"
+
+  - key: original_main_titles_0088
+    Text: "Matias Thomsen"
+    TranslationText: "Matias Thomsen"
+
+  - key: original_main_titles_0089
+    Text: "Media Inc"
+    TranslationText: "媒体公司"
+
+  - key: original_main_titles_0090
+    Text: "Micro Networks"
+    TranslationText: "微网络"
+
+  - key: original_main_titles_0091
+    Text: "Mikhail Jerrom"
+    TranslationText: "Mikhail Jerrom"
+
+  - key: original_main_titles_0092
+    Text: "Modem"
+    TranslationText: "调制解调器"
+
+  - key: original_main_titles_0093
+    Text: "Mohamed Lovegrove"
+    TranslationText: "Mohamed Lovegrove"
+
+  - key: original_main_titles_0094
+    Text: "Nadia Matei"
+    TranslationText: "Nadia Matei"
+
+  - key: original_main_titles_0095
+    Text: "Naima Hey"
+    TranslationText: "Naima Hey"
+
+  - key: original_main_titles_0096
+    Text: "Nathan Papadakis"
+    TranslationText: "Nathan Papadakis"
+
+  - key: original_main_titles_0097
+    Text: "NetworkEnergy Inc"
+    TranslationText: "NetworkEnergy Inc"
+
+  - key: original_main_titles_0098
+    Text: "Nikola Kapanadze"
+    TranslationText: "Nikola Kapanadze"
+
+  - key: original_main_titles_0099
+    Text: "Nikola Mammadov"
+    TranslationText: "Nikola Mammadov"
+
+  - key: original_main_titles_0100
+    Text: "Nour Murphy"
+    TranslationText: "Nour Murphy"
+
+  - key: original_main_titles_0101
+    Text: "OCP"
+    TranslationText: "OCP"
+
+  - key: original_main_titles_0102
+    Text: "Optical Inc"
+    TranslationText: "Optical Inc"
+
+  - key: original_main_titles_0103
+    Text: "Optika Developments"
+    TranslationText: "Optika Developments"
+
+  - key: original_main_titles_0104
+    Text: "Organic Labs"
+    TranslationText: "Organic Labs"
+
+  - key: original_main_titles_0105
+    Text: "P-Logic Computers"
+    TranslationText: "P-Logic Computers"
+
+  - key: original_main_titles_0106
+    Text: "Parametric Developments"
+    TranslationText: "Parametric Developments"
+
+  - key: original_main_titles_0107
+    Text: "Pol Berger"
+    TranslationText: "Pol Berger"
+
+  - key: original_main_titles_0108
+    Text: "Protovision"
+    TranslationText: "Protovision"
+
+  - key: original_main_titles_0109
+    Text: "Quadra Labs"
+    TranslationText: "Quadra Labs"
+
+  - key: original_main_titles_0110
+    Text: "Rachid Jang"
+    TranslationText: "Rachid Jang"
+
+  - key: original_main_titles_0111
+    Text: "Ren Kwon"
+    TranslationText: "Ren Kwon"
+
+  - key: original_main_titles_0112
+    Text: "Renz Dayner"
+    TranslationText: "Renz Dayner"
+
+  - key: original_main_titles_0113
+    Text: "Resonate Corporation"
+    TranslationText: "Resonate Corporation"
+
+  - key: original_main_titles_0114
+    Text: "Sample Company"
+    TranslationText: "Sample Company"
+
+  - key: original_main_titles_0115
+    Text: "Samuel de"
+    TranslationText: "Samuel de"
+
+  - key: original_main_titles_0116
+    Text: "Sean Claes"
+    TranslationText: "Sean Claes"
+
+  - key: original_main_titles_0117
+    Text: "Sean Lehtinen"
+    TranslationText: "Sean Lehtinen"
+
+  - key: original_main_titles_0118
+    Text: "Sebastian Parkin"
+    TranslationText: "Sebastian Parkin"
+
+  - key: original_main_titles_0119
+    Text: "Security Systems Help"
+    TranslationText: "安全系统帮助"
+
+  - key: original_main_titles_0120
+    Text: "Selective Software"
+    TranslationText: "Selective Software"
+
+  - key: original_main_titles_0121
+    Text: "Sergey Hornik"
+    TranslationText: "Sergey Hornik"
+
+  - key: original_main_titles_0122
+    Text: "Shira Cruz"
+    TranslationText: "Shira Cruz"
+
+  - key: original_main_titles_0123
+    Text: "Signi Microsystems"
+    TranslationText: "Signi Microsystems"
+
+  - key: original_main_titles_0124
+    Text: "Social Security Database"
+    TranslationText: "社会保障数据库"
+
+  - key: original_main_titles_0125
+    Text: "Sophie Lau"
+    TranslationText: "Sophie Lau"
+
+  - key: original_main_titles_0126
+    Text: "Sou Kovacevic"
+    TranslationText: "Sou Kovacevic"
+
+  - key: original_main_titles_0127
+    Text: "Stephen Suleymanov"
+    TranslationText: "Stephen Suleymanov"
+
+  - key: original_main_titles_0128
+    Text: "Steve Jackson Games"
+    TranslationText: "Steve Jackson Games"
+
+  - key: original_main_titles_0129
+    Text: "Sync Networks"
+    TranslationText: "Sync Networks"
+
+  - key: original_main_titles_0130
+    Text: "Tareq Lakatos"
+    TranslationText: "Tareq Lakatos"
+
+  - key: original_main_titles_0131
+    Text: "Thiago Kowalski"
+    TranslationText: "Thiago Kowalski"
+
+  - key: original_main_titles_0132
+    Text: "Tom Mathwani"
+    TranslationText: "Tom Mathwani"
+
+  - key: original_main_titles_0133
+    Text: "Unitron Computers"
+    TranslationText: "Unitron Computers"
+
+  - key: original_main_titles_0134
+    Text: "Unity Systems"
+    TranslationText: "Unity Systems"
+
+  - key: original_main_titles_0135
+    Text: "Universal Tech"
+    TranslationText: "Universal Tech"
+
+  - key: original_main_titles_0136
+    Text: "Uplink"
+    TranslationText: "Uplink"
+
+  - key: original_main_titles_0137
+    Text: "Uplink Registration"
+    TranslationText: "Uplink 注册"
+
+  - key: original_main_titles_0138
+    Text: "Uplink Test Machine"
+    TranslationText: "Uplink 测试机"
+
+  - key: original_main_titles_0139
+    Text: "Uplink help"
+    TranslationText: "Uplink 帮助"
+
+  - key: original_main_titles_0140
+    Text: "Valentina Smirnov"
+    TranslationText: "Valentina Smirnov"
+
+  - key: original_main_titles_0141
+    Text: "Vedad Kukk"
+    TranslationText: "Vedad Kukk"
+
+  - key: original_main_titles_0142
+    Text: "Virtual Corporation"
+    TranslationText: "虚拟公司"
+
+  - key: original_main_titles_0143
+    Text: "Wakana Gall"
+    TranslationText: "Wakana Gall"
+
+  - key: original_main_titles_0144
+    Text: "Wakana Stoneman"
+    TranslationText: "Wakana Stoneman"
+
+  - key: original_main_titles_0145
+    Text: "Yusuf Popovic"
+    TranslationText: "Yusuf Popovic"
+
+  - key: original_main_titles_0146
+    Text: "Yusuf Sanchez"
+    TranslationText: "Yusuf Sanchez"

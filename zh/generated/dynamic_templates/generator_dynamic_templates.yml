@@ -1,0 +1,401 @@
+# Generated from UplinkOS.exe string concatenation sites.
+# Fill TranslationText/TranslationBody and keep {argN} placeholders.
+entries:
+  - key: generator_dyn_0001
+    # Function: FUN_00531cc0 @ 0x531CC0
+    # Source: world\\generator\\demoplotgenerator.cpp
+    Text: "Payment for this job is {arg1} credits.\nThis job has been assigned an Uplink difficulty of {arg2}{arg3}An UplinkRating of {arg4}"
+    TranslationText: "此任务报酬为{arg1}信用点。\n该任务已分配Uplink难度{arg2}{arg3}Uplink评级{arg4}"
+    # Args:
+    #   arg1: iVar13
+    #   arg2: 10
+    #   arg3: &DAT_00753b5c
+    #   arg4: uVar4
+
+  - key: generator_dyn_0002
+    # Function: FUN_00531cc0 @ 0x531CC0
+    # Source: world\\generator\\demoplotgenerator.cpp
+    Text: "Thank you for replying Agent.\nWe have some work for you which you can get started on immediately.\nYour skills with the Academic Database will come in useful here.\n\nBreak into the International Social Security Database:\nTARGET COMPUTER DATA :\n   LOCATION: {arg1}{arg2}   IP      : {arg3}{arg4}{arg5}"
+    TranslationText: "感谢回复，特工。\n我们有一些工作可以立即开始。\n你在学术数据库方面的技能将派上用场。\n\n入侵国际社会保障数据库：\n目标计算机数据：\n   位置：{arg1}{arg2}\n   IP：{arg3}{arg4}{arg5}"
+    # Args:
+    #   arg1: iVar3 + 0x14
+    #   arg2: &DAT_0073ff84
+    #   arg3: pcVar17
+    #   arg4: &DAT_0073ff84
+    #   arg5: &DAT_007595ec
+
+  - key: generator_dyn_0003
+    # Function: FUN_00531cc0 @ 0x531CC0
+    # Source: world\\generator\\demoplotgenerator.cpp
+    Text: "Below you will find the personal details of our target. We have selected this man from a large candidate list due to his suitability to our aims. We wish to make use of his identity for one of our own undercover agents, and in order for this to go ahead we first need to make some changes to his Social Security Record.\n\nYou can help us by making the necessary changes.  All we need you to do is to change his Social Security Number to {arg1}.  We will take care of the rest."
+    TranslationText: "以下是目标个人信息。我们从大量候选人中选中此人，因其适合我们的目标。我们希望利用他的身份为我们的卧底特工服务，为此需要先修改他的社会保障记录。\n\n你可以通过进行必要的修改来帮助我们。我们只需要你将他的社会保障号码改为{arg1}。其余由我们处理。"
+    # Args:
+    #   arg1: iVar8
+
+  - key: generator_dyn_0004
+    # Function: FUN_00531cc0 @ 0x531CC0
+    # Source: world\\generator\\demoplotgenerator.cpp
+    Text: "TARGET INDIVIDUAL :\n   NAME    : {arg1}{arg2}{arg3}Once you have finished, be sure to let us know as soon as possible.\nPayment for this job is {arg4} credits.\nSend a notice of completion to\n{arg5}{arg6}{arg7}{arg8}{arg9}"
+    TranslationText: "目标个人：\n   姓名：{arg1}{arg2}{arg3}完成后请尽快通知我们。\n此任务报酬为{arg4}信用点。\n将完成通知发送至\n{arg5}{arg6}{arg7}{arg8}{arg9}"
+    # Args:
+    #   arg1: pcVar11
+    #   arg2: &DAT_0073ff84
+    #   arg3: &DAT_007595ec
+    #   arg4: local_270
+    #   arg5: local_16c
+    #   arg6: &DAT_0073ff84
+    #   arg7: &DAT_0073ff84
+    #   arg8: &DAT_00759918
+    #   arg9: 0
+
+  - key: generator_dyn_0005
+    # Function: FUN_005a14e0 @ 0x5A14E0
+    # Source: world\\generator\\plotgenerator.cpp
+    Text: "As you may be aware, ARC are storing most of their Research on their Local Area Network system. However, what is not commonly known is that the critical data (ie the research files themselves) are actually stored on a Stand-Alone file server, which is physically disconnected from the rest of the Internet. When the file server is connected for use, the ARC LAN itself is disconnected, meaning their data is always totally isolated from public access. This has made it impossible for us to steal their research until now.\n\nA member of ARCs team who wishes to remain anonymous has come forward and offered to help us. You will need to break in to the system first.  Once inside, you should be able to find the restricted file area. Our man on the inside will then install a remote radio modem on the file server, which will give you access. You can then copy the files.\n\nOnce done, decrypt the files and dump them onto our File Server - details below.\n\nYou may also have noticed that the CEO of ARC was recently arrested and questioned by Federal Agents in connection with Revelation. We believe ARC are planning to launch Revelation early due to this.  This makes the success of this mission Super critical.\n\nYou will be paid {arg1}c for this mission.\n\nCodename: ARCInfiltration"
+    TranslationText: "你可能知道，ARC将其大部分研究存储在局域网系统上。然而，不为人知的是，关键数据（即研究文件本身）实际上存储在一个独立的文件服务器上，该服务器与互联网物理断开。当文件服务器连接使用时，ARC局域网本身会断开，这意味着他们的数据始终完全与公共访问隔离。这使得我们之前无法窃取他们的研究。\n\nARC团队中一位不愿透露姓名的成员主动提出帮助我们。你需要先入侵系统。进入后，你应该能找到受限文件区域。我们的内线将在文件服务器上安装远程无线电调制解调器，从而让你获得访问权限。然后你可以复制文件。\n\n完成后，解密文件并将其转储到我们的文件服务器上——详情如下。\n\n你可能也注意到，ARC的CEO最近因Revelation事件被联邦特工逮捕并审讯。我们相信ARC因此计划提前启动Revelation。这使得本次任务至关重要。\n\n你将获得{arg1}c作为任务报酬。\n\n代号：ARCInfiltration"
+    # Args:
+    #   arg1: 30000
+
+  - key: generator_dyn_0006
+    # Function: FUN_005a14e0 @ 0x5A14E0
+    # Source: world\\generator\\plotgenerator.cpp
+    Text: "Target computer : {arg1}{arg2}IP : {arg3}{arg4}Once complete, dump the files you have to this computer:\n{arg5}{arg6}IP : {arg7}{arg8}USERNAME : {arg9}{arg10}PASSWORD : infiltrate{arg11}Reply to this mail when you have finished.\n\n{arg12}{arg13}"
+    TranslationText: "目标计算机：\n{arg1}{arg2}\n   IP：{arg3}{arg4}完成后，将文件转储到此计算机：\n{arg5}{arg6}\n   IP：{arg7}{arg8}\n   用户名：{arg9}{arg10}\n   密码：infiltrate{arg11}完成后回复此邮件。\n\n{arg12}{arg13}"
+    # Args:
+    #   arg1: pcVar8
+    #   arg2: &DAT_0073ff84
+    #   arg3: iVar6
+    #   arg4: &DAT_007595ec
+    #   arg5: local_16c + 0x14
+    #   arg6: &DAT_0073ff84
+    #   arg7: iVar5
+    #   arg8: &DAT_007595ec
+    #   arg9: local_20
+    #   arg10: &DAT_0073ff84
+    #   arg11: &DAT_007595ec
+    #   arg12: &DAT_00759918
+    #   arg13: 0
+
+  - key: generator_dyn_0007
+    # Function: FUN_005a14e0 @ 0x5A14E0
+    # Source: world\\generator\\plotgenerator.cpp
+    Text: "Payment for this job is {arg1} credits.\nThis job has been assigned an Uplink difficulty of {arg2}{arg3}This mission cannot be auto-accepted.{arg4}"
+    TranslationText: "此任务的报酬为{arg1}信用点。\n此任务的Uplink难度等级为{arg2}{arg3}此任务无法自动接受。{arg4}"
+    # Args:
+    #   arg1: 30000
+    #   arg2: 10
+    #   arg3: &DAT_00753b5c
+    #   arg4: 0
+
+  - key: generator_dyn_0008
+    # Function: FUN_005a21c0 @ 0x5A21C0
+    # Source: world\\generator\\plotgenerator.cpp
+    Text: "The results of our recent test have been extremely encouraging.  Revelation is easily destructive enough to take out most of the Internet when it is finally released.  Unfortunately, it is not particularly virulant.  In other words, it doesn't spread very fast.  We need to fix this.\n\nWe've looked around and we have found a company called Darwin Research Associates.  They are currently working on research into digital life forms that exist and breed on the Internet.  Since they have refused to sell any of their technology to us, we have decided instead to steal it.\n\nBreak into their Local Area Network system shown below, and steal any files relating to the Darwin project.  Try to copy as much data as possible.  You will need to decrypt the data before we can make any use of it.  We have determined that over 80Gqs of their research is stored on this system.\n\nOnce you have stolen the research, copy it onto the File Server that we have set up for you, detailed below.\n\nWe are confident we will be able to use their artificial life code to make Revelation spread like wildfire.You will be paid {arg1}c for this mission.\n\nCodename: Darwin"
+    TranslationText: "我们最近的测试结果非常令人鼓舞。Revelation的破坏力足以在最终发布时摧毁大部分互联网。不幸的是，它的传播性并不强。换句话说，它传播得不够快。我们需要解决这个问题。\n\n我们四处寻找，发现了一家名为Darwin Research Associates的公司。他们目前正在研究存在于互联网上并繁殖的数字生命形式。由于他们拒绝向我们出售任何技术，我们决定转而窃取它。\n\n入侵他们如下所示的局域网系统，窃取与Darwin项目相关的任何文件。尽可能多地复制数据。你需要解密数据后才能使用。我们已经确定，该系统中存储了超过80Gqs的研究数据。\n\n一旦你窃取了研究数据，将其复制到我们为你设置的文件服务器上，详情如下。\n\n我们相信，我们将能够利用他们的人工生命代码，让Revelation像野火一样传播。你将为此任务获得{arg1}c。\n\n代号：Darwin"
+    # Args:
+    #   arg1: 15000
+
+  - key: generator_dyn_0009
+    # Function: FUN_005a21c0 @ 0x5A21C0
+    # Source: world\\generator\\plotgenerator.cpp
+    Text: "Target computer : {arg1}{arg2}IP : {arg3}{arg4}Once complete, dump the files you have to this computer:\n{arg5}{arg6}IP : {arg7}{arg8}USERNAME : {arg9}{arg10}PASSWORD : darwin{arg11}Reply to this mail when you have finished.\n\n{arg12}{arg13}"
+    TranslationText: "目标计算机：\n{arg1}{arg2}\n   IP：{arg3}{arg4}完成后，将文件转储到此计算机：\n{arg5}{arg6}\n   IP：{arg7}{arg8}\n   用户名：{arg9}{arg10}\n   密码：darwin{arg11}完成后回复此邮件。\n\n{arg12}{arg13}"
+    # Args:
+    #   arg1: pcVar8
+    #   arg2: &DAT_0073ff84
+    #   arg3: local_16c + 0x94
+    #   arg4: &DAT_007595ec
+    #   arg5: iVar5
+    #   arg6: &DAT_0073ff84
+    #   arg7: iVar6
+    #   arg8: &DAT_007595ec
+    #   arg9: local_20
+    #   arg10: &DAT_0073ff84
+    #   arg11: &DAT_007595ec
+    #   arg12: &DAT_00759918
+    #   arg13: 0
+
+  - key: generator_dyn_0010
+    # Function: FUN_005a35d0 @ 0x5A35D0
+    # Source: world\\generator\\plotgenerator.cpp
+    Text: "We have recently been co-operating with Federal Agents in an attempt to bring the CEO of Andromeda Research Corporation into custody for questioning.  Unfortunately, for various legal and political reasons, the Feds are refusing to arrest the man due to a lack of evidence against him.  We are going to provide that evidence.\n\nUnfortunately for ARC, everyone now knows they are developing the Revelation virus.  Equally unfortunately, we have a copy of an early version of Revelation, thanks to an earlier mission.\n\nYour first task is to connect to our File Server and retrieve Revelation.\n\nYou must then break into OUR Internal Services System (shown below), disable the security and run Revelation on that system.  Finally, cover your tracks to make sure the source can't be traced.\n\nThis attack will give the Federal Agents a good enough reason to arrest the CEO of ARC, and we can start questioning him.\n\nIt is important to note that nobody else knows of this attack - even the system administrators at our Internal Services System.  They will still try to trace you, and if you are caught we will not be coming to rescue you.\n\nCodename: TakeMeToYourLeader\n\nOur FileServer: {arg1}{arg2}Username: {arg3}{arg4}Password: takemetoyourleader{arg5}Filename: Revelation\nTarget system: {arg6}{arg7}Target IP: {arg8}{arg9}"
+    TranslationText: "我们最近一直在与联邦探员合作，试图将Andromeda Research Corporation的首席执行官拘留审问。不幸的是，由于各种法律和政治原因，联邦调查局因缺乏证据而拒绝逮捕此人。我们将提供这些证据。\n\n不幸的是，对于ARC来说，现在所有人都知道他们正在开发Revelation病毒。同样不幸的是，由于之前的任务，我们拥有一个早期版本的Revelation副本。\n\n你的第一个任务是连接到我们的文件服务器并获取Revelation。\n\n然后，你必须入侵我们的内部服务系统（如下所示），禁用安全措施并在该系统上运行Revelation。最后，清除痕迹以确保来源无法被追踪。\n\n这次攻击将为联邦探员提供足够的理由逮捕ARC的首席执行官，我们可以开始审问他。\n\n需要注意的是，没有人知道这次攻击——甚至我们内部服务系统的系统管理员也不知道。他们仍然会试图追踪你，如果你被抓住，我们不会来救你。\n\n代号：TakeMeToYourLeader\n\n我们的文件服务器：{arg1}{arg2}\n   用户名：{arg3}{arg4}\n   密码：takemetoyourleader{arg5}\n   文件名：Revelation\n目标系统：{arg6}{arg7}目标\n   IP：{arg8}{arg9}"
+    # Args:
+    #   arg1: iVar6
+    #   arg2: &DAT_0073ff84
+    #   arg3: local_20
+    #   arg4: &DAT_0073ff84
+    #   arg5: &DAT_0073ff84
+    #   arg6: _Source
+    #   arg7: &DAT_0073ff84
+    #   arg8: local_a4
+    #   arg9: 0
+
+  - key: generator_dyn_0011
+    # Function: FUN_005a6f50 @ 0x5A6F50
+    # Source: world\\generator\\plotgenerator.cpp
+    Text: "{arg1} has been attacked by a computer virus.  The virus first infected the {arg2}{arg3}"
+    TranslationText: "{arg1}遭到计算机病毒攻击。该病毒首先感染了{arg2}{arg3}"
+    # Args:
+    #   arg1: iVar1
+    #   arg2: iVar6
+    #   arg3: &DAT_0074360c
+
+  - key: generator_dyn_0012
+    # Function: FUN_005a2cc0 @ 0x5A2CC0
+    # Source: world\\generator\\plotgenerator.cpp
+    Text: "We have decided that it is time to get personal.  The chief technical director of Arunmor Corporation, Mr {arg1}, has recently excelled in his line of work.\nHe has managed to make a number of breakthrough's in their research into Revelation, and no doubt his presence at Arunmor has increased the power of their rival virus Faith.  We have decided that his life should now come to an effective end.\n\nIn addition, we'd like to strike a blow to Arunmor's public image as well.  As such, we'd like you to frame their chief tech for something particularly nasty - Bank Fraud.\n\nBreak in to the bank below, and start messing around.  Make sure they notice you.  Then break in to one of your relay systems and modify the logs so that {arg2} is incriminated.\n\nTo do this, you'll need to make the log point back to his home computer - address below.\nCodename: SaveItForTheJury"
+    TranslationText: "我们决定是时候采取个人行动了。Arunmor公司的首席技术总监{arg1}先生最近在他的工作中表现出色。\n他在Revelation的研究中取得了一系列突破，毫无疑问，他在Arunmor的存在增强了他们竞争对手病毒Faith的力量。我们决定他的生命现在应该有效终结。\n\n此外，我们还希望打击Arunmor的公众形象。因此，我们希望你将他们的首席技术官陷害为某种特别恶劣的罪行——银行欺诈。\n\n入侵下面的银行，开始搞破坏。确保他们注意到你。然后入侵你的一个中继系统，修改日志，使{arg2}被牵连。\n\n为此，你需要让日志指向他的家庭计算机——地址如下。\n代号：SaveItForTheJury"
+    # Args:
+    #   arg1: _Source_00
+    #   arg2: _Source_00
+
+  - key: generator_dyn_0013
+    # Function: FUN_005a2cc0 @ 0x5A2CC0
+    # Source: world\\generator\\plotgenerator.cpp
+    Text: "TARGET BANK:\n{arg1}\nIP: {arg2}{arg3}"
+    TranslationText: "目标银行：\n{arg1}\nIP：{arg2}{arg3}"
+    # Args:
+    #   arg1: local_11c + 0x14
+    #   arg2: _Source
+    #   arg3: &DAT_0073ff84
+
+  - key: generator_dyn_0014
+    # Function: FUN_005a2cc0 @ 0x5A2CC0
+    # Source: world\\generator\\plotgenerator.cpp
+    Text: "{arg1}Target individual :\n{arg2}{arg3}His personal computer: {arg4}{arg5}{arg6}"
+    TranslationText: "{arg1}\n目标个人：\n{arg2}{arg3}他的个人电脑：{arg4}{arg5}{arg6}"
+    # Args:
+    #   arg1: &DAT_0073ff84
+    #   arg2: _Source_00
+    #   arg3: &DAT_0073ff84
+    #   arg4: local_118
+    #   arg5: &DAT_0073ff84
+    #   arg6: 0
+
+  - key: generator_dyn_0015
+    # Function: FUN_005248d0 @ 0x5248D0
+    # Source: world\\generator\\consequencegenerator.cpp
+    Text: "Unauthorised systems access\n{arg1}"
+    TranslationText: "未经授权的系统访问\n{arg1}"
+    # Args:
+    #   arg1: 0
+
+  - key: generator_dyn_0016
+    # Function: FUN_005248d0 @ 0x5248D0
+    # Source: world\\generator\\consequencegenerator.cpp
+    Text: "Hacking into the {arg1}{arg2}{arg3}"
+    TranslationText: "正在入侵 {arg1}{arg2}{arg3}"
+    # Args:
+    #   arg1: param_2 + 0x14
+    #   arg2: &DAT_00753b5c
+    #   arg3: 0
+
+  - key: generator_dyn_0017
+    # Function: FUN_005248d0 @ 0x5248D0
+    # Source: world\\generator\\consequencegenerator.cpp
+    Text: "hacking into the {arg1}{arg2}{arg3}"
+    TranslationText: "入侵 {arg1}{arg2}{arg3}"
+    # Args:
+    #   arg1: param_2 + 0x14
+    #   arg2: &DAT_00753b5c
+    #   arg3: 0
+
+  - key: generator_dyn_0018
+    # Function: FUN_005a3bf0 @ 0x5A3BF0
+    # Source: world\\generator\\plotgenerator.cpp
+    Text: "One of our sources within Andromeda Research Corporation has discovered that ARC are planning on launching Revelation from three primary systems. When the time is right, their Agents will enter these systems and begin running Revelation.\n\nWe already have two of the systems covered, but the third is wide open.  We need you to get inside that system, and install a Tracer program covertly which will send us routine updates, and will give us early warning when Revelation is launched.\n\nFirst, you'll need to download the program from our File Server.  Addresses and log-in details are shown below.\n\nSecond, break into the target system (ARC Internal Services) and compromise all their security systems.  This includes Proxies, Monitors, Firewalls etc.  You have to stop them from seeing what you are doing.\n\nCopy the Tracer into place, then drop into a console.  You can run the tracer from there.  Once it is running it will immediately start hiding itself. Check you can't see it from the File Server screen - this will ensure nobody else can see it.\n\nCover your tracks and get out.  Reply to this email when you are done.\n\nCodename: Tracer\n\nPayment will be {arg1}{arg2}Our FileServer: {arg3}{arg4}Target system: {arg5}{arg6}Target IP: {arg7}{arg8}"
+    TranslationText: "我们在Andromeda Research Corporation内部的一个线人发现，ARC正计划从三个主系统启动Revelation。时机成熟时，他们的特工会进入这些系统并开始运行Revelation。\n\n我们已经覆盖了其中两个系统，但第三个系统完全敞开。我们需要你进入那个系统，并秘密安装一个Tracer程序，它会定期向我们发送更新，并在Revelation启动时发出预警。\n\n首先，你需要从我们的文件服务器下载该程序。地址和登录详情如下所示。\n\n其次，入侵目标系统（ARC Internal Services）并攻破其所有安全系统，包括代理、监控、防火墙等。你必须阻止他们看到你的行动。\n\n将Tracer复制到位，然后进入控制台。你可以从那里运行追踪器。一旦运行，它会立即开始隐藏自己。检查你是否无法从文件服务器屏幕看到它——这将确保其他人也无法看到。\n\n清除痕迹并退出。完成后回复此邮件。\n\n代号：Tracer\n\n报酬为{arg1}{arg2}我们的文件服务器：{arg3}{arg4}目标系统：{arg5}{arg6}目标IP：{arg7}{arg8}"
+    # Args:
+    #   arg1: 10000
+    #   arg2: &DAT_007595ec
+    #   arg3: iVar4
+    #   arg4: &DAT_0073ff84
+    #   arg5: _Source
+    #   arg6: &DAT_0073ff84
+    #   arg7: local_a4
+    #   arg8: 0
+
+  - key: generator_dyn_0019
+    # Function: FUN_005aa8e0 @ 0x5AA8E0
+    # Source: world\\generator\\plotgenerator.cpp
+    Text: "Agent {arg1}"
+    TranslationText: "特工 {arg1}"
+    # Args:
+    #   arg1: iVar7 + 0x264
+
+  - key: generator_dyn_0020
+    # Function: FUN_005a1d40 @ 0x5A1D40
+    # Source: world\\generator\\plotgenerator.cpp
+    Text: "Our tracer program has just informed us that Revelation has been released into the wild by Andromeda Research Corporation. Only a small number of systems are currently infected but more will certainly follow. This is what we have been planning for.\n\nRevelation will infect a system, wait for a few minutes, then spread to two other systems. The original infected system will then be shut down. If too many systems get infected, we won't be able to stop it.\n\nConnect to our File Server and download the Revelation Tracker program. This will keep you updated when systems become infected with Revelation, so you can connect and disinfect them.\n\nYou will also need to download Faith - our countervirus. You can run it by copying it into the databanks of the infected system, dropping into a command prompt, and call it from there.\n\nThere isn't much time. You have only minutes until Revelation spreads beyond control. Get moving.\n\nCodename: CounterAttack\n\nOur FileServer: {arg1}{arg2}Username: {arg3}{arg4}Password: faithinchaos{arg5}{arg6}"
+    TranslationText: "我们的追踪程序刚刚通知我们，Andromeda Research Corporation已将Revelation释放到网络中。目前只有少数系统被感染，但肯定会有更多。这是我们一直在计划的。\n\nRevelation会感染一个系统，等待几分钟，然后传播到另外两个系统。原始被感染系统随后会关闭。如果太多系统被感染，我们将无法阻止它。\n\n连接到我们的文件服务器并下载Revelation Tracker程序。它会随时更新哪些系统被Revelation感染，以便你连接并消毒。\n\n你还需要下载Faith——我们的反病毒程序。你可以将其复制到被感染系统的数据库中，进入命令提示符，然后从那里调用它。\n\n时间不多了。你只有几分钟时间，直到Revelation失控。行动吧。\n\n代号：CounterAttack\n\n我们的文件服务器：{arg1}{arg2}\n   用户名：{arg3}{arg4}\n   密码：faithinchaos{arg5}{arg6}"
+    # Args:
+    #   arg1: iVar6
+    #   arg2: &DAT_0073ff84
+    #   arg3: local_20
+    #   arg4: &DAT_0073ff84
+    #   arg5: &DAT_0073ff84
+    #   arg6: 0
+
+  - key: generator_dyn_0021
+    # Function: FUN_005328c0 @ 0x5328C0
+    # Source: world\\generator\\demoplotgenerator.cpp
+    Text: "An Uplink Agent going by the handle of {arg1} has been found dead in his house after an apparent suicide.\nPreliminary forensic analysis suggests he overdosed on sleeping pills.\n\nThe agent's real name is {arg2} and he had been working for the controversial Andromeda Research Corporation, otherwise known as ARC.  ARC have been in the news in previous months, responding to allegations that they have been developing some kind of weapon using the expertise of new and naive Uplink Agents.\nIn particular, they have been accused of targeting users of the Demo Uplink Client, who often have little understanding or knowledge of the companies involved.\n\nARC released a statement earlier today, stating 'He was the best programmer we had ever seen and was a lead player in the project.  For something like this happen is a tradgedy of the greatest order.  Our thoughts go out to this mans family and friends.'\n\nDue to the seriousness of these claims, Uplink Corporation has asked all agents not to accept work from ARC while this issue is resolved.{arg3}"
+    TranslationText: "一名代号为{arg1}的Uplink特工被发现死于家中，疑似自杀。\n初步法医分析表明他服用了过量安眠药。\n\n该特工的真实姓名为{arg2}，他一直在为备受争议的Andromeda Research Corporation（简称ARC）工作。ARC在过去几个月中频频出现在新闻中，回应有关他们利用新晋且天真的Uplink特工的专业知识开发某种武器的指控。\n特别是，他们被指控针对使用Demo Uplink Client的用户，这些用户通常对所涉及的公司知之甚少。\n\nARC今天早些时候发布了一份声明，称：“他是我们见过的最优秀的程序员，也是该项目的主要参与者。发生这样的事情是最大的悲剧。我们向此人的家人和朋友表示慰问。”\n\n鉴于这些指控的严重性，Uplink Corporation已要求所有特工在此问题解决之前不接受ARC的工作。{arg3}"
+    # Args:
+    #   arg1: iVar4
+    #   arg2: in_ECX + 8
+    #   arg3: 0
+
+  - key: generator_dyn_0022
+    # Function: FUN_005b3b30 @ 0x5B3B30
+    # Source: world\\generator\\recordgenerator.cpp
+    Text: "{arg1}, Class {arg2}"
+    TranslationText: "{arg1}，{arg2}级"
+    # Args:
+    #   arg1: local_34
+    #   arg2: iVar5
+
+  - key: generator_dyn_0023
+    # Function: FUN_00564a60 @ 0x564A60
+    # Source: world\\generator\\langenerator.cpp
+    Text: "DArray::GetData called, referenced unused data.  (Index = {arg1}{arg2}"
+    TranslationText: "DArray::GetData被调用，引用了未使用的数据。（索引 = {arg1}{arg2}）"
+    # Args:
+    #   arg1: iVar4
+    #   arg2: &DAT_00740fc0
+
+  - key: generator_dyn_0024
+    # Function: FUN_005a9730 @ 0x5A9730
+    # Source: world\\generator\\plotgenerator.cpp
+    Text: "In a suprising development in the mystery of Andromeda Research Corporation (ARC), the number one rated Uplink Agent has come forward and tried to re-assure the community.\n\nThis comes two days after Agent {arg1} publicly expressed concern that ARC were hiring agents to work on some kind of weapon.\n\nThe Agent, known amoungst the hacker community as {arg2}, says in his statement that 'I have been working for ARC on a confidential project for the past two weeks.  The project is immensly ambitious in nature but is nothing to worry about.  ARC have been keeping the public in the dark to protect their trade secrets.  Uplink Agents should not be afraid of accepting jobs from this company.'\n'Some people have said they think ARC are building some kind of military weapon - I can say that I have had full access to the ARC Central Mainframe for the past week and there is nothing of the sort on the system.  What they are doing is being kept under wraps but it is definately not a weapon.'\n\nAgent {arg3} is a well respected hacker with years of experience and his comments will certainly re-assure the community.{arg4}"
+    TranslationText: "在仙女座研究公司（ARC）谜团的最新进展中，排名第一的Uplink特工出面试图安抚社区。\n\n这发生在特工{arg1}公开表达对ARC雇佣特工研发某种武器的担忧两天后。\n\n这位在黑客社区中被称为{arg2}的特工在声明中表示：“过去两周我一直在为ARC的一个机密项目工作。该项目规模宏大，但无需担忧。ARC一直对公众保密以保护其商业机密。Uplink特工不应害怕接受这家公司的工作。”\n“有人说他们认为ARC正在制造某种军事武器——我可以肯定地说，过去一周我拥有ARC中央主机的完全访问权限，系统上没有任何此类东西。他们正在做的事情被保密，但绝对不是武器。”\n\n特工{arg3}是一位经验丰富、备受尊敬的黑客，他的评论无疑将安抚社区。{arg4}"
+    # Args:
+    #   arg1: iVar6 + 0x264
+    #   arg2: iVar5 + 0x264
+    #   arg3: iVar5 + 0x264
+    #   arg4: 0
+
+  - key: generator_dyn_0025
+    # Function: FUN_00525680 @ 0x525680
+    # Source: world\\generator\\consequencegenerator.cpp
+    Text: "For refusing to pay a {arg1}c fine.\n{arg2}"
+    TranslationText: "因拒绝支付{arg1}c罚款。\n{arg2}"
+    # Args:
+    #   arg1: param_1
+    #   arg2: 0
+
+  - key: generator_dyn_0026
+    # Function: FUN_00525680 @ 0x525680
+    # Source: world\\generator\\consequencegenerator.cpp
+    Text: "For refusing to pay a {arg1}c fine.\nSend to jail for {arg2} years.\n{arg3}"
+    TranslationText: "因拒绝支付{arg1}c罚款。\n判处监禁{arg2}年。\n{arg3}"
+    # Args:
+    #   arg1: param_1
+    #   arg2: iVar7
+    #   arg3: 0
+
+  - key: generator_dyn_0027
+    # Function: FUN_005a4e00 @ 0x5A4E00
+    # Source: world\\generator\\plotgenerator.cpp
+    Text: "We can see {arg1} Gigaquads of useful data which will help us perfect Faith.\nCongratulations on your success Agent {arg2}"
+    TranslationText: "我们看到了{arg1}吉夸德的有用数据，这将帮助我们完善Faith。\n祝贺你的成功，特工{arg2}"
+    # Args:
+    #   arg1: iVar2
+    #   arg2: iVar3 + 0x264
+
+  - key: generator_dyn_0028
+    # Function: FUN_005e7580 @ 0x5E7580
+    # Source: world\\generator\\worldgenerator.cpp
+    Text: "Welcome to the Uplink Public Access Server.\n\nUplink Corporation maintains the largest list of freelance agents in the world, and we have operated for the last decade with a flawless record of satisfied customers and successful agents. Our company acts as an anonymous job centre, bringing corporations together with agents who can work for them. Our company also provides rental of essential gateway computers to all agents, which allow unparalleled security in a high risk environment.\n\nYou are here because you wish to join this company.{arg1}"
+    TranslationText: "欢迎来到Uplink公共访问服务器。\n\nUplink公司拥有世界上最大的自由职业特工数据库，过去十年我们以零失误的客户满意度和成功特工记录运营。我们公司充当匿名工作中心，将企业与能够为其工作的特工联系起来。我们还向所有特工提供必要的网关计算机租赁服务，在高风险环境中提供无与伦比的安全性。\n\n你来到这里是因为你想加入这家公司。{arg1}"
+    # Args:
+    #   arg1: 0
+
+  - key: generator_dyn_0029
+    # Function: FUN_005e7580 @ 0x5E7580
+    # Source: world\\generator\\worldgenerator.cpp
+    Text: "Your Uplink membership package includes : \n\n- A Gateway computer at a secure location. You will connect to this machine from your home computer when you are working for Uplink. You can have it upgraded at a later stage if necessary.\n\n- A low interest loan of {arg1} credits with Uplink International Bank, to get you started.\n\n- Access to our Bulletin Board system - the usual place for Uplink Agents to find work.\n\n- You will be officially rated as an Uplink Agent, and we will monitor your progress. As your rating increases you will find new avenues of work become available.{arg2}"
+    TranslationText: "你的Uplink会员套餐包括：\n\n- 一台位于安全地点的网关计算机。你在为Uplink工作时将从家用电脑连接到这台机器。如有必要，日后可进行升级。\n\n- 一笔来自Uplink国际银行的低息贷款，金额为{arg1}信用点，助你起步。\n\n- 访问我们的公告板系统——Uplink特工找工作的常用场所。\n\n- 你将正式被评定为Uplink特工，我们将监控你的进展。随着你的评级提高，你将发现新的工作机会出现。{arg2}"
+    # Args:
+    #   arg1: 3000
+    #   arg2: 0
+
+  - key: generator_dyn_0030
+    # Function: FUN_005e7580 @ 0x5E7580
+    # Source: world\\generator\\worldgenerator.cpp
+    Text: "Registration is now taking place.\n\nAs part of your membership, we will assign you a Gateway computer system in your chosen server room. This will act as your jumping off point to the rest of the Net. When you next log in you will connect directly from your home computer to this gateway machine, and from there to the rest of the world.\n\nShould any of your actions be traced back to your Gateway, Uplink Corporation will disavow any knowledge of your actions and will destroy your account. Your Gateway machine will also be destroyed.\n\nRental of your Gateway computer will cost {arg1} credits a month.{arg2}"
+    TranslationText: "注册现已开始。\n\n作为会员资格的一部分，我们将为您在您选择的服务器机房分配一个网关计算机系统。这将作为您进入网络其他部分的跳板。下次登录时，您将从您的家庭计算机直接连接到这个网关机器，然后从那里连接到世界其他地方。\n\n如果您的任何行为被追踪到您的网关，Uplink Corporation 将否认对您行为的任何了解，并将销毁您的账户。您的网关机器也将被销毁。\n\n您的网关计算机的租赁费用为每月 {arg1} 信用点。{arg2}"
+    # Args:
+    #   arg1: 300
+    #   arg2: 0
+
+  - key: generator_dyn_0031
+    # Function: FUN_005a5310 @ 0x5A5310
+    # Source: world\\generator\\plotgenerator.cpp
+    Text: "Congratulations on your success Agent {arg1}"
+    TranslationText: "恭喜您成功，特工 {arg1}"
+    # Args:
+    #   arg1: iVar3 + 0x264
+
+  - key: generator_dyn_0032
+    # Function: FUN_005ab820 @ 0x5AB820
+    # Source: world\\generator\\plotgenerator.cpp
+    Text: "Arunmor Corporation have been working hard on researching the recently discovered Revelation project, and have released details of their findings.\n\n'Revelation is the most destructive computer virus we have ever seen' said the CEO of Arunmor Corporation earlier today.  'At first we thought it was targetted specifically at us. It has now become clear that the aim of Revelation is to totally destroy the Internet, from the inside.\n\n'Once released, it will spead like wildfire to all the main systems, then eventually to the entire Internet, destroying everything in its path.  Its payload is extremely well designed and will take down any system it comes up against.'\n\n{arg1}"
+    TranslationText: "Arunmor Corporation 一直在努力研究最近发现的 Revelation 项目，并公布了他们的发现细节。\n\n'Revelation 是我们见过的最具破坏性的计算机病毒'，Arunmor Corporation 的首席执行官今天早些时候表示。'起初我们认为它是专门针对我们的。现在很明显，Revelation 的目标是从内部彻底摧毁互联网。\n\n'一旦释放，它将像野火一样蔓延到所有主要系统，然后最终蔓延到整个互联网，摧毁沿途的一切。它的载荷设计得非常出色，能够击垮任何与之对抗的系统。'\n\n{arg1}"
+    # Args:
+    #   arg1: uVar2
+
+  - key: generator_dyn_0033
+    # Function: FUN_005a9440 @ 0x5A9440
+    # Source: world\\generator\\plotgenerator.cpp
+    Text: "One of the top ranking Uplink Agents has broken the silence over the recent activity of ARC (Andromeda Research Corporation) and raised doubts over the morality of the work being done.\n\nThe announcement comes less than a month after ARC began recruiting all the top agents for work on some unspecified project.\n\nThe man in question, known as Agent {arg1}, is on one of the top ranked Agents in the world and is well respected throughout the hacker community.\n\nHe states that 'We don't know anything about this company ARC - some of the work that i've seen done for them is highly suspicious and could be used in a very destructive manner if properly exploited.  ARC are relying on the unofficial code of honour of Uplink Agents - that they won't discuss what they were working on.  Someone needs to come forward and explain what this company is up to.'\n\nOnce again, ARC refused to comment, but did say that a press release was imminent.{arg2}"
+    TranslationText: "一位顶级 Uplink 特工打破了关于 ARC（Andromeda Research Corporation）近期活动的沉默，并对正在进行的工作的道德性提出了质疑。\n\n这一声明是在 ARC 开始招募所有顶级特工从事某个未指定项目不到一个月后发布的。\n\n这位被称为特工 {arg1} 的人士是全球排名最高的特工之一，在黑客社区中备受尊敬。\n\n他表示'我们对 ARC 这家公司一无所知——我看到的为他们所做的一些工作非常可疑，如果被适当利用，可能会以极具破坏性的方式使用。ARC 依赖于 Uplink 特工的非官方荣誉准则——即他们不会讨论自己正在从事的工作。需要有人站出来解释这家公司到底在做什么。'\n\nARC 再次拒绝评论，但表示即将发布新闻稿。{arg2}"
+    # Args:
+    #   arg1: iVar5 + 0x264
+    #   arg2: 0
+
+  - key: generator_dyn_0034
+    # Function: FUN_005a9c90 @ 0x5A9C90
+    # Source: world\\generator\\plotgenerator.cpp
+    Text: "Agent {arg1} has been found dead in his house after an apparent suicide.\nPreliminary forensic analysis suggests he overdosed on sleeping pills.\n\nHe was at the top of the Agent leaderboard and made the news recently after commenting on the actions of Andromeda Research Corporation (ARC). He had been working for them on their latest product which is currently shrowded in mystery. This latest development will no doubt add to the mystery surrounding the project.\n\nARC released a statement earlier today, stating 'He was the best programmer we had ever seen and was a lead player in the project. For something like this to happen is a tradgedy of the greatest order. Our thoughts go out to this mans family and friends.'{arg2}"
+    TranslationText: "特工 {arg1} 被发现死于家中，疑似自杀。\n初步法医分析表明他服用了过量安眠药。\n\n他曾位居特工排行榜榜首，并在最近评论 Andromeda Research Corporation (ARC) 的行动后登上新闻。他一直在为他们最新的产品工作，该产品目前仍笼罩在神秘之中。这一最新进展无疑将增加围绕该项目的谜团。\n\nARC 今天早些时候发布了一份声明，称'他是我们见过的最优秀的程序员，也是该项目的主要参与者。发生这样的事情是最大的悲剧。我们向这位男子的家人和朋友表示慰问。'{arg2}"
+    # Args:
+    #   arg1: iVar4 + 0x264
+    #   arg2: 0
+
+  - key: generator_dyn_0035
+    # Function: FUN_005abae0 @ 0x5ABAE0
+    # Source: world\\generator\\plotgenerator.cpp
+    Text: "Federal Agents today made their first public announcement on their investigation into Andromeda Research Corporation (ARC).\n\n'Our investigation so far has uncovered a number of disturbing facts, however no concrete evidence has yet been discovered' said a Federal Spokesman. 'It would appear that ARC are developing a software tool in an attempt to damage the operation of the Internet. So far no evidence has been found and no witnesses have come forward to back this up.'\n\n'It is our belief that ARC were responsible for the murder of {arg1} and possibly one other, but until we aquire evidence we will be unable to act in any legal way.'\n\nMost importantly, we have determined that Andromeda Research Corporation is privately owned and controlled by the secretive group 'Andromeda', and that the CEO and the Managing Director of ARC are both core members of this group.  Our profile of Andromeda lists them as well funded Anti-Capitalist Techno-Anarchists, which would seem to fit the charges against them.  So far, we have not had any success in finding this group.'\n\n'Their only real-world presence that we are aware of is their Public Access Terminal, but the registered contact details of that site are all fake.'\n\n'We intend to continue our investigation and appeal for anyone with any information to come forward.'{arg2}{arg3}"
+    TranslationText: "联邦探员今天首次公开宣布他们对Andromeda Research Corporation（ARC）的调查进展。\n\n“到目前为止，我们的调查发现了一些令人不安的事实，但尚未发现确凿证据。”一位联邦发言人说，“ARC似乎正在开发一种软件工具，试图破坏互联网的运行。但至今未发现证据，也没有证人出面证实。”\n\n“我们相信ARC应对谋杀{arg1}以及可能另一人的事件负责，但在获得证据之前，我们无法采取任何法律行动。”\n\n最重要的是，我们已确定Andromeda Research Corporation由秘密组织“Andromeda”私人拥有和控制，ARC的首席执行官和董事总经理都是该组织的核心成员。我们对Andromeda的侧写显示，他们是资金充足的反资本主义技术无政府主义者，这似乎与对他们的指控相符。到目前为止，我们尚未成功找到该组织。\n\n“我们所知的他们在现实世界中的唯一存在是他们的公共访问终端，但该网站的注册联系方式全是假的。”\n\n“我们打算继续调查，并呼吁任何知情者提供信息。”{arg2}{arg3}"
+    # Args:
+    #   arg1: in_ECX + 0x8c
+    #   arg2: 0
+    #   arg3: uVar2
+
+  - key: generator_dyn_0036
+    # Function: FUN_005a2a90 @ 0x5A2A90
+    # Source: world\\generator\\plotgenerator.cpp
+    Text: "Our corporation has been developing a software product known as Revelation for some time now, and Version 1.0 is finally ready. In order to test and refine this program, we need to test it in the real world. Your mission will be to install and run Revelation for us.\n\nThe target system is the Arunmor Internal Services System. You will need to first locate this computer. No doubt Arunmor will not be too pleased if they catch you on their system.\n\nYou will find that we have sent you Version 1.0 of Revelation in an email. Once you are inside The Arunmor system, copy the program into their memory banks and disrupt all of their security systems. The more security you disable, the better this product will operate. In order to activate the program you will need to enter a command prompt and run it from there.\n\nDO NOT ATTEMPT TO RUN REVELATION ON YOUR COMPUTER.\n\nOnce complete, contact us at internal@ARC.net and we'll arrange your debrief and payment.\nYou will be paid a further {arg1}c for successful completion of this mission.\n\nCodename: MaidenFlight\n\n[END]{arg2}"
+    TranslationText: "我们公司开发一款名为 Revelation 的软件产品已有一段时间，1.0 版本终于准备好了。为了测试和完善这个程序，我们需要在现实世界中进行测试。您的任务是为我们安装并运行 Revelation。\n\n目标系统是 Arunmor 内部服务系统。您需要首先找到这台计算机。毫无疑问，如果 Arunmor 发现您在他们的系统上，他们不会太高兴。\n\n您会发现我们已通过电子邮件向您发送了 Revelation 1.0 版本。一旦进入 Arunmor 系统，将程序复制到他们的内存库中，并破坏他们所有的安全系统。您禁用的安全系统越多，这个产品的运行效果就越好。为了激活程序，您需要进入命令提示符并从那里运行它。\n\n不要尝试在您的计算机上运行 Revelation。\n\n完成后，请联系我们 internal@ARC.net，我们将安排您的汇报和付款。\n成功完成此任务后，您将额外获得 {arg1}c 的报酬。\n\n代号：MaidenFlight\n\n[END]{arg2}"
+    # Args:
+    #   arg1: 10000
+    #   arg2: 0
+
+  - key: generator_dyn_0037
+    # Function: FUN_005a31a0 @ 0x5A31A0
+    # Source: world\\generator\\plotgenerator.cpp
+    Text: "We are getting tired of racing against Arunmor Corporation, and recently their Faith project has been performing well against Revelation. We need to put a stop to this. Since the CEO of our company was arrested, Arunmor have been catching up with our research every day.\n\nThis mission is designed to be a crushing blow to the research efforts of Arunmor Corporation.\n\nWe know from our inside sources that Arunmor keep all of their research on their Local Area Network, and that it is heavily guarded. The fact that they leave this system open to the Internet will be their un-doing.\n\nYour task is simple. Find their Local Area Network, break in to it, and delete all the files you find. Then take down the entire system.\n\nCodename: ShinyHammer\n\nYou will encounter severe resistance. We are prepared to pay you {arg1} credits for completion of this mission. If you succeed, we believe we will be able to take advantage of their momentary confusion and launch Revelation successfully.\n\nBe patient...the time is near.{arg2}"
+    TranslationText: "我们已经厌倦了与 Arunmor Corporation 的竞赛，最近他们的 Faith 项目在与 Revelation 的对抗中表现良好。我们需要阻止这一切。自从我们公司的首席执行官被捕以来，Arunmor 每天都在追赶我们的研究进度。\n\n这个任务旨在对 Arunmor Corporation 的研究工作造成毁灭性打击。\n\n我们从内部消息来源得知，Arunmor 将所有研究资料保存在他们的局域网上，并且戒备森严。他们把这个系统开放给互联网的事实将是他们的败笔。\n\n您的任务很简单。找到他们的局域网，入侵进去，删除所有找到的文件。然后摧毁整个系统。\n\n代号：ShinyHammer\n\n您将遇到严重抵抗。我们准备支付您 {arg1} 信用点以完成此任务。如果您成功，我们相信我们将能够利用他们暂时的混乱并成功启动 Revelation。\n\n耐心点……时机已近。{arg2}"
+    # Args:
+    #   arg1: 30000
+    #   arg2: 0
+
+  - key: generator_dyn_0038
+    # Function: FUN_005aa2b0 @ 0x5AA2B0
+    # Source: world\\generator\\plotgenerator.cpp
+    Text: "[Autosend - 7 day delay expired]\n[Sent to ALL-AGENTS]\n\nAgents,\nIf you are reading this email then it means I am dead.  I have been working for Andromeda for the past month on a top secret project - and until yesterday I did not even know what exactly I was coding.\n\nThis story hit the news and I decided that I should try to find out what was happening with project Revelation - and yesterday I managed to gain access to their stand-alone server room and copy the files that we were working on.\n\nUnfortunately they saw what I was doing and I had to leave quick, and I haven't had time to analyse the project files yet.  If you read this then they have already caught me.\n\nARC cannot be trusted.  We must come together as a group and find out what they are up to before something terrible happens.  I don't know if it's already too late.{arg1}"
+    TranslationText: "[自动发送 - 7天延迟已过期]\n[发送至全体特工]\n\n特工们，\n如果你读到这封邮件，那就意味着我已经死了。过去一个月我一直在为Andromeda做一个绝密项目——直到昨天，我甚至不知道自己到底在编写什么代码。\n\n这件事上了新闻，我决定应该设法查明启示录项目的情况——昨天我成功进入了他们的独立服务器机房，复制了我们正在处理的文件。\n\n不幸的是，他们发现了我的行动，我不得不迅速离开，还没来得及分析项目文件。如果你读到这，说明他们已经抓住了我。\n\nARC不可信。我们必须团结起来，在可怕的事情发生之前查明他们的企图。我不知道是否已经太晚了。{arg1}"
+    # Args:
+    #   arg1: 0

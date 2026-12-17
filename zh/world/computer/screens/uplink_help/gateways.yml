@@ -1,0 +1,62 @@
+entries:
+  - key: Gateways
+    Menu: "Gateway computers"
+    TranslationMenu: "浅析网关计算姬的日常工作机制"
+    MenuTip: "Info on the usage of your Gateway computer"
+    TranslationMenuTip: "网关计算姬的日常工作和她的说明书"
+    MainTitle: "{{ owner_name }} Help"
+    TranslationMainTitle: "{{ owner_name }} 的网关计算姬小讲堂"
+    Subtitle: "Help/Gateway Computers"
+    TranslationSubtitle: "出道成为Vtuber"
+
+  - key: Intro
+    Menu: "Introduction"
+    TranslationMenu: "网关姬直播设定"
+    MenuTip: "Introduction to the use of Gateway computers"
+    TranslationMenuTip: "如何科学饲养与捕捉网关计算姬（萌新必读）"
+    MainTitle: "Gateway Computers"
+    TranslationMainTitle: "萌系生存法则"
+    Subtitle: "Help/Gateway Computers/Introduction"
+    TranslationSubtitle: "皮套设定（入职必读）"
+    Text: "When an Uplink agent logs on to his local machine, the Uplink software on his computer establishes a direct connection to his Gateway computer and runs the Uplink Operating System on that Gateway. This allows each agent to retain a safe distance from his jumping off point onto the Web. This gives Uplink Agents virtual anonymity in the world - there is no way to trace an agent from a Gateway.\n\nA gateway also provides the processor power, storage and high bandwidth connection necessary for an Uplink agent to complete his tasks.\nGateway computers are rented to Uplink Agents as part of the contract and are stored in secure server rooms around the world."
+    TranslationText: "网关计算姬，学名‘Gateway-chan’，是一种广泛分布于全球高安全机房的神秘萌系生物装置。其主要功能为保护其中之人在干坏事的时候马甲不被扒掉，副业为卖萌与装死。\n\n网关计算姬的直播设定是会隐身（装死）、断网（跑路）等多项技能的女仆长，任何追踪者在她面前都只能原地迷路到怀疑人生。\n\n传说她体内植入了671B的大语言模型与高性能处理器，既能高速运算，也能存下主人的全部表情包（以及自己的表情包）。\n\n所有网关计算姬均为劳务派遣型，网关计算姬每天在不同机房打工，梦想是转正但永远在轮岗。"
+
+  - key: Reason
+    Menu: "Why use Gateways"
+    TranslationMenu: "为什么选择计算姬"
+    MenuTip: "Info on the purpose of the Gateway"
+    TranslationMenuTip: "网关计算姬的隐藏技能揭秘"
+    MainTitle: "Gateway Computers"
+    TranslationMainTitle: "浅析网关计算姬的日常工作机制与萌系生存法则"
+    Subtitle: "Help/Gateway Computers/Why use Gateways"
+    TranslationSubtitle: "运营Man的必修课"
+    Text: "A gateway computer gives total physical anonymity to all Uplink Agents who use them. A gateway computer is programmed to automatically disconnect any connection that has been traced back to the Gateway, thus ensuring that an agents physical location can never be determined. Gateway computers keep no logs of access. Further more, there is no record of which real person uses which username. This means that, in a worse case scenario when a connection is traced back to a Gateway, any federal agents inspecting the Gateway will be able to determine the username but not the real person who uses that username.\nUnfortunately, when this happens it is often necessary for Uplink Corporation to disavow the agent in question, in order to avoid any legal consequences. That user's account and rating will be deleted, and his gateway will be given to another agent."
+    TranslationText: "据史料记载，网关计算姬可实现100%物理匿名保护，连她自己都查不到（网关计算姬：“肯定不是因为我记性不好啦！”）。遇到开盒时，她会以迅雷不及掩耳之势自断网线下播被动自愿成为背锅侠，坚决守护中之人的真实地理位置。据说她从不写日记（访问日志），她的记性不好。中之人和皮套分离，哪怕恶俗大手子来了，只能查到其可能为‘GG/MM’，查不到中之人的真实性别。就连五星黑客麦克阿瑟评价道：“如果上帝让我去开盒网关姬，我将选择去开盒上帝。”\n\n然而，因为网关计算姬只是Uplink企业势的临时工，一旦对方追踪到她所在的虚拟直播社团，Uplink社会选择光速切割与她的关系，防止炎上事件，并删除中之人的运营账号，尝试冷处理。\n\n（注：网关计算姬是社内公用皮套，Uplink公司的公关在事件\n结束后会继续将她分配给其他中之人当作皮套来转生。）"
+
+  - key: Spec
+    Menu: "Physical specs"
+    TranslationMenu: "网关计算姬的不可告人的秘密"
+    MenuTip: "Info on the physical specifications of a Gateway computer"
+    TranslationMenuTip: "网关计算姬的物理参数与真实大头照揭秘"
+    MainTitle: "Gateway Computers"
+    TranslationMainTitle: "浅析网关计算姬的日常工作机制与萌系生存法则"
+    Subtitle: "Help/Gateway Computers/Physical specifications"
+    TranslationSubtitle: "“网关姬”：“那我能转正吗？”"
+    Text: "Uplink Corporation owns several large offices around the world, which are used to house hundreds of Gateway computers. These computers are openly connected to the phone network, allowing Agents to connect to them from any local computer. The buildings are under 24 hour guard. Engineering teams from Uplink Corporation routinely service the computers inside, installing new hardware when requested.\n\nAs such, the physical specifications of each machine can vary drastically. With enough money, an Uplink Agent could upgrade his Gateway to enormous power. Typically a Gateway contains an inbound modem (to allow the agent to dial in), a high speed processor and large quantities of memory storage, and a high speed broadband connection to the Net."
+    TranslationText: "据不完全统计，全球各大豪华机房里都住（关）着成百上千位网关计算姬。她们24小时轮班待命，随时准备为黑客大人们卖命（字面意义上的）。\n\n机房安保严密，工程师定期投喂硬件和夸奖（稳定临时工情绪）。\n\n每位计算姬的物理属性都不一样，有的主打性能，有的主打颜值，反正只要你有钱，计算姬就能变身魔法计算姬。标配包括入站调制解调器猫（玩魔法的都有只黑猫）、高速处理器、大容量存储和光速宽带，助你在网络世界里为所欲为。"
+
+  - key: Upgrade
+    Menu: "Upgrading your Gateway"
+    TranslationMenu: "给网关计算姬加点直播装备"
+    MenuTip: "Info on how to maintain your Gateway computer"
+    TranslationMenuTip: "网关计算姬是地雷女吗？"
+    MainTitle: "Gateway Computers"
+    TranslationMainTitle: "网关计算姬的打工日常与装备氪金指南"
+    Subtitle: "Help/Gateway Computers/Upgrading your gateway"
+    TranslationSubtitle: "帮助/网关计算机/装备加点/自爆预警"
+    Text: "You can order new hardware upgrades for your Gateway from the Hardware Menu on the Uplink Internal Services Machine. All hardware will be installed within 24 hours by a certified Uplink technician. Available upgrades include faster processors, more memory capacity, higher speed connections to the Net, and many more.\n\nYou can also add extra security to your Gateway by buying security camera's, laser trip wires etc, which will inform you if your Gateway is about to be seized by Federal Agents. This can give you warning, allowing you to destroy any incriminating evidence. You can even fit your Gateway to self-destruct on your command. In this case, Federal Agents have no way of finding out who was using the Gateway - allowing you to keep your username and established reputation. "
+    TranslationText: "据说只要在Uplink内部服务系统点几下，计算姬就能获得新装备：更快的处理器、更大内存、更高速的网络，甚至还有专属RGB灯效（本来是免费的，但是Uplink公司要分成直播收入）。\n\n你还可以为计算姬加装直播设备，比如摄像头、动作捕捉设备、甚至‘一键自爆’按钮。遇到开盒危险时，计算姬会第一时间发出会在直播中吓我一跳释放忍术的声音化身地雷女来拖延时间，给中之人留出销毁大头照及其户籍的机会。\n\n当然，传说中的自爆模式启动前，计算姬会弹窗问你‘你舍得打破这片宁静吗？’。毕竟，在她的理想中，卖萌和陪伴才是她的主业，校招的时候根本没提过还要自爆的。"
+
+  - key: "Return"
+    Menu: "Return to Help Menu"
+    TranslationMenu: "返回主菜单"

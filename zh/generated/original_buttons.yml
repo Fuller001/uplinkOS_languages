@@ -1,0 +1,303 @@
+# Generated from OriginalText.
+# Source: OriginalButtonsText.yml
+# Translation values intentionally mirror the original text as placeholders.
+entries:
+  - key: original_buttons_0001
+    Text: " "
+    TranslationText: " "
+
+  - key: original_buttons_0002
+    Text: "About Us"
+    TranslationText: "关于我们"
+
+  - key: original_buttons_0003
+    Text: "Access Administrator services (security level 1 required)"
+    TranslationText: "访问管理员服务（需要安全等级1）"
+
+  - key: original_buttons_0004
+    Text: "Access admin features"
+    TranslationText: "访问管理功能"
+
+  - key: original_buttons_0005
+    Text: "Access fileserver"
+    TranslationText: "访问文件服务器"
+
+  - key: original_buttons_0006
+    Text: "Access logs"
+    TranslationText: "访问日志"
+
+  - key: original_buttons_0007
+    Text: "Access logs on this system"
+    TranslationText: "访问本系统日志"
+
+  - key: original_buttons_0008
+    Text: "Access security"
+    TranslationText: "访问安全"
+
+  - key: original_buttons_0009
+    Text: "Access the file server"
+    TranslationText: "访问文件服务器"
+
+  - key: original_buttons_0010
+    Text: "Administration"
+    TranslationText: "管理"
+
+  - key: original_buttons_0011
+    Text: "Browse a list of all shares available"
+    TranslationText: "浏览所有可用共享"
+
+  - key: original_buttons_0012
+    Text: "Browse shares"
+    TranslationText: "浏览共享"
+
+  - key: original_buttons_0013
+    Text: "Click for help information about this computer"
+    TranslationText: "点击获取本机帮助信息"
+
+  - key: original_buttons_0014
+    Text: "Click to register yourself as a new Uplink Agent"
+    TranslationText: "点击注册为新的Uplink特工"
+
+  - key: original_buttons_0015
+    Text: "Close admin options menu"
+    TranslationText: "关闭管理选项菜单"
+
+  - key: original_buttons_0016
+    Text: "Console"
+    TranslationText: "控制台"
+
+  - key: original_buttons_0017
+    Text: "Create New Account"
+    TranslationText: "创建新账户"
+
+  - key: original_buttons_0018
+    Text: "Create a new user account to trade in shares"
+    TranslationText: "创建新用户账户以交易股票"
+
+  - key: original_buttons_0019
+    Text: "Create new account"
+    TranslationText: "创建新账户"
+
+  - key: original_buttons_0020
+    Text: "Done"
+    TranslationText: "完成"
+
+  - key: original_buttons_0021
+    Text: "Enable and disable security systems"
+    TranslationText: "启用和禁用安全系统"
+
+  - key: original_buttons_0022
+    Text: "Enter administrative mode"
+    TranslationText: "进入管理模式"
+
+  - key: original_buttons_0023
+    Text: "Exchange your gateway for a better model"
+    TranslationText: "兑换网关以获得更好的型号"
+
+  - key: original_buttons_0024
+    Text: "File Server"
+    TranslationText: "文件服务器"
+
+  - key: original_buttons_0025
+    Text: "Find out who we are and what we do"
+    TranslationText: "了解我们的身份和业务"
+
+  - key: original_buttons_0026
+    Text: "Hints"
+    TranslationText: "提示"
+
+  - key: original_buttons_0027
+    Text: "Info about the various hotkeys used in the mod"
+    TranslationText: "关于模组中使用的各种热键的信息"
+
+  - key: original_buttons_0028
+    Text: "Information"
+    TranslationText: "信息"
+
+  - key: original_buttons_0029
+    Text: "Johnny Mnemonic"
+    TranslationText: "Johnny Mnemonic"
+
+  - key: original_buttons_0030
+    Text: "Keyboard Hotkeys"
+    TranslationText: "键盘热键"
+
+  - key: original_buttons_0031
+    Text: "Loans"
+    TranslationText: "贷款"
+
+  - key: original_buttons_0032
+    Text: "Log Server"
+    TranslationText: "日志服务器"
+
+  - key: original_buttons_0033
+    Text: "Log in"
+    TranslationText: "登录"
+
+  - key: original_buttons_0034
+    Text: "Log in using an existing username and password"
+    TranslationText: "使用现有用户名和密码登录"
+
+  - key: original_buttons_0035
+    Text: "Manage Existing Account"
+    TranslationText: "管理现有账户"
+
+  - key: original_buttons_0036
+    Text: "Manage existing account"
+    TranslationText: "管理现有账户"
+
+  - key: original_buttons_0037
+    Text: "Manage money loans"
+    TranslationText: "管理贷款"
+
+  - key: original_buttons_0038
+    Text: "Mission: Impossible"
+    TranslationText: "任务：不可能"
+
+  - key: original_buttons_0039
+    Text: "New User"
+    TranslationText: "新用户"
+
+  - key: original_buttons_0040
+    Text: "Other"
+    TranslationText: "其他"
+
+  - key: original_buttons_0041
+    Text: "Our beliefs"
+    TranslationText: "我们的信念"
+
+  - key: original_buttons_0042
+    Text: "Our people"
+    TranslationText: "我们的人"
+
+  - key: original_buttons_0043
+    Text: "Our support"
+    TranslationText: "我们的支持"
+
+  - key: original_buttons_0044
+    Text: "Register as an Agent"
+    TranslationText: "注册为特工"
+
+  - key: original_buttons_0045
+    Text: "Return to main menu"
+    TranslationText: "返回主菜单"
+
+  - key: original_buttons_0046
+    Text: "Return to the Main Menu"
+    TranslationText: "返回主菜单"
+
+  - key: original_buttons_0047
+    Text: "Return to the help menu"
+    TranslationText: "返回帮助菜单"
+
+  - key: original_buttons_0048
+    Text: "Return to the user menu"
+    TranslationText: "返回用户菜单"
+
+  - key: original_buttons_0049
+    Text: "Run a console"
+    TranslationText: "运行控制台"
+
+  - key: original_buttons_0050
+    Text: "Search Records"
+    TranslationText: "搜索记录"
+
+  - key: original_buttons_0051
+    Text: "Security"
+    TranslationText: "安全"
+
+  - key: original_buttons_0052
+    Text: "The Holy Grail"
+    TranslationText: "圣杯"
+
+  - key: original_buttons_0053
+    Text: "Transfer money"
+    TranslationText: "转账"
+
+  - key: original_buttons_0054
+    Text: "Uplink"
+    TranslationText: "Uplink"
+
+  - key: original_buttons_0055
+    Text: "Upload or Download files"
+    TranslationText: "上传或下载文件"
+
+  - key: original_buttons_0056
+    Text: "Use a console on this system"
+    TranslationText: "使用系统控制台"
+
+  - key: original_buttons_0057
+    Text: "View Account"
+    TranslationText: "查看账户"
+
+  - key: original_buttons_0058
+    Text: "View All Accounts"
+    TranslationText: "查看所有账户"
+
+  - key: original_buttons_0059
+    Text: "View Logs"
+    TranslationText: "查看日志"
+
+  - key: original_buttons_0060
+    Text: "View Statement"
+    TranslationText: "查看账单"
+
+  - key: original_buttons_0061
+    Text: "View access logs"
+    TranslationText: "查看访问日志"
+
+  - key: original_buttons_0062
+    Text: "View account"
+    TranslationText: "查看账户"
+
+  - key: original_buttons_0063
+    Text: "View activity logs"
+    TranslationText: "查看活动日志"
+
+  - key: original_buttons_0064
+    Text: "View all access logs on this system"
+    TranslationText: "查看系统所有访问日志"
+
+  - key: original_buttons_0065
+    Text: "View all accounts"
+    TranslationText: "查看所有账户"
+
+  - key: original_buttons_0066
+    Text: "View all activity logs for this computer"
+    TranslationText: "查看此电脑所有活动日志"
+
+  - key: original_buttons_0067
+    Text: "View all links available on this system"
+    TranslationText: "查看系统所有可用链接"
+
+  - key: original_buttons_0068
+    Text: "View links"
+    TranslationText: "查看链接"
+
+  - key: original_buttons_0069
+    Text: "View logs"
+    TranslationText: "查看日志"
+
+  - key: original_buttons_0070
+    Text: "View records"
+    TranslationText: "查看记录"
+
+  - key: original_buttons_0071
+    Text: "View settings for security systems"
+    TranslationText: "查看安全系统设置"
+
+  - key: original_buttons_0072
+    Text: "View the access logs on this system"
+    TranslationText: "查看系统访问日志"
+
+  - key: original_buttons_0073
+    Text: "View the admin menu"
+    TranslationText: "查看管理员菜单"
+
+  - key: original_buttons_0074
+    Text: "View the records stored on this system"
+    TranslationText: "查看此系统存储的记录"
+
+  - key: original_buttons_0075
+    Text: "WarGames"
+    TranslationText: "WarGames"

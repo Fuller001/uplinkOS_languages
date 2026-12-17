@@ -1,0 +1,175 @@
+# Generated from runtime-collected OriginalTexts.yml using company-name normalization.
+# Keep {argN} placeholders in TranslationText.
+entries:
+  - key: runtime_news_dyn_0001
+    # Source: OriginalTexts.yml runtime sample
+    Text: "{arg1} discovered this morning that a massive quantity of computer data had been stolen from one of their Central Mainframes.\n\nIt is believed around {arg2} Gigaquads of confidential corporate data was stolen by this hacker, and it was probably copied to a temporary fileserver somewhere on the web.\n\n{arg1} have said that they are considering all options to catch this hacker, and the corporation that paid him."
+    TranslationText: "{arg1}今早发现，其一台中央主机中大量计算机数据被盗。\n\n据信，该黑客窃取了约{arg2}吉夸的机密企业数据，这些数据可能已被复制到网络某处的临时文件服务器上。\n\n{arg1}表示，他们正在考虑所有选项以抓捕该黑客及其雇佣公司。"
+    # Args:
+    #   arg1: company name (AM-core Software)
+    #   arg2: gigaquads value (130)
+
+  - key: runtime_news_dyn_0002
+    # Source: OriginalTexts.yml runtime sample
+    Text: "{arg1} discovered this morning that a massive quantity of computer data had been stolen from one of their Central Mainframes.\n\nThe computer system stored hundreds of GigaQuads of personal data on all of the corporation's customers.  This data is now in the public domain.  Over {arg2} Gigaquads of data was stolen.\n\n{arg1} tried to reassure the public today, and issued a statement saying they had brought in Federal Agents to try and find the corporation responsible."
+    TranslationText: "{arg1}今早发现，其一台中央主机中大量计算机数据被盗。\n\n该计算机系统存储了数百吉夸的客户个人数据。这些数据现已公开。超过{arg2}吉夸的数据被盗。\n\n{arg1}今日试图安抚公众，并发表声明称已请联邦探员协助追查涉案公司。"
+    # Args:
+    #   arg1: company name (Broadband Systems)
+    #   arg2: gigaquads value (90)
+
+  - key: runtime_news_dyn_0003
+    # Source: OriginalTexts.yml runtime sample
+    Text: "Central Mainframes.\n\nIt is believed around {arg2} GigaQuads of confidential data was stolen by this hacker, and it was probably copied to a temporary fileserver somewhere on the web.\n\n{arg1} have said that they are considering all options to catch this hacker, and the corporation that paid him."
+    TranslationText: "中央主机。\n\n据信，该黑客窃取了约{arg2}吉夸的机密数据，这些数据可能已被复制到网络某处的临时文件服务器上。\n\n{arg1}表示，他们正在考虑所有选项以抓捕该黑客及其雇佣公司。"
+    # Args:
+    #   arg1: company name (Selective Solutions)
+    #   arg2: gigaquads value (60)
+
+  - key: runtime_news_dyn_0004
+    # Source: OriginalTexts.yml runtime sample
+    Text: "It is believed around {arg2} Gigaquads of confidential corporate data was stolen by this hacker, and it was probably copied to a temporary fileserver somewhere on the web.\n\n{arg1} have said that they are considering all options to catch this hacker, and the corporation that paid him."
+    TranslationText: "据信，该黑客窃取了约{arg2}吉夸的机密企业数据，这些数据可能已被复制到网络某处的临时文件服务器上。\n\n{arg1}表示，他们正在考虑所有选项以抓捕该黑客及其雇佣公司。"
+    # Args:
+    #   arg1: company name (Zion Systems)
+    #   arg2: gigaquads value (80)
+
+  - key: runtime_news_dyn_0005
+    # Source: OriginalTexts.yml runtime sample
+    Text: "{arg1} discovered this morning that a massive quantity of computer data had been stolen from one of their Central Mainframes.\n\n{arg1} had been working on several advanced software products and this computer system was their primary file server.  Most of their proprietary source code has been copied - over {arg2} Gigaquads of data, immediately compromising several of their planned security systems.\n\nFederal Agents have been called in to help track down the Corporation and the hacker responsible."
+    TranslationText: "{arg1}今早发现，其一台中央主机中大量计算机数据被盗。\n\n{arg1}一直在开发多款先进软件产品，该计算机系统是其主文件服务器。大部分专有源代码已被复制——超过{arg2}吉夸的数据，立即危及了多个计划中的安全系统。\n\n联邦探员已介入协助追查涉案公司及黑客。"
+    # Args:
+    #   arg1: company name (MAF Networks)
+    #   arg2: gigaquads value (80)
+
+  - key: runtime_news_dyn_0006
+    # Source: OriginalTexts.yml runtime sample
+    Text: "Mainframes.\n\nIt is believed around {arg2} Gigaquads of confidential corporate data was stolen by this hacker, and it was probably copied to a temporary fileserver somewhere on the web.\n\n{arg1} have said that they are considering all options to catch this hacker, and the corporation that paid him."
+    TranslationText: "主机。\n\n据信，该黑客窃取了约{arg2}吉夸的机密企业数据，这些数据可能已被复制到网络某处的临时文件服务器上。\n\n{arg1}表示，他们正在考虑所有选项以抓捕该黑客及其雇佣公司。"
+    # Args:
+    #   arg1: company name (Zion Systems)
+    #   arg2: gigaquads value (80)
+
+  - key: runtime_news_dyn_0007
+    # Source: OriginalTexts.yml runtime sample
+    Text: "{arg1} found themselves in the public eye today as one of their primary computer systems suffered a complete failure, resulting in a large amount of lost data.\n\nThe company found that masses of corporate data has been destroyed.\n\nIt is not known how much this will cost the company but there is little doubt that serious damage has been done.  This level of data loss could not occur without serious repercussions."
+    TranslationText: "{arg1}今日成为公众焦点，其一台主计算机系统完全崩溃，导致大量数据丢失。\n\n公司发现大量企业数据已被销毁。\n\n目前尚不清楚这将给公司造成多大损失，但毫无疑问已造成严重损害。如此程度的数据丢失不可能不产生严重后果。"
+    # Args:
+    #   arg1: company name (Online Developments)
+
+  - key: runtime_news_dyn_0008
+    # Source: OriginalTexts.yml runtime sample
+    Text: "{arg1} found themselves in the public eye today as one of their primary computer systems suffered a complete failure, resulting in a large amount of lost data.\n\nUpon investigating the damaged computer, the company found that much of their software that was still in development had been deleted, along with all source code and back ups.  It was claimed that the revolutionary software would dominate the market once released.\n\n{arg1} have undoubtably suffered a large loss here, which could cost the company millions."
+    TranslationText: "{arg1}今日成为公众焦点，其一台主计算机系统完全崩溃，导致大量数据丢失。\n\n在检查受损计算机后，公司发现许多仍在开发中的软件及其所有源代码和备份已被删除。据称，这些革命性软件一旦发布将主导市场。\n\n{arg1}无疑遭受了巨大损失，可能使公司损失数百万。"
+    # Args:
+    #   arg1: company name (P-Logic Technology)
+
+  - key: runtime_news_dyn_0009
+    # Source: OriginalTexts.yml runtime sample
+    Text: "{arg1} found themselves in the public eye today as one of their primary computer systems suffered a complete failure, resulting in a large amount of lost data.\n\nThe data deleted was the combined results of a large scale scientific test, being conducted by {arg1} in order to develop new technology.\n\nIn a statement today the company said that serious damage had been done and that it could cost the company millions of dollars to perform the research again."
+    TranslationText: "{arg1}今天发现自己的一台主要计算机系统完全崩溃，导致大量数据丢失，此事已进入公众视野。\n\n被删除的数据是{arg1}为开发新技术而进行的大规模科学测试的综合结果。\n\n该公司今天发表声明称，损失严重，重新进行这项研究可能耗资数百万美元。"
+    # Args:
+    #   arg1: company name (PeerToPeer Labs)
+
+  - key: runtime_news_dyn_0010
+    # Source: OriginalTexts.yml runtime sample
+    Text: "{arg1} discovered this morning that a massive quantity of computer data had been stolen from one of their Central Mainframes.\n\nIt is believed around {arg2} GigaQuads of confidential data was stolen by this hacker, and it was probably copied to a temporary fileserver somewhere on the web.\n\n{arg1} have said that they are considering all options to catch this hacker, and the corporation that paid him."
+    TranslationText: "{arg1}今早发现，其一台中央主机中大量计算机数据被盗。\n\n据信，该黑客窃取了约{arg2} GigaQuads的机密数据，这些数据可能已被复制到网络某处的临时文件服务器上。\n\n{arg1}表示，他们正在考虑所有选项来抓捕这名黑客以及雇佣他的公司。"
+    # Args:
+    #   arg1: company name (Selective Solutions)
+    #   arg2: gigaquads value (60)
+
+  - key: runtime_news_dyn_0011
+    # Source: OriginalTexts.yml runtime sample
+    Text: "{arg1} discovered this morning that a massive quantity of computer data had been stolen from one of their Central Mainframes.\n\nThe stolen files contained data from a massive scientific research program, which {arg1} had been working on for the past 3 years.\nAround {arg2} Gigaquads of data was copied before the intruder disconnected.\n\n{arg1} will undoubtedly try to discover the corporation behind this theft."
+    TranslationText: "{arg1}今早发现，其一台中央主机中大量计算机数据被盗。\n\n被盗文件包含{arg1}过去3年一直在进行的一项大规模科学研究项目的数据。\n入侵者断开连接前，约{arg2} Gigaquads的数据被复制。\n\n{arg1}无疑将试图找出这起盗窃案背后的公司。"
+    # Args:
+    #   arg1: company name (SuperTek Inc)
+    #   arg2: gigaquads value (80)
+
+  - key: runtime_news_dyn_0012
+    # Source: OriginalTexts.yml runtime sample
+    Text: "a massive quantity of computer data had been stolen from one of their Central Mainframes.\n\nIt is believed around {arg2} GigaQuads of confidential data was stolen by this hacker, and it was probably copied to a temporary fileserver somewhere on the web.\n\n{arg1} have said that they are considering all options to catch this hacker, and the corporation that paid him."
+    TranslationText: "其一台中央主机中大量计算机数据被盗。\n\n据信，该黑客窃取了约{arg2} GigaQuads的机密数据，这些数据可能已被复制到网络某处的临时文件服务器上。\n\n{arg1}表示，他们正在考虑所有选项来抓捕这名黑客以及雇佣他的公司。"
+    # Args:
+    #   arg1: company name (Selective Solutions)
+    #   arg2: gigaquads value (60)
+
+  - key: runtime_news_dyn_0013
+    # Source: OriginalTexts.yml runtime sample
+    Text: "computer data had been stolen from one of their Central Mainframes.\n\nIt is believed around {arg2} Gigaquads of confidential corporate data was stolen by this hacker, and it was probably copied to a temporary fileserver somewhere on the web.\n\n{arg1} have said that they are considering all options to catch this hacker, and the corporation that paid him."
+    TranslationText: "其一台中央主机中计算机数据被盗。\n\n据信，该黑客窃取了约{arg2} Gigaquads的机密公司数据，这些数据可能已被复制到网络某处的临时文件服务器上。\n\n{arg1}表示，他们正在考虑所有选项来抓捕这名黑客以及雇佣他的公司。"
+    # Args:
+    #   arg1: company name (Zion Systems)
+    #   arg2: gigaquads value (80)
+
+  - key: runtime_news_dyn_0014
+    # Source: OriginalTexts.yml runtime sample
+    Text: "discovered this morning that a massive quantity of computer data had been stolen from one of their Central Mainframes.\n\nIt is believed around {arg2} Gigaquads of confidential corporate data was stolen by this hacker, and it was probably copied to a temporary fileserver somewhere on the web.\n\n{arg1} have said that they are considering all options to catch this hacker, and the corporation that paid him."
+    TranslationText: "今早发现，其一台中央主机中大量计算机数据被盗。\n\n据信，该黑客窃取了约{arg2} Gigaquads的机密公司数据，这些数据可能已被复制到网络某处的临时文件服务器上。\n\n{arg1}表示，他们正在考虑所有选项来抓捕这名黑客以及雇佣他的公司。"
+    # Args:
+    #   arg1: company name (Online Developments)
+    #   arg2: gigaquads value (100)
+
+  - key: runtime_news_dyn_0015
+    # Source: OriginalTexts.yml runtime sample
+    Text: "discovered this morning that a massive quantity of computer data had been stolen from one of their Central Mainframes.\n\nThe computer system stored hundreds of GigaQuads of personal data on all of the corporation's customers.  This data is now in the public domain.  Over {arg2} Gigaquads of data was stolen.\n\n{arg1} tried to reassure the public today, and issued a statement saying they had brought in Federal Agents to try and find the corporation responsible."
+    TranslationText: "今早发现，其一台中央主机中大量计算机数据被盗。\n\n该计算机系统存储了该公司所有客户的数百GigaQuads个人数据。这些数据现已公开。超过{arg2} Gigaquads的数据被盗。\n\n{arg1}今天试图安抚公众，并发表声明称，他们已请联邦探员协助寻找责任公司。"
+    # Args:
+    #   arg1: company name (Broadband Systems)
+    #   arg2: gigaquads value (90)
+
+  - key: runtime_news_dyn_0016
+    # Source: OriginalTexts.yml runtime sample
+    Text: "morning that a massive quantity of computer data had been stolen from one of their Central Mainframes.\n\nIt is believed around {arg2} Gigaquads of confidential corporate data was stolen by this hacker, and it was probably copied to a temporary fileserver somewhere on the web.\n\n{arg1} have said that they are considering all options to catch this hacker, and the corporation that paid him."
+    TranslationText: "今早，其一台中央主机中大量计算机数据被盗。\n\n据信，该黑客窃取了约{arg2} Gigaquads的机密公司数据，这些数据可能已被复制到网络某处的临时文件服务器上。\n\n{arg1}表示，他们正在考虑所有选项来抓捕这名黑客以及雇佣他的公司。"
+    # Args:
+    #   arg1: company name (Zion Systems)
+    #   arg2: gigaquads value (80)
+
+  - key: runtime_news_dyn_0017
+    # Source: OriginalTexts.yml runtime sample
+    Text: "morning that a massive quantity of computer data had been stolen from one of their Central Mainframes.\n\n{arg1} had been working on several advanced software products and this computer system was their primary file server.  Most of their proprietary source code has been copied - over {arg2} Gigaquads of data, immediately compromising several of their planned security systems.\n\nFederal Agents have been called in to help track down the Corporation and the hacker responsible."
+    TranslationText: "今晨，大量计算机数据从其中央主机被盗。\n\n{arg1} 一直在开发多款高级软件产品，该计算机系统是其主文件服务器。大部分专有源代码已被复制——超过 {arg2} Gigaquads 的数据，立即危及了其多个计划中的安全系统。\n\n联邦探员已被召集，协助追踪该公司和肇事黑客。"
+    # Args:
+    #   arg1: company name (MAF Networks)
+    #   arg2: gigaquads value (80)
+
+  - key: runtime_news_dyn_0018
+    # Source: OriginalTexts.yml runtime sample
+    Text: "morning that a massive quantity of computer data had been stolen from one of their Central Mainframes.\n\nThe computer system stored hundreds of GigaQuads of personal data on all of the corporation's customers.  This data is now in the public domain.  Over {arg2} Gigaquads of data was stolen.\n\n{arg1} tried to reassure the public today, and issued a statement saying they had brought in Federal Agents to try and find the corporation responsible."
+    TranslationText: "今晨，大量计算机数据从其中央主机被盗。\n\n该计算机系统存储了数百 GigaQuads 的客户个人数据。这些数据现已公开。超过 {arg2} Gigaquads 的数据被盗。\n\n{arg1} 今日试图安抚公众，并发表声明称已请联邦探员协助查找肇事公司。"
+    # Args:
+    #   arg1: company name (Network Labs)
+    #   arg2: gigaquads value (80)
+
+  - key: runtime_news_dyn_0019
+    # Source: OriginalTexts.yml runtime sample
+    Text: "morning that a massive quantity of computer data had been stolen from one of their Central Mainframes.\n\nThe stolen files contained data from a massive scientific research program, which {arg1} had been working on for the past 3 years.\nAround {arg2} Gigaquads of data was copied before the intruder disconnected.\n\n{arg1} will undoubtedly try to discover the corporation behind this theft."
+    TranslationText: "今晨，大量计算机数据从其中央主机被盗。\n\n被盗文件包含 {arg1} 过去三年一直在进行的大型科学研究项目数据。入侵者断开连接前，约 {arg2} Gigaquads 的数据被复制。\n\n{arg1} 无疑将尽力查明此次盗窃背后的公司。"
+    # Args:
+    #   arg1: company name (SuperTek Inc)
+    #   arg2: gigaquads value (80)
+
+  - key: runtime_news_dyn_0020
+    # Source: OriginalTexts.yml runtime sample
+    Text: "quantity of computer data had been stolen from one of their Central Mainframes.\n\nIt is believed around {arg2} GigaQuads of confidential data was stolen by this hacker, and it was probably copied to a temporary fileserver somewhere on the web.\n\n{arg1} have said that they are considering all options to catch this hacker, and the corporation that paid him."
+    TranslationText: "大量计算机数据从其中央主机被盗。\n\n据信该黑客盗取了约 {arg2} GigaQuads 的机密数据，这些数据可能已被复制到网络某处的临时文件服务器上。\n\n{arg1} 表示正在考虑所有选项以抓获该黑客及其雇佣公司。"
+    # Args:
+    #   arg1: company name (Selective Solutions)
+    #   arg2: gigaquads value (60)
+
+  - key: runtime_news_dyn_0021
+    # Source: OriginalTexts.yml runtime sample
+    Text: "stolen from one of their Central Mainframes.\n\nIt is believed around {arg2} GigaQuads of confidential data was stolen by this hacker, and it was probably copied to a temporary fileserver somewhere on the web.\n\n{arg1} have said that they are considering all options to catch this hacker, and the corporation that paid him."
+    TranslationText: "从其中央主机被盗。\n\n据信该黑客盗取了约 {arg2} GigaQuads 的机密数据，这些数据可能已被复制到网络某处的临时文件服务器上。\n\n{arg1} 表示正在考虑所有选项以抓获该黑客及其雇佣公司。"
+    # Args:
+    #   arg1: company name (Selective Solutions)
+    #   arg2: gigaquads value (60)
+
+  - key: runtime_news_dyn_0022
+    # Source: OriginalTexts.yml runtime sample
+    Text: "this morning that a massive quantity of computer data had been stolen from one of their Central Mainframes.\n\nIt is believed around {arg2} Gigaquads of confidential corporate data was stolen by this hacker, and it was probably copied to a temporary fileserver somewhere on the web.\n\n{arg1} have said that they are considering all options to catch this hacker, and the corporation that paid him."
+    TranslationText: "今晨，大量计算机数据从其中央主机被盗。\n\n据信该黑客盗取了约 {arg2} Gigaquads 的机密公司数据，这些数据可能已被复制到网络某处的临时文件服务器上。\n\n{arg1} 表示正在考虑所有选项以抓获该黑客及其雇佣公司。"
+    # Args:
+    #   arg1: company name (AM-core Software)
+    #   arg2: gigaquads value (130)

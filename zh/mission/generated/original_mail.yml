@@ -1,0 +1,483 @@
+# Generated from OriginalText.
+# Source: OriginalMailText.yml
+# Translation values intentionally mirror the original text as placeholders.
+entries:
+  - key: original_mail_0001
+    Body: "As you may be aware we are currently in direct competition with another rival corporation to develop a software product which will no doubt dominate the market once released.  Unfortunately, due to circumstances beyond our control, they have managed to pull several months ahead. We believe the best course of action is for us to copy their program source code and use it to help our product provide adequate competition.\nBreak into the computer system below, copy anything that looks like source code, most pro"
+    TranslationBody: "如你所知，我们目前正与另一家竞争公司直接竞争，开发一款软件产品，该产品一旦发布无疑将主导市场。不幸的是，由于不可控因素，他们已领先数月。我们认为最佳行动方案是复制他们的程序源代码，用于帮助我们的产品提供足够的竞争。入侵以下计算机系统，复制任何看起来像源代码的内容，最专业的"
+
+  - key: original_mail_0002
+    Body: "As you may be aware we are trying to promote our new software system but another corporation has developed a rival tool which we feel may harm our sales. Gain access to their main development server (below) and destroy ALL files you find. You must also ensure all backups are totally destroyed.\nIt would be in your interests to remove any traces of your actions, as the company will not be pleased when they discover what you have done.Once their loss is reported in the news, contact us for your compensation."
+    TranslationBody: "如你所知，我们正努力推广新软件系统，但另一家公司开发了竞争工具，我们认为可能损害我们的销售。访问他们的主开发服务器（如下），销毁你找到的所有文件。你还必须确保所有备份都被完全销毁。为了你的利益，请清除所有行动痕迹，因为公司发现你的所作所为后会很不高兴。一旦他们的损失被新闻报导，请联系我们获取报酬。"
+
+  - key: original_mail_0003
+    Body: "Break into the Global Criminal Database:\nTARGET COMPUTER DATA :\n   LOCATION: Global Criminal Database\n   IP      : 785.234.87.124\n\n\nOne of our friends in the industry is having some trouble finding employment, due to his criminal record. We would be grateful if you could remove all record of his criminal past \n\nTarget individual : Moussa Mammadov\nSend a notice of completion to\ninternal@Introversion Software.net\n\nEND"
+    TranslationBody: "入侵全球犯罪数据库：\n目标计算机数据：\n   位置：全球犯罪数据库\n   IP：785.234.87.124\n\n我们的一位业内朋友因犯罪记录而难以找到工作。如果你能删除他所有的犯罪记录，我们将不胜感激。\n目标个人：\nMoussa Mammadov\n将完成通知发送至\ninternal@Introversion Software.net\n结束"
+
+  - key: original_mail_0004
+    Body: "Break into the Global Criminal Database:\nTARGET COMPUTER DATA :\n   LOCATION: Global Criminal Database\n   IP      : 785.234.87.124\n\n\nOne of our friends in the industry is having some trouble finding employment, due to his criminal record. We would be grateful if you could remove all record of his criminal past \n\nTarget individual : Oliver Cavalcante\nSend a notice of completion to\ninternal@Steve Jackson Games.net\n\nEND"
+    TranslationBody: "入侵全球犯罪数据库：\n目标计算机数据：\n   位置：全球犯罪数据库\n   IP：785.234.87.124\n\n我们业内的一位朋友因犯罪记录而难以找到工作。如果您能删除他所有犯罪记录，我们将不胜感激。\n目标个人：\nOliver Cavalcante\n完成后发送通知至\ninternal@Steve Jackson Games.net\n结束"
+
+  - key: original_mail_0005
+    Body: "Break into the Global Criminal Database:\nTARGET COMPUTER DATA :\n   LOCATION: Global Criminal Database\n   IP      : 785.234.87.124\n\n\nWe have suspected that Agustina Bondyopadhyay was guilty of hacking one of our systems for some time now, but have been unable to aquire sufficient proof.\nWe wish to discredit her by giving her a computer related criminal record, preventing her from ever working in the industry again.\nOpen her Criminal Record and give her a new conviction for High Tech Fraud.\nSend a notice of "
+    TranslationBody: "入侵全球犯罪数据库：\n目标计算机数据：\n   位置：全球犯罪数据库\n   IP：785.234.87.124\n\n我们怀疑Agustina Bondyopadhyay曾入侵我们的系统，但一直未能获得足够证据。\n我们希望通过给她添加计算机相关犯罪记录来诋毁她，使她无法再从事该行业。\n打开她的犯罪记录，添加一项高科技欺诈的新定罪。\n发送通知至"
+
+  - key: original_mail_0006
+    Body: "Break into the Global Criminal Database:\nTARGET COMPUTER DATA :\n   LOCATION: Global Criminal Database\n   IP      : 785.234.87.124\n\n\nWe have suspected that Felix Aslan was guilty of hacking one of our systems for some time now, but have been unable to aquire sufficient proof.\nWe wish to discredit him by giving him a computer related criminal record, preventing him from ever working in the industry again.\nOpen his Criminal Record and give him a new conviction for High Tech Fraud.\nSend a notice of completion "
+    TranslationBody: "入侵全球犯罪数据库：\n目标计算机数据：\n   位置：全球犯罪数据库\n   IP：785.234.87.124\n\n我们怀疑Felix Aslan曾入侵我们的系统，但一直未能获得足够证据。\n我们希望通过给他添加计算机相关犯罪记录来诋毁他，使他无法再从事该行业。\n打开他的犯罪记录，添加一项高科技欺诈的新定罪。\n发送通知至"
+
+  - key: original_mail_0007
+    Body: "Break into the Global Criminal Database:\nTARGET COMPUTER DATA :\n   LOCATION: Global Criminal Database\n   IP      : 785.234.87.124\n\n\nWe have suspected that Isabel Bennet was guilty of hacking one of our systems for some time now, but have been unable to aquire sufficient proof.\nWe wish to discredit her by giving her a computer related criminal record, preventing her from ever working in the industry again.\nOpen her Criminal Record and give her a new conviction for High Tech Fraud.\nSend a notice of completio"
+    TranslationBody: "入侵全球犯罪数据库：\n目标计算机数据：\n   位置：全球犯罪数据库\n   IP：785.234.87.124\n\n我们怀疑Isabel Bennet曾入侵我们的系统，但一直未能获得足够证据。\n我们希望通过给她添加计算机相关犯罪记录来诋毁她，使她无法再从事该行业。\n打开她的犯罪记录，添加一项高科技欺诈的新定罪。\n发送通知至"
+
+  - key: original_mail_0008
+    Body: "Break into the Global Criminal Database:\nTARGET COMPUTER DATA :\n   LOCATION: Global Criminal Database\n   IP      : 785.234.87.124\n\n\nWe need Duncan Dragoman discredited so that any future checks on his background will come up positive.\nOpen his Criminal Record and give him a conviction for Robbery.\nSend a notice of completion to\ninternal@Focus Tech.net\n\nEND"
+    TranslationBody: "入侵全球犯罪数据库：\n目标计算机数据：\n   位置：全球犯罪数据库\n   IP：785.234.87.124\n\n我们需要诋毁Duncan Dragoman，以便将来对他的背景调查会显示有记录。\n打开他的犯罪记录，添加一项抢劫定罪。\n完成后发送通知至\ninternal@Focus Tech.net\n结束"
+
+  - key: original_mail_0009
+    Body: "Break into the Global Criminal Database:\nTARGET COMPUTER DATA :\n   LOCATION: Global Criminal Database\n   IP      : 785.234.87.124\n\n\nWe need Nikola De discredited so that any future checks on his background will come up positive.\nOpen his Criminal Record and give him a conviction for Robbery.\nSend a notice of completion to\ninternal@OCP.net\n\nEND"
+    TranslationBody: "入侵全球犯罪数据库：\n目标计算机数据：\n   位置：全球犯罪数据库\n   IP      ：785.234.87.124\n\n我们需要让 Nikola De 名誉扫地，这样以后任何对他的背景调查都会显示有问题。\n打开他的犯罪记录，给他加上一条抢劫罪名。\n完成后发送通知至\ninternal@OCP.net\n结束"
+
+  - key: original_mail_0010
+    Body: "Break into the International Social Security Database:\nTARGET COMPUTER DATA :\n   LOCATION: International Social Security Database\n   IP      : 653.76.235.432\n\n\nThe man below is living too easily. Change his Personal Status to read 'Deceased'.\n\nTARGET INDIVIDUAL :\n   NAME    : Adin Macauley\n\n\nSend a notice of completion to\ninternal@Excel Technology.net\n\nEND"
+    TranslationBody: "入侵国际社会保障数据库：\n目标计算机数据：\n   位置：国际社会保障数据库\n   IP      ：653.76.235.432\n\n下面这个人活得太轻松了。将他的个人状态改为“已故”。\n目标个人：\n   姓名    ：Adin Macauley\n\n完成后发送通知至\ninternal@Excel Technology.net\n结束"
+
+  - key: original_mail_0011
+    Body: "Break into the International Social Security Database:\nTARGET COMPUTER DATA :\n   LOCATION: International Social Security Database\n   IP      : 653.76.235.432\n\n\nThe man below is living too easily. Change his Personal Status to read 'Deceased'.\n\nTARGET INDIVIDUAL :\n   NAME    : Adrian Thomson\n\n\nSend a notice of completion to\ninternal@Optical Labs.net\n\nEND"
+    TranslationBody: "入侵国际社会保障数据库：\n目标计算机数据：\n   位置：国际社会保障数据库\n   IP      ：653.76.235.432\n\n下面这个人活得太轻松了。将他的个人状态改为“已故”。\n目标个人：\n   姓名    ：Adrian Thomson\n\n完成后发送通知至\ninternal@Optical Labs.net\n结束"
+
+  - key: original_mail_0012
+    Body: "Break into the International Social Security Database:\nTARGET COMPUTER DATA :\n   LOCATION: International Social Security Database\n   IP      : 653.76.235.432\n\n\nThe man below is living too easily. Change his Personal Status to read 'Deceased'.\n\nTARGET INDIVIDUAL :\n   NAME    : Moshe Keevil\n\n\nSend a notice of completion to\ninternal@Future Microsystems.net\n\nEND"
+    TranslationBody: "入侵国际社会保障数据库：\n目标计算机数据：\n   位置：国际社会保障数据库\n   IP      ：653.76.235.432\n\n下面这个人活得太轻松了。将他的个人状态改为“已故”。\n目标个人：\n   姓名    ：Moshe Keevil\n\n完成后发送通知至\ninternal@Future Microsystems.net\n结束"
+
+  - key: original_mail_0013
+    Body: "Break into the International Social Security Database:\nTARGET COMPUTER DATA :\n   LOCATION: International Social Security Database\n   IP      : 653.76.235.432\n\n\nThe man below is living too easily. Change his Personal Status to read 'Deceased'.\n\nTARGET INDIVIDUAL :\n   NAME    : Oliver Cavalcante\n\n\nSend a notice of completion to\ninternal@HighEnd Microsystems.net\n\nEND"
+    TranslationBody: "入侵国际社会保障数据库：\n目标计算机数据：\n   位置：国际社会保障数据库\n   IP      ：653.76.235.432\n\n下面这个人活得太轻松了。将他的个人状态改为“已故”。\n目标个人：\n   姓名    ：Oliver Cavalcante\n\n完成后发送通知至\ninternal@High\n结束 Microsystems.net\n结束"
+
+  - key: original_mail_0014
+    Body: "Break into the International Social Security Database:\nTARGET COMPUTER DATA :\n   LOCATION: International Social Security Database\n   IP      : 653.76.235.432\n\n\nThe man below recently passed away and we wish to use his identity ourselves. Change his Personal Status to 'Employed'.\n\nTARGET INDIVIDUAL :\n   NAME    : Artem Lam\n\n\nSend a notice of completion to\ninternal@Elite Technology.net\n\nEND"
+    TranslationBody: "入侵国际社会保障数据库：\n目标计算机数据：\n   位置：国际社会保障数据库\n   IP      ：653.76.235.432\n\n下面这个人最近去世了，我们想自己用他的身份。将他的个人状态改为“在职”。\n目标个人：\n   姓名    ：Artem Lam\n\n完成后发送通知至\ninternal@Elite Technology.net\n结束"
+
+  - key: original_mail_0015
+    Body: "Break into the International Social Security Database:\nTARGET COMPUTER DATA :\n   LOCATION: International Social Security Database\n   IP      : 653.76.235.432\n\n\nThe man below recently passed away and we wish to use his identity ourselves. Change his Personal Status to 'Employed'.\n\nTARGET INDIVIDUAL :\n   NAME    : Charlie Schmid\n\n\nSend a notice of completion to\ninternal@Action Tech.net\n\nEND"
+    TranslationBody: "入侵国际社会保障数据库：\n目标计算机数据：\n   位置：国际社会保障数据库\n   IP      ：653.76.235.432\n\n下面这个人最近去世了，我们想自己用他的身份。将他的个人状态改为“在职”。\n目标个人：\n   姓名    ：Charlie Schmid\n\n完成后发送通知至\ninternal@Action Tech.net\n结束"
+
+  - key: original_mail_0016
+    Body: "Break into the International Social Security Database:\nTARGET COMPUTER DATA :\n   LOCATION: International Social Security Database\n   IP      : 653.76.235.432\n\n\nThe man below recently passed away and we wish to use his identity ourselves. Change his Personal Status to 'Employed'.\n\nTARGET INDIVIDUAL :\n   NAME    : Charlie Schmid\n\n\nSend a notice of completion to\ninternal@HighEnd Microsystems.net\n\nEND"
+    TranslationBody: "入侵国际社会保障数据库：\n目标计算机数据：\n   位置：国际社会保障数据库\n   IP：653.76.235.432\n\n下面这个人最近去世了，我们想使用他的身份。将他的个人状态改为“在职”。\n目标个人：\n   姓名：Charlie Schmid\n\n完成后发送通知至\ninternal@High\n结束 Microsystems.net\n结束"
+
+  - key: original_mail_0017
+    Body: "Break into the International Social Security Database:\nTARGET COMPUTER DATA :\n   LOCATION: International Social Security Database\n   IP      : 653.76.235.432\n\n\nThe man below recently passed away and we wish to use his identity ourselves. Change his Personal Status to 'Employed'.\n\nTARGET INDIVIDUAL :\n   NAME    : Maksim Russell\n\n\nSend a notice of completion to\ninternal@Quadra Computers.net\n\nEND"
+    TranslationBody: "入侵国际社会保障数据库：\n目标计算机数据：\n   位置：国际社会保障数据库\n   IP：653.76.235.432\n\n下面这个人最近去世了，我们想自己使用他的身份。将他的个人状态改为“在职”。\n目标个人：\n   姓名：Maksim Russell\n\n将完成通知发送至\ninternal@Quadra Computers.net\n结束"
+
+  - key: original_mail_0018
+    Body: "Break into the International Social Security Database:\nTARGET COMPUTER DATA :\n   LOCATION: International Social Security Database\n   IP      : 653.76.235.432\n\n\nThe man below recently passed away and we wish to use his identity ourselves. Change his Personal Status to 'Employed'.\n\nTARGET INDIVIDUAL :\n   NAME    : Mihai Mead\n\n\nSend a notice of completion to\ninternal@Immutex Inc.net\n\nEND"
+    TranslationBody: "入侵国际社会保障数据库：\n目标计算机数据：\n   位置：国际社会保障数据库\n   IP：653.76.235.432\n\n下面这个人最近去世了，我们想自己使用他的身份。将他的个人状态改为“在职”。\n目标个人：\n   姓名：Mihai Mead\n\n将完成通知发送至\ninternal@Immutex Inc.net\n结束"
+
+  - key: original_mail_0019
+    Body: "Break into the International Social Security Database:\nTARGET COMPUTER DATA :\n   LOCATION: International Social Security Database\n   IP      : 653.76.235.432\n\n\nThe man below recently passed away and we wish to use his identity ourselves. Change his Personal Status to 'Employed'.\n\nTARGET INDIVIDUAL :\n   NAME    : Noah Duric\n\n\nSend a notice of completion to\ninternal@Broadband Microsystems.net\n\nEND"
+    TranslationBody: "入侵国际社会保障数据库：\n目标计算机数据：\n   位置：国际社会保障数据库\n   IP：653.76.235.432\n\n下面这个人最近去世了，我们想自己使用他的身份。将他的个人状态改为“在职”。\n目标个人：\n   姓名：Noah Duric\n\n将完成通知发送至\ninternal@Broadband Microsystems.net\n结束"
+
+  - key: original_mail_0020
+    Body: "Break into the International Social Security Database:\nTARGET COMPUTER DATA :\n   LOCATION: International Social Security Database\n   IP      : 653.76.235.432\n\n\nThe woman below is living too easily. Change her Personal Status to read 'Deceased'.\n\nTARGET INDIVIDUAL :\n   NAME    : Catalina Wyatt\n\n\nSend a notice of completion to\ninternal@Evolution Microsystems.net\n\nEND"
+    TranslationBody: "入侵国际社会保障数据库：\n目标计算机数据：\n   位置：国际社会保障数据库\n   IP：653.76.235.432\n\n下面这个女人活得太轻松了。将她的个人状态改为“已故”。\n目标个人：\n   姓名：Catalina Wyatt\n\n将完成通知发送至\ninternal@Evolution Microsystems.net\n结束"
+
+  - key: original_mail_0021
+    Body: "Break into the following well known financial institute:\nTARGET COMPUTER DATA :\n   LOCATION: Adaptive Networks International Bank\n   IP      : 139.128.3.141\n\n\nThis individual is the subject of an internal investigation into corruption:\nNAME : Oliver Cavalcante\nACCNO: 2882650\nHe recently transfered a sizable amount of money to another account.Trace this account and find the name of the receiver of this money.\nSend a notice of completion to\ninternal@Interware Corp.net\n\nEND"
+    TranslationBody: "入侵以下知名金融机构：\n目标计算机数据：\n   位置：Adaptive Networks International Bank\n   IP：139.128.3.141\n\n此人是内部腐败调查的对象：\n   姓名：Oliver Cavalcante\n   账号：2882650\n他最近将一笔可观的资金转到了另一个账户。追踪该账户，找出这笔资金的接收者姓名。\n将完成通知发送至\ninternal@Interware Corp.net\n结束"
+
+  - key: original_mail_0022
+    Body: "Break into the following well known financial institute:\nTARGET COMPUTER DATA :\n   LOCATION: Adaptive Networks International Bank\n   IP      : 139.128.3.141\n\n\nWe are interested in this man's financial situation.\nOpen his account and determine the size of his loan. Send this information to us.\nNAME : Nathan Santos\nACCNO: 5699595\n\nSend a notice of completion to\ninternal@Biogenic Systems.net\n\nEND"
+    TranslationBody: "入侵以下知名金融机构：\n目标计算机数据：\n   位置：Adaptive Networks International Bank\n   IP：139.128.3.141\n\n我们对这个人的财务状况感兴趣。\n打开他的账户，确定他的贷款金额。将此信息发送给我们。\n   姓名：Nathan Santos\n   账号：5699595\n\n将完成通知发送至\ninternal@Biogenic Systems.net\n结束"
+
+  - key: original_mail_0023
+    Body: "Break into the following well known financial institute:\nTARGET COMPUTER DATA :\n   LOCATION: Biogenic Systems International Bank\n   IP      : 200.224.147.204\n\n\nThis individual is the subject of an internal investigation into corruption:\nNAME : Ajdin Subotic\nACCNO: 8291831\nHe recently transfered a sizable amount of money to another account.Trace this account and find the name of the receiver of this money.\nSend a notice of completion to\ninternal@Primus Industries.net\n\nEND"
+    TranslationBody: "入侵以下知名金融机构：\n目标计算机数据：\n   位置：Biogenic Systems International Bank\n   IP：200.224.147.204\n\n此人是内部腐败调查的对象：\n   姓名：Ajdin Subotic\n   账号：8291831\n他最近将一笔可观的资金转至另一个账户。追踪该账户并找出这笔资金的接收者姓名。\n将完成通知发送至\ninternal@Primus Industries.net\n结束"
+
+  - key: original_mail_0024
+    Body: "Break into the following well known financial institute:\nTARGET COMPUTER DATA :\n   LOCATION: Biogenic Systems International Bank\n   IP      : 200.224.147.204\n\n\nThis individual is the subject of an internal investigation into corruption:\nNAME : Amaira Hoffmann\nACCNO: 4672861\nShe recently transfered a sizable amount of money to another account.Trace this account and find the name of the receiver of this money.\nSend a notice of completion to\ninternal@Focus Tech.net\n\nEND"
+    TranslationBody: "入侵以下知名金融机构：\n目标计算机数据：\n   位置：Biogenic Systems International Bank\n   IP：200.224.147.204\n\n此人是内部腐败调查的对象：\n   姓名：Amaira Hoffmann\n   账号：4672861\n她最近将一笔可观的资金转至另一个账户。追踪该账户并找出这笔资金的接收者姓名。\n将完成通知发送至\ninternal@Focus Tech.net\n结束"
+
+  - key: original_mail_0025
+    Body: "Break into the following well known financial institute:\nTARGET COMPUTER DATA :\n   LOCATION: Biogenic Systems International Bank\n   IP      : 200.224.147.204\n\n\nThis individual is the subject of an internal investigation into corruption:\nNAME : Tareq Smith\nACCNO: 6447235\nHe recently transfered a sizable amount of money to another account.Trace this account and find the name of the receiver of this money.\nSend a notice of completion to\ninternal@Excel Technology.net\n\nEND"
+    TranslationBody: "入侵以下知名金融机构：\n目标计算机数据：\n   位置：Biogenic Systems International Bank\n   IP：200.224.147.204\n\n此人是内部腐败调查的对象：\n   姓名：Tareq Smith\n   账号：6447235\n他最近将一笔可观的资金转至另一个账户。追踪该账户并找出这笔资金的接收者姓名。\n将完成通知发送至\ninternal@Excel Technology.net\n结束"
+
+  - key: original_mail_0026
+    Body: "Break into the following well known financial institute:\nTARGET COMPUTER DATA :\n   LOCATION: Biogenic Systems International Bank\n   IP      : 200.224.147.204\n\n\nWe are interested in this woman's bank balance.\nOpen her account and send her balance to us.\nNAME : Jing Levers\nACCNO: 389079\n\nSend a notice of completion to\ninternal@Future Microsystems.net\n\nEND"
+    TranslationBody: "入侵以下知名金融机构：\n目标计算机数据：\n   位置：Biogenic Systems International Bank\n   IP：200.224.147.204\n\n我们对该女性的银行余额感兴趣。\n打开她的账户并将余额发送给我们。\n   姓名：Jing Levers\n   账号：389079\n\n将完成通知发送至\ninternal@Future Microsystems.net\n结束"
+
+  - key: original_mail_0027
+    Body: "Break into the following well known financial institute:\nTARGET COMPUTER DATA :\n   LOCATION: Biogenic Systems International Bank\n   IP      : 200.224.147.204\n\n\nWe are interested in this woman's bank balance.\nOpen her account and send her balance to us.\nNAME : Skylar Roach\nACCNO: 3369571\n\nSend a notice of completion to\ninternal@Excel Technology.net\n\nEND"
+    TranslationBody: "入侵以下知名金融机构：\n目标计算机数据：\n   位置：Biogenic Systems International Bank\n   IP：200.224.147.204\n\n我们对该女性的银行余额感兴趣。\n打开她的账户并将余额发送给我们。\n   姓名：Skylar Roach\n   账号：3369571\n\n将完成通知发送至\ninternal@Excel Technology.net\n结束"
+
+  - key: original_mail_0028
+    Body: "Break into the following well known financial institute:\nTARGET COMPUTER DATA :\n   LOCATION: Broad Technology International Bank\n   IP      : 13.46.163.50\n\n\nWe are interested in this man's bank balance.\nOpen his account and send his balance to us.\nNAME : Moussa Mammadov\nACCNO: 5067770\n\nSend a notice of completion to\ninternal@Action Tech.net\n\nEND"
+    TranslationBody: "入侵以下知名金融机构：\n目标计算机数据：\n   位置：Broad Technology International Bank\n   IP：13.46.163.50\n\n我们对该男性的银行余额感兴趣。\n打开他的账户并将余额发送给我们。\n   姓名：Moussa Mammadov\n   账号：5067770\n\n将完成通知发送至\ninternal@Action Tech.net\n结束"
+
+  - key: original_mail_0029
+    Body: "Break into the following well known financial institute:\nTARGET COMPUTER DATA :\n   LOCATION: Broad Technology International Bank\n   IP      : 13.46.163.50\n\n\nWe are interested in this woman's bank balance.\nOpen her account and send her balance to us.\nNAME : Liepa McCarthy\nACCNO: 1861136\n\nSend a notice of completion to\ninternal@Steve Jackson Games.net\n\nEND"
+    TranslationBody: "入侵以下知名金融机构：\n目标计算机数据：\n   位置：Broad Technology International Bank\n   IP：13.46.163.50\n\n我们对这个女人的银行余额感兴趣。\n打开她的账户并将余额发送给我们。\n   姓名：Liepa McCarthy\n   账号：1861136\n\n将完成通知发送至\ninternal@Steve Jackson Games.net\n结束"
+
+  - key: original_mail_0030
+    Body: "Break into the following well known financial institute:\nTARGET COMPUTER DATA :\n   LOCATION: Excel Technology International Bank\n   IP      : 39.197.203.158\n\n\nWe are interested in this man's bank balance.\nOpen his account and send his balance to us.\nNAME : Nikola De\nACCNO: 4567942\n\nSend a notice of completion to\ninternal@Broad Technology.net\n\nEND"
+    TranslationBody: "入侵以下知名金融机构：\n目标计算机数据：\n   位置：Excel Technology International Bank\n   IP：39.197.203.158\n\n我们对这个男人的银行余额感兴趣。\n打开他的账户并将余额发送给我们。\n   姓名：Nikola De\n   账号：4567942\n\n将完成通知发送至\ninternal@Broad Technology.net\n结束"
+
+  - key: original_mail_0031
+    Body: "Break into the following well known financial institute:\nTARGET COMPUTER DATA :\n   LOCATION: Excel Technology International Bank\n   IP      : 39.197.203.158\n\n\nWe are interested in this man's bank balance.\nOpen his account and send his balance to us.\nNAME : Oier Hu\nACCNO: 473463\n\nSend a notice of completion to\ninternal@Bioware Computers.net\n\nEND"
+    TranslationBody: "入侵以下知名金融机构：\n目标计算机数据：\n   位置：Excel Technology International Bank\n   IP：39.197.203.158\n\n我们对这个男人的银行余额感兴趣。\n打开他的账户并将余额发送给我们。\n   姓名：Oier Hu\n   账号：473463\n\n将完成通知发送至\ninternal@Bioware Computers.net\n结束"
+
+  - key: original_mail_0032
+    Body: "Break into the following well known financial institute:\nTARGET COMPUTER DATA :\n   LOCATION: Excel Technology International Bank\n   IP      : 39.197.203.158\n\n\nWe are interested in this man's bank balance.\nOpen his account and send his balance to us.\nNAME : Scott Kovacs\nACCNO: 2931664\n\nSend a notice of completion to\ninternal@Focus Tech.net\n\nEND"
+    TranslationBody: "入侵以下知名金融机构：\n目标计算机数据：\n   位置：Excel Technology International Bank\n   IP：39.197.203.158\n\n我们对这个男人的银行余额感兴趣。\n打开他的账户并将余额发送给我们。\n   姓名：Scott Kovacs\n   账号：2931664\n\n将完成通知发送至\ninternal@Focus Tech.net\n结束"
+
+  - key: original_mail_0033
+    Body: "Break into the following well known financial institute:\nTARGET COMPUTER DATA :\n   LOCATION: Gigabyte Technology International Bank\n   IP      : 149.252.4.65\n\n\nThis individual is the subject of an internal investigation into corruption:\nNAME : Noah Duric\nACCNO: 1221714\nHe recently transfered a sizable amount of money to another account.Trace this account and find the name of the receiver of this money.\nSend a notice of completion to\ninternal@Gigabyte Technology.net\n\nEND"
+    TranslationBody: "入侵以下知名金融机构：\n目标计算机数据：\n   位置：Gigabyte Technology International Bank\n   IP：149.252.4.65\n\n此人是内部腐败调查的对象：\n   姓名：Noah Duric\n   账号：1221714\n他最近将一大笔钱转到了另一个账户。追踪该账户并找出这笔钱的接收者姓名。\n将完成通知发送至\ninternal@Gigabyte Technology.net\n结束"
+
+  - key: original_mail_0034
+    Body: "Break into the following well known financial institute:\nTARGET COMPUTER DATA :\n   LOCATION: Gigabyte Technology International Bank\n   IP      : 149.252.4.65\n\n\nWe are interested in this man's bank balance.\nOpen his account and send his balance to us.\nNAME : Noah Duric\nACCNO: 1221714\n\nSend a notice of completion to\ninternal@Broad Technology.net\n\nEND"
+    TranslationBody: "入侵以下知名金融机构：\n目标计算机数据：\n   位置：Gigabyte Technology International Bank\n   IP：149.252.4.65\n\n我们对这个男人的银行余额感兴趣。\n打开他的账户并将余额发送给我们。\n   姓名：Noah Duric\n   账号：1221714\n\n将完成通知发送至\ninternal@Broad Technology.net\n结束"
+
+  - key: original_mail_0035
+    Body: "Break into the following well known financial institute:\nTARGET COMPUTER DATA :\n   LOCATION: Gigabyte Technology International Bank\n   IP      : 149.252.4.65\n\n\nWe are interested in this man's bank balance.\nOpen his account and send his balance to us.\nNAME : Noah Duric\nACCNO: 1221714\n\nSend a notice of completion to\ninternal@Center Microsystems.net\n\nEND"
+    TranslationBody: "入侵以下知名金融机构：\n目标计算机数据：\n   位置：Gigabyte Technology International Bank\n   IP：149.252.4.65\n\n我们对这个人的银行余额感兴趣。\n打开他的账户并将余额发送给我们。\n   姓名：Noah Duric\n   账号：1221714\n\n将完成通知发送至\ninternal@Center Microsystems.net\n结束"
+
+  - key: original_mail_0036
+    Body: "Break into the following well known financial institute:\nTARGET COMPUTER DATA :\n   LOCATION: Gigabyte Technology International Bank\n   IP      : 149.252.4.65\n\n\nWe are interested in this man's financial situation.\nOpen his account and determine the size of his loan. Send this information to us.\nNAME : Andria Han\nACCNO: 1780110\n\nSend a notice of completion to\ninternal@Center Microsystems.net\n\nEND"
+    TranslationBody: "入侵以下知名金融机构：\n目标计算机数据：\n   位置：Gigabyte Technology International Bank\n   IP：149.252.4.65\n\n我们对这个人的财务状况感兴趣。\n打开他的账户并确定他的贷款金额。将此信息发送给我们。\n   姓名：Andria Han\n   账号：1780110\n\n将完成通知发送至\ninternal@Center Microsystems.net\n结束"
+
+  - key: original_mail_0037
+    Body: "Break into the following well known financial institute:\nTARGET COMPUTER DATA :\n   LOCATION: Interware Corp International Bank\n   IP      : 5.86.32.140\n\n\nThis individual is the subject of an internal investigation into corruption:\nNAME : Souta Dinga\nACCNO: 6785351\nHe recently transfered a sizable amount of money to another account.Trace this account and find the name of the receiver of this money.\nSend a notice of completion to\ninternal@Bioware Computers.net\n\nEND"
+    TranslationBody: "入侵以下知名金融机构：\n目标计算机数据：\n   位置：Interware Corp International Bank\n   IP：5.86.32.140\n\n此人是内部腐败调查的对象：\n   姓名：Souta Dinga\n   账号：6785351\n他最近将一笔可观的资金转到了另一个账户。追踪该账户并找到这笔钱的接收者姓名。\n将完成通知发送至\ninternal@Bioware Computers.net\n结束"
+
+  - key: original_mail_0038
+    Body: "Break into the following well known financial institute:\nTARGET COMPUTER DATA :\n   LOCATION: Interware Corp International Bank\n   IP      : 5.86.32.140\n\n\nWe are interested in this man's bank balance.\nOpen his account and send his balance to us.\nNAME : Souta Dinga\nACCNO: 6785351\n\nSend a notice of completion to\ninternal@Signal Developments.net\n\nEND"
+    TranslationBody: "入侵以下知名金融机构：\n目标计算机数据：\n   位置：Interware Corp International Bank\n   IP：5.86.32.140\n\n我们对这个人的银行余额感兴趣。\n打开他的账户并将余额发送给我们。\n   姓名：Souta Dinga\n   账号：6785351\n\n将完成通知发送至\ninternal@Signal Developments.net\n结束"
+
+  - key: original_mail_0039
+    Body: "Break into the following well known financial institute:\nTARGET COMPUTER DATA :\n   LOCATION: Parametric Tech International Bank\n   IP      : 13.7.68.206\n\n\nWe are interested in this man's bank balance.\nOpen his account and send his balance to us.\nNAME : Andrew Radu\nACCNO: 4169370\n\nSend a notice of completion to\ninternal@Action Tech.net\n\nEND"
+    TranslationBody: "入侵以下知名金融机构：\n目标计算机数据：\n   位置：Parametric Tech International Bank\n   IP：13.7.68.206\n\n我们对这个人的银行余额感兴趣。\n打开他的账户并将余额发送给我们。\n   姓名：Andrew Radu\n   账号：4169370\n\n将完成通知发送至\ninternal@Action Tech.net\n结束"
+
+  - key: original_mail_0040
+    Body: "Break into the following well known financial institute:\nTARGET COMPUTER DATA :\n   LOCATION: Parametric Tech International Bank\n   IP      : 13.7.68.206\n\n\nWe are interested in this man's financial situation.\nOpen his account and determine the size of his loan. Send this information to us.\nNAME : Dmitry Rennie\nACCNO: 1251195\n\nSend a notice of completion to\ninternal@Kronos Solutions.net\n\nEND"
+    TranslationBody: "入侵以下知名金融机构：\n目标计算机数据：\n   位置：Parametric Tech International Bank\n   IP：13.7.68.206\n\n我们对这个人的财务状况感兴趣。\n打开他的账户并确定他的贷款金额。将此信息发送给我们。\n   姓名：Dmitry Rennie\n   账号：1251195\n\n将完成通知发送至\ninternal@Kronos Solutions.net\n结束"
+
+  - key: original_mail_0041
+    Body: "Break into the following well known financial institute:\nTARGET COMPUTER DATA :\n   LOCATION: Parametric Tech International Bank\n   IP      : 13.7.68.206\n\n\nWe are interested in this man's financial situation.\nOpen his account and determine the size of his loan. Send this information to us.\nNAME : Mihai Mead\nACCNO: 2063383\n\nSend a notice of completion to\ninternal@Introversion Software.net\n\nEND"
+    TranslationBody: "入侵以下知名金融机构：\n目标计算机数据：\n   位置：Parametric Tech International Bank\n   IP：13.7.68.206\n\n我们对这个人的财务状况感兴趣。\n打开他的账户，确定他的贷款金额。将此信息发送给我们。\n   姓名：Mihai Mead\n   账号：2063383\n\n将完成通知发送至\ninternal@Introversion Software.net\n结束"
+
+  - key: original_mail_0042
+    Body: "Due to a lack of enthusiasm on the part of our recruitment department, one of our market competitors has pulled several months ahead with their research program. Given our current situation, we have concluded that the best way to close this gap is for us to steal the research data they have gathered. This will be your mission.\n\nTheir research files are stored on the system below, and will be heavily protected. The files in question, should have been uploaded there around 00:00, 24-2-2026. You will need to "
+    TranslationBody: "由于我们招聘部门缺乏热情，一家市场竞争对手在研究项目上领先了数月。鉴于当前情况，我们得出结论，缩小差距的最佳方式是窃取他们收集的研究数据。这将是你本次的任务。\n\n他们的研究文件存储于以下系统，并受到严密保护。相关文件应已于 00:00, 24-2-2026 上传至该系统。你需要"
+
+  - key: original_mail_0043
+    Body: "Due to a lack of enthusiasm on the part of our recruitment department, one of our market competitors has pulled several months ahead with their research program. Given our current situation, we have concluded that the best way to close this gap is for us to steal the research data they have gathered. This will be your mission.\n\nTheir research files are stored on the system below, and will be heavily protected. The files in question, should have been uploaded there around 03:36, 23-3-2026. You will need to "
+    TranslationBody: "由于我们招聘部门缺乏热情，一家市场竞争对手在研究项目上领先了数月。鉴于当前情况，我们得出结论，缩小差距的最佳方式是窃取他们收集的研究数据。这将是你本次的任务。\n\n他们的研究文件存储于以下系统，并受到严密保护。相关文件应已于 03:36, 23-3-2026 上传至该系统。你需要"
+
+  - key: original_mail_0044
+    Body: "Due to a lack of enthusiasm on the part of our recruitment department, one of our market competitors has pulled several months ahead with their research program. Given our current situation, we have concluded that the best way to close this gap is for us to steal the research data they have gathered. This will be your mission.\n\nTheir research files are stored on the system below, and will be heavily protected. The files in question, should have been uploaded there around 04:44, 28-2-2026. You will need to "
+    TranslationBody: "由于我们招聘部门缺乏热情，一家市场竞争对手在研究项目上领先了数月。鉴于当前情况，我们得出结论，缩小差距的最佳方式是窃取他们收集的研究数据。这将是你本次的任务。\n\n他们的研究文件存储于以下系统，并受到严密保护。相关文件应已于 04:44, 28-2-2026 上传至该系统。你需要"
+
+  - key: original_mail_0045
+    Body: "Due to a lack of enthusiasm on the part of our recruitment department, one of our market competitors has pulled several months ahead with their research program. Given our current situation, we have concluded that the best way to close this gap is for us to steal the research data they have gathered. This will be your mission.\n\nTheir research files are stored on the system below, and will be heavily protected. The files in question, should have been uploaded there around 08:38, 24-3-2026. You will need to "
+    TranslationBody: "由于我们招聘部门缺乏热情，一家市场竞争对手在研究项目上领先了数月。鉴于当前情况，我们得出结论，缩小差距的最佳方式是窃取他们收集的研究数据。这将是你本次的任务。\n\n他们的研究文件存储于以下系统，并受到严密保护。相关文件应已于 08:38, 24-3-2026 上传至该系统。你需要"
+
+  - key: original_mail_0046
+    Body: "Gain access to the International Academic Database:\nTARGET COMPUTER DATA :\n   LOCATION: International Academic Database\n   IP      : 443.65.765.2\n\n\nProvide this person with the following University Degree:\nUNIVERSITY DEGREE :\n   SUBJECT : Electrical Engineering\n   CLASS   : 1\n\nTARGET INDIVIDUAL :\n   NAME    : Jing Levers\n\n\nSend a notice of completion to\ninternal@Introversion Software.net\n\nEND"
+    TranslationBody: "获取国际学术数据库的访问权限：\n目标计算机数据：\n   位置：International Academic Database\n   IP：443.65.765.2\n\n为以下人员提供以下大学学位：\n大学学位：\n   科目：Electrical Engineering\n   等级：1\n目标个人：\n   姓名：Jing Levers\n\n将完成通知发送至\ninternal@Introversion Software.net\n结束"
+
+  - key: original_mail_0047
+    Body: "Gain access to the International Academic Database:\nTARGET COMPUTER DATA :\n   LOCATION: International Academic Database\n   IP      : 443.65.765.2\n\n\nProvide this person with the following University Degree:\nUNIVERSITY DEGREE :\n   SUBJECT : Management\n   CLASS   : 1\n\nTARGET INDIVIDUAL :\n   NAME    : Ethan Leka\n\n\nSend a notice of completion to\ninternal@Eclipse Corporation.net\n\nEND"
+    TranslationBody: "获取国际学术数据库的访问权限：\n目标计算机数据：\n   位置：International Academic Database\n   IP：443.65.765.2\n\n为以下人员提供以下大学学位：\n大学学位：\n   科目：Management\n   等级：1\n目标个人：\n   姓名：Ethan Leka\n\n将完成通知发送至\ninternal@Eclipse Corporation.net\n结束"
+
+  - key: original_mail_0048
+    Body: "Gain access to the International Academic Database:\nTARGET COMPUTER DATA :\n   LOCATION: International Academic Database\n   IP      : 443.65.765.2\n\n\nThis individual urgently requires a \n'Certified Systems Engineer' Qualification adding to his record.\nTARGET INDIVIDUAL :\n   NAME    : Ajdin Subotic\n\n\nSend a notice of completion to\ninternal@Video Solutions.net\n\nEND"
+    TranslationBody: "获取国际学术数据库的访问权限：\n目标计算机数据：\n   位置：International Academic Database\n   IP：443.65.765.2\n\n此人急需在其记录中添加\n'Certified Systems Engineer'资格。\n目标个人：\n   姓名：Ajdin Subotic\n\n将完成通知发送至\ninternal@Video Solutions.net\n结束"
+
+  - key: original_mail_0049
+    Body: "Gain access to the International Academic Database:\nTARGET COMPUTER DATA :\n   LOCATION: International Academic Database\n   IP      : 443.65.765.2\n\n\nThis individual urgently requires a \n'IEEE Accreditation' Qualification adding to his record.\nTARGET INDIVIDUAL :\n   NAME    : Oliver Cavalcante\n\n\nSend a notice of completion to\ninternal@NetworkEnergy Networks.net\n\nEND"
+    TranslationBody: "获取国际学术数据库的访问权限：\n目标计算机数据：\n   位置：International Academic Database\n   IP：443.65.765.2\n\n此人急需在其记录中添加\n'IEEE Accreditation'资格。\n目标个人：\n   姓名：Oliver Cavalcante\n\n将完成通知发送至\ninternal@NetworkEnergy Networks.net\n结束"
+
+  - key: original_mail_0050
+    Body: "Gain access to the International Academic Database:\nTARGET COMPUTER DATA :\n   LOCATION: International Academic Database\n   IP      : 443.65.765.2\n\n\nThis person requires a first class degree.\n\nTARGET INDIVIDUAL :\n   NAME    : Mihai Mead\n\n\nSend a notice of completion to\ninternal@Broadband Microsystems.net\n\nEND"
+    TranslationBody: "获取国际学术数据库的访问权限：\n目标计算机数据：\n   位置：International Academic Database\n   IP：443.65.765.2\n\n此人需要获得一等学位。\n目标个人：\n   姓名：Mihai Mead\n\n将完成通知发送至\ninternal@Broadband Microsystems.net\n结束"
+
+  - key: original_mail_0051
+    Body: "Gain access to the International Academic Database:\nTARGET COMPUTER DATA :\n   LOCATION: International Academic Database\n   IP      : 443.65.765.2\n\n\nThis person requires a first class degree.\n\nTARGET INDIVIDUAL :\n   NAME    : Sofia Ismayilov\n\n\nSend a notice of completion to\ninternal@Broad Technology.net\n\nEND"
+    TranslationBody: "获取国际学术数据库的访问权限：\n目标计算机数据：\n   位置：国际学术数据库\n   IP：443.65.765.2\n\n此人需要一等学位。\n目标个人：\n   姓名：Sofia Ismayilov\n\n将完成通知发送至\ninternal@Broad Technology.net\n结束"
+
+  - key: original_mail_0052
+    Body: "Gain access to the International Academic Database:\nTARGET COMPUTER DATA :\n   LOCATION: International Academic Database\n   IP      : 443.65.765.2\n\n\nWe feel this person scored slightly too highly at her degree. Give her a 3rd class replacement.\n\nTARGET INDIVIDUAL :\n   NAME    : Gunel Ranger\n\n\nSend a notice of completion to\ninternal@Proxy Microsystems.net\n\nEND"
+    TranslationBody: "访问国际学术数据库：\n目标计算机数据：\n   位置： 国际学术数据库\n   IP： 443.65.765.2\n\n我们认为此人学位成绩偏高。请将其替换为三等成绩。\n目标个人：\n   姓名： Gunel Ranger\n\n发送完成通知至\ninternal@Proxy Microsystems.net\n结束"
+
+  - key: original_mail_0053
+    Body: "Gain access to the Uplink Test Machine by breaking the outer security layer.\nAccess the fileserver and download the target file 'Uplink Test Data'.\nRemove any traces of your hack.\nReturn the data to us at address internal@Uplink.net"
+    TranslationBody: "突破外层安全层，访问Uplink测试机。\n访问文件服务器，下载目标文件'Uplink Test Data'。\n清除所有入侵痕迹。\n将数据发送至地址internal@Uplink.net"
+
+  - key: original_mail_0054
+    Body: "It has come to our attention that one of our competitors has amassed an extensive customer database which would prove to be of great help to our market research team. We want you to compromise the security of the system below, copy all of the customer data, uploaded on 00:00, 24-2-2026, and decrypt it. Then copy the files onto our own temporary file server.\n\nTarget computer : Future Microsystems Internal Services Machine\nIP : 89.227.124.2\n\nOnce complete, dump the files you have to this computer:\nInterware "
+    TranslationBody: "获悉我们的一个竞争对手积累了大量客户数据库，这对我们的市场研究团队极有帮助。请入侵以下系统，复制所有于2026年2月24日00:00上传的客户数据，并解密。然后将文件复制到我们的临时文件服务器。\n目标计算机：\nFuture Microsystems Internal Services Machine\n   IP：89.227.124.2\n\n完成后，将文件转存至此计算机：Interware"
+
+  - key: original_mail_0055
+    Body: "It has come to our attention that one of our competitors has amassed an extensive customer database which would prove to be of great help to our market research team. We want you to compromise the security of the system below, copy all of the customer data, uploaded on 00:00, 24-2-2026, and decrypt it. Then copy the files onto our own temporary file server.\n\nTarget computer : Protovision Central Mainframe\nIP : 222.71.144.162\n\nOnce complete, dump the files you have to this computer:\nElite Technology File Se"
+    TranslationBody: "获悉我们的一个竞争对手积累了大量客户数据库，这对我们的市场研究团队极有帮助。请入侵以下系统，复制所有于2026年2月24日00:00上传的客户数据，并解密。然后将文件复制到我们的临时文件服务器。\n目标计算机：\nProtovision Central Mainframe\n   IP：222.71.144.162\n\n完成后，将文件转存至此计算机：Elite Technology File Se"
+
+  - key: original_mail_0056
+    Body: "One of our competitors has unfortunately gained a lead and has nearly completed some scientific research which will be damaging to our corporate agenda.\nBreak into the computer system below and destroy ALL files you find on their file server. You must also ensure all backups are totally wiped out.\nIt would be in your interests to remove any traces of your actions, as the company will not be pleased when they discover what you have done.Once their loss is reported in the news, contact us for your compensati"
+    TranslationBody: "不幸的是，我们的一个竞争对手取得了领先，即将完成一项对我们的企业议程不利的科学研究。请入侵以下计算机系统，并销毁其文件服务器上的所有文件。确保所有备份也被彻底清除。建议清除所有行动痕迹，因为一旦公司发现，他们将不会高兴。当他们的损失被新闻报道后，联系我们将获得报酬。"
+
+  - key: original_mail_0057
+    Body: "Our computer systems were recently compromised by a computer hacker.\nFind this hacker and send their name to us. We will deal with them in our own way.\n\nThe compromised system is :\nAction Tech Internal Services Machine\nIP : 18.97.193.165\n\nThe hack occured around 08:38, 24-3-2026.\nWe have provided you with level 3 clearance to our system.\nYour username is tempsdwt\nAnd your password is chartoff\n\nOnce completed, send the name of the hacker to internal@Action Tech.net and payment will be delivered.\nEND"
+    TranslationBody: "我们的计算机系统最近被一名电脑黑客入侵。\n找到这名黑客并将其姓名发送给我们。我们会用自己的方式处理。\n\n被入侵的系统是：\nAction Tech Internal Services Machine\n   IP：18.97.193.165\n\n入侵发生在 08:38，2026年3月24日。\n我们已为您提供系统的3级访问权限。\n您的用户名是 tempsdwt\n您的密码是 chartoff\n\n完成后，将黑客姓名发送至\ninternal@Action Tech.net，报酬将随后支付。\n结束"
+
+  - key: original_mail_0058
+    Body: "Our computer systems were recently compromised by a computer hacker.\nFind this hacker and send their name to us. We will deal with them in our own way.\n\nThe compromised system is :\nBioware Computers Central Mainframe\nIP : 160.89.222.133\n\nThe hack occured around 08:38, 24-3-2026.\nOnce completed, send the name of the hacker to internal@Bioware Computers.net and payment will be delivered.\nEND"
+    TranslationBody: "我们的计算机系统最近遭到黑客入侵。请找出此黑客并将其姓名发送给我们。我们会自行处理。\n\n被入侵的系统：Bioware Computers Central Mainframe\n   IP：160.89.222.133\n\n入侵发生在2026年3月24日08:38左右。完成后，将黑客姓名发送至internal@Bioware Computers.net，报酬将随后支付。\n结束"
+
+  - key: original_mail_0059
+    Body: "Our computer systems were recently compromised by a computer hacker.\nFind this hacker and send their name to us. We will deal with them in our own way.\n\nThe compromised system is :\nBioware Computers Central Mainframe\nIP : 160.89.222.133\n\nThe hack occured around 10:22, 21-3-2026.\nOnce completed, send the name of the hacker to internal@Bioware Computers.net and payment will be delivered.\nEND"
+    TranslationBody: "我们的计算机系统最近遭到黑客入侵。请找出此黑客并将其姓名发送给我们。我们会自行处理。\n\n被入侵的系统：Bioware Computers Central Mainframe\n   IP：160.89.222.133\n\n入侵发生在2026年3月21日10:22左右。完成后，将黑客姓名发送至internal@Bioware Computers.net，报酬将随后支付。\n结束"
+
+  - key: original_mail_0060
+    Body: "Our computer systems were recently compromised by a computer hacker.\nFind this hacker and send their name to us. We will deal with them in our own way.\n\nThe compromised system is :\nCenter Microsystems Local Area Network\nIP : 110.117.176.167\n\nThe hack occured around 08:38, 24-3-2026.\nOnce completed, send the name of the hacker to internal@Center Microsystems.net and payment will be delivered.\nEND"
+    TranslationBody: "我们的计算机系统最近被一名电脑黑客入侵。\n找到这名黑客并将其姓名发送给我们。我们会用自己的方式处理。\n\n被入侵的系统是：\nCenter Microsystems Local Area Network\n   IP：110.117.176.167\n\n入侵发生在 08:38，2026年3月24日。\n完成后，将黑客姓名发送至\ninternal@Center Microsystems.net，报酬将随后支付。\n结束"
+
+  - key: original_mail_0061
+    Body: "Our computer systems were recently compromised by a computer hacker.\nFind this hacker and send their name to us. We will deal with them in our own way.\n\nThe compromised system is :\nEclipse Corporation Internal Services Machine\nIP : 89.67.82.93\n\nThe hack occured around 08:38, 24-3-2026.\nWe have provided you with level 3 clearance to our system.\nYour username is tempoebj\nAnd your password is coordlog\n\nOnce completed, send the name of the hacker to internal@Eclipse Corporation.net and payment will be delivere"
+    TranslationBody: "我们的计算机系统最近被一名电脑黑客入侵。\n找到这名黑客并将其姓名发送给我们。我们会用自己的方式处理。\n\n被入侵的系统是：\nEclipse Corporation Internal Services Machine\n   IP：89.67.82.93\n\n入侵发生在 08:38，2026年3月24日。\n我们已为您提供系统的3级访问权限。\n您的用户名是 tempoebj\n您的密码是 coordlog\n\n完成后，将黑客姓名发送至\ninternal@Eclipse Corporation.net，报酬将随后支付。"
+
+  - key: original_mail_0062
+    Body: "Our computer systems were recently compromised by a computer hacker.\nFind this hacker and send their name to us. We will deal with them in our own way.\n\nThe compromised system is :\nEvolution Microsystems Central Mainframe\nIP : 245.15.14.16\n\nThe hack occured around 08:38, 24-3-2026.\nOnce completed, send the name of the hacker to internal@Evolution Microsystems.net and payment will be delivered.\nEND"
+    TranslationBody: "我们的计算机系统最近遭到黑客入侵。请找出此黑客并将其姓名发送给我们。我们会自行处理。\n\n被入侵的系统：Evolution Microsystems Central Mainframe\n   IP：245.15.14.16\n\n入侵发生在2026年3月24日08:38左右。完成后，将黑客姓名发送至internal@Evolution Microsystems.net，报酬将随后支付。\n结束"
+
+  - key: original_mail_0063
+    Body: "Our computer systems were recently compromised by a computer hacker.\nFind this hacker and send their name to us. We will deal with them in our own way.\n\nThe compromised system is :\nProtovision Local Area Network\nIP : 132.164.94.251\n\nThe hack occured around 08:38, 24-3-2026.\nOnce completed, send the name of the hacker to internal@Protovision.net and payment will be delivered.\nEND"
+    TranslationBody: "我们的计算机系统最近遭到黑客入侵。请找出此黑客并将其姓名发送给我们。我们会自行处理。\n\n被入侵的系统：Protovision Local Area Network\n   IP：132.164.94.251\n\n入侵发生在2026年3月24日08:38左右。完成后，将黑客姓名发送至internal@Protovision.net，报酬将随后支付。\n结束"
+
+  - key: original_mail_0064
+    Body: "Our computer systems were recently compromised by a computer hacker.\nFind this hacker and send their name to us. We will deal with them in our own way.\n\nThe compromised system is :\nSelective Inc Central Mainframe\nIP : 148.131.49.70\n\nThe hack occured around 08:38, 24-3-2026.\nOnce completed, send the name of the hacker to internal@Selective Inc.net and payment will be delivered.\nEND"
+    TranslationBody: "我们的计算机系统最近被黑客入侵。找到这个黑客并把名字发给我们。我们会用自己的方式处理。\n\n被入侵的系统是：Selective Inc 中央主机\n   IP： 148.131.49.70\n\n入侵发生在 2026年3月24日08:38左右。完成后，将黑客名字发送至\ninternal@Selective Inc.net，报酬将送达。\n结束"
+
+  - key: original_mail_0065
+    Body: "Our computer systems were recently compromised by a computer hacker.\nFind this hacker and send their name to us. We will deal with them in our own way.\n\nThe compromised system is :\nSync Inc Internal Services Machine\nIP : 108.214.97.67\n\nThe hack occured around 08:38, 24-3-2026.\nWe have provided you with level 3 clearance to our system.\nYour username is tempiwak\nAnd your password is wnqvtnet\n\nOnce completed, send the name of the hacker to internal@Sync Inc.net and payment will be delivered.\nEND"
+    TranslationBody: "我们的计算机系统最近被黑客入侵。找到这个黑客并把名字发给我们。我们会用自己的方式处理。\n\n被入侵的系统是：Sync Inc 内部服务机器\n   IP： 108.214.97.67\n\n入侵发生在 2026年3月24日08:38左右。我们已为您提供系统3级权限。您的用户名是 tempiwak您的密码是 wnqvtnet\n\n完成后，将黑客名字发送至\ninternal@Sync Inc.net，报酬将送达。\n结束"
+
+  - key: original_mail_0066
+    Body: "Our establishment is very anxious to find out more about the inner workings of one of our rivals, and we have determined after several weeks of investigation that their primary corporate database is stored at the location shown below.  We want you to enter this system and steal all of the data files, uploaded on 00:00, 24-2-2026.\n\nThese files will be well protected and encrypted - you will need to break this security, before copying the stolen database to our own fileserver, location below.\n\nTarget compute"
+    TranslationBody: "我方非常迫切想了解竞争对手的内部运作，经过数周调查，确定其主公司数据库存储在如下位置。我们要求您进入该系统并窃取所有数据文件，上传于2026年2月24日00:00。\n\n这些文件将受到良好保护并加密——您需要破解安全措施，然后将窃取的数据库复制到我们自己的文件服务器，地址如下。\n\n目标计算机"
+
+  - key: original_mail_0067
+    Body: "Our establishment is very anxious to find out more about the inner workings of one of our rivals, and we have determined after several weeks of investigation that their primary corporate database is stored at the location shown below.  We want you to enter this system and steal all of the data files, uploaded on 08:38, 24-3-2026.\n\nThese files will be well protected and encrypted - you will need to break this security, before copying the stolen database to our own fileserver, location below.\n\nTarget compute"
+    TranslationBody: "我方非常迫切想了解竞争对手的内部运作，经过数周调查，确定其主公司数据库存储在如下位置。我们要求您进入该系统并窃取所有数据文件，上传于2026年3月24日08:38。\n\n这些文件将受到良好保护并加密——您需要破解安全措施，然后将窃取的数据库复制到我们自己的文件服务器，地址如下。\n\n目标计算机"
+
+  - key: original_mail_0068
+    Body: "Our establishment is very anxious to find out more about the inner workings of one of our rivals, and we have determined after several weeks of investigation that their primary corporate database is stored at the location shown below.  We want you to enter this system and steal all of the data files, uploaded on 23:17, 17-3-2026.\n\nThese files will be well protected and encrypted - you will need to break this security, before copying the stolen database to our own fileserver, location below.\n\nTarget compute"
+    TranslationBody: "我方非常迫切想了解竞争对手的内部运作，经过数周调查，确定其主公司数据库存储在如下位置。我们要求您进入该系统并窃取所有数据文件，上传于2026年3月17日23:17。\n\n这些文件将受到良好保护并加密——您需要破解安全措施，然后将窃取的数据库复制到我们自己的文件服务器，地址如下。\n\n目标计算机"
+
+  - key: original_mail_0069
+    Body: "Thank you for working for Action Tech.\n\nTARGET COMPUTER DATA:\n   LOCATION: Excel Technology Internal Services Machine\n   IP      : 249.67.230.124\n   FILENAME: Exc-data-29013\n   FILESIZE: 3 GigaQuads\n\n\nReturn the file via email to\ninternal@Action Tech.net\n\nEND"
+    TranslationBody: "感谢您为 Action Tech 工作。\n目标计算机数据：\n   位置：Excel Technology Internal Services Machine\n   IP：249.67.230.124\n   文件名：Exc-data-29013\n   文件大小：3 GigaQuads\n\n通过电子邮件将文件发送至\ninternal@Action Tech.net\n结束"
+
+  - key: original_mail_0070
+    Body: "Thank you for working for Biogenic Systems.\n\nTARGET COMPUTER DATA:\n   LOCATION: Interware Corp Internal Services Machine\n   IP      : 40.206.142.112\n   FILENAME: Int-data-71916\n   FILESIZE: 3 GigaQuads\n\n\nReturn the file via email to\ninternal@Biogenic Systems.net\n\nEND"
+    TranslationBody: "感谢您为 Biogenic Systems 工作。\n目标计算机数据：\n   位置：Interware Corp Internal Services Machine\n   IP：40.206.142.112\n   文件名：Int-data-71916\n   文件大小：3 GigaQuads\n\n通过电子邮件将文件发送至\ninternal@Biogenic Systems.net\n结束"
+
+  - key: original_mail_0071
+    Body: "Thank you for working for Bioware Computers.\n\nTARGET COMPUTER DATA :\n   LOCATION: Broad Technology Internal Services Machine\n   IP      : 193.223.96.189\n   FILENAME: Bro-data-68211\n   FILESIZE: 2 GigaQuads\n\nDestroy this data and all backups.\nSend a notice of completion to\ninternal@Bioware Computers.net\n\nEND"
+    TranslationBody: "感谢您为Bioware Computers工作。\n目标计算机数据：\n   位置：Broad Technology Internal Services Machine\n   IP：193.223.96.189\n   文件名：Bro-data-68211\n   文件大小：2 GigaQuads\n\n销毁此数据及所有备份。\n完成后请发送通知至\ninternal@Bioware Computers.net\n结束"
+
+  - key: original_mail_0072
+    Body: "Thank you for working for Broad Technology.\n\nTARGET COMPUTER DATA :\n   LOCATION: Parametric Tech Internal Services Machine\n   IP      : 16.93.147.69\n   FILENAME: Par-data-33429\n   FILESIZE: 3 GigaQuads\n\nDestroy this data and all backups.\nSend a notice of completion to\ninternal@Broad Technology.net\n\nEND"
+    TranslationBody: "感谢您为Broad Technology工作。\n目标计算机数据：\n   位置：Parametric Tech Internal Services Machine\n   IP：16.93.147.69\n   文件名：Par-data-33429\n   文件大小：3 GigaQuads\n\n销毁此数据及所有备份。\n完成后请发送通知至\ninternal@Broad Technology.net\n结束"
+
+  - key: original_mail_0073
+    Body: "Thank you for working for Center Microsystems.\n\nTARGET COMPUTER DATA :\n   LOCATION: Excel Technology Internal Services Machine\n   IP      : 249.67.230.124\n   FILENAME: Exc-data-55936\n   FILESIZE: 3 GigaQuads\n\nDestroy this data and all backups.\nSend a notice of completion to\ninternal@Center Microsystems.net\n\nEND"
+    TranslationBody: "感谢您为Center Microsystems工作。\n目标计算机数据：\n   位置：Excel Technology Internal Services Machine\n   IP：249.67.230.124\n   文件名：Exc-data-55936\n   文件大小：3 GigaQuads\n\n销毁此数据及所有备份。\n完成后请发送通知至\ninternal@Center Microsystems.net\n结束"
+
+  - key: original_mail_0074
+    Body: "Thank you for working for Eclipse Corporation.\n\nTARGET COMPUTER DATA :\n   LOCATION: Biogenic Systems Internal Services Machine\n   IP      : 65.138.19.134\n   FILENAME: Bio-data-67637\n   FILESIZE: 2 GigaQuads\n\nDestroy this data and all backups.\nSend a notice of completion to\ninternal@Eclipse Corporation.net\n\nEND"
+    TranslationBody: "感谢您为Eclipse Corporation工作。\n目标计算机数据：\n   位置：Biogenic Systems Internal Services Machine\n   IP：65.138.19.134\n   文件名：Bio-data-67637\n   文件大小：2 GigaQuads\n\n销毁此数据及所有备份。\n完成后请发送通知至\ninternal@Eclipse Corporation.net\n结束"
+
+  - key: original_mail_0075
+    Body: "Thank you for working for Eclipse Corporation.\n\nTARGET COMPUTER DATA :\n   LOCATION: Excel Technology Internal Services Machine\n   IP      : 249.67.230.124\n   FILENAME: Exc-data-17898\n   FILESIZE: 2 GigaQuads\n\nDestroy this data and all backups.\nSend a notice of completion to\ninternal@Eclipse Corporation.net\n\nEND"
+    TranslationBody: "感谢您为Eclipse Corporation工作。\n目标计算机数据：\n   位置：Excel Technology Internal Services Machine\n   IP：249.67.230.124\n   文件名：Exc-data-17898\n   文件大小：2 GigaQuads\n\n销毁此数据及所有备份。\n完成后请发送通知至\ninternal@Eclipse Corporation.net\n结束"
+
+  - key: original_mail_0076
+    Body: "Thank you for working for Eclipse Corporation.\n\nTARGET COMPUTER DATA :\n   LOCATION: Excel Technology Internal Services Machine\n   IP      : 249.67.230.124\n   FILENAME: Exc-data-92219\n   FILESIZE: 3 GigaQuads\n\nDestroy this data and all backups.\nSend a notice of completion to\ninternal@Eclipse Corporation.net\n\nEND"
+    TranslationBody: "感谢您为Eclipse Corporation工作。\n目标计算机数据：\n   位置：Excel Technology Internal Services Machine\n   IP：249.67.230.124\n   文件名：Exc-data-92219\n   文件大小：3 GigaQuads\n\n销毁此数据及所有备份。\n完成后请发送通知至\ninternal@Eclipse Corporation.net\n结束"
+
+  - key: original_mail_0077
+    Body: "Thank you for working for Eclipse Corporation.\n\nTARGET COMPUTER DATA:\n   LOCATION: Biogenic Systems Internal Services Machine\n   IP      : 65.138.19.134\n   FILENAME: Bio-data-22595\n   FILESIZE: 2 GigaQuads\n\n\nReturn the file via email to\ninternal@Eclipse Corporation.net\n\nEND"
+    TranslationBody: "感谢您为Eclipse Corporation工作。\n目标计算机数据：\n   位置：Biogenic Systems Internal Services Machine\n   IP：65.138.19.134\n   文件名：Bio-data-22595\n   文件大小：2 GigaQuads\n\n请将文件通过电子邮件发送至\ninternal@Eclipse Corporation.net\n结束"
+
+  - key: original_mail_0078
+    Body: "Thank you for working for Elite Technology.\n\nTARGET COMPUTER DATA :\n   LOCATION: Broad Technology Internal Services Machine\n   IP      : 193.223.96.189\n   FILENAME: Bro-data-41272\n   FILESIZE: 3 GigaQuads\n\nDestroy this data and all backups.\nSend a notice of completion to\ninternal@Elite Technology.net\n\nEND"
+    TranslationBody: "感谢您为Elite Technology工作。\n目标计算机数据：\n   位置：Broad Technology Internal Services Machine\n   IP：193.223.96.189\n   文件名：Bro-data-41272\n   文件大小：3 GigaQuads\n\n销毁此数据及其所有备份。\n将完成通知发送至\ninternal@Elite Technology.net\n结束"
+
+  - key: original_mail_0079
+    Body: "Thank you for working for Elite Technology.\n\nTARGET COMPUTER DATA :\n   LOCATION: Broad Technology Internal Services Machine\n   IP      : 193.223.96.189\n   FILENAME: Bro-data-85963\n   FILESIZE: 2 GigaQuads\n\nDestroy this data and all backups.\nSend a notice of completion to\ninternal@Elite Technology.net\n\nEND"
+    TranslationBody: "感谢您为Elite Technology工作。\n目标计算机数据：\n   位置：Broad Technology Internal Services Machine\n   IP：193.223.96.189\n   文件名：Bro-data-85963\n   文件大小：2 GigaQuads\n\n销毁此数据及其所有备份。\n将完成通知发送至\ninternal@Elite Technology.net\n结束"
+
+  - key: original_mail_0080
+    Body: "Thank you for working for Evolution Microsystems.\n\nTARGET COMPUTER DATA:\n   LOCATION: Gigabyte Technology Internal Services Machine\n   IP      : 232.59.23.178\n   FILENAME: Gig-data-3491\n   FILESIZE: 2 GigaQuads\n\n\nReturn the file via email to\ninternal@Evolution Microsystems.net\n\nEND"
+    TranslationBody: "感谢您为Evolution Microsystems工作。\n目标计算机数据：\n   位置：Gigabyte Technology Internal Services Machine\n   IP：232.59.23.178\n   文件名：Gig-data-3491\n   文件大小：2 GigaQuads\n\n请将文件通过电子邮件发送至\ninternal@Evolution Microsystems.net\n结束"
+
+  - key: original_mail_0081
+    Body: "Thank you for working for Evolution Microsystems.\n\nTARGET COMPUTER DATA:\n   LOCATION: Worldwide Microsystems Internal Services Machine\n   IP      : 249.38.203.142\n   FILENAME: Wor-data-25952\n   FILESIZE: 2 GigaQuads\n\n\nReturn the file via email to\ninternal@Evolution Microsystems.net\n\nEND"
+    TranslationBody: "感谢您为Evolution Microsystems工作。\n目标计算机数据：\n   位置：Worldwide Microsystems Internal Services Machine\n   IP：249.38.203.142\n   文件名：Wor-data-25952\n   文件大小：2 GigaQuads\n\n请将文件通过电子邮件发送至\ninternal@Evolution Microsystems.net\n结束"
+
+  - key: original_mail_0082
+    Body: "Thank you for working for Excel Technology.\n\nTARGET COMPUTER DATA :\n   LOCATION: Interware Corp Internal Services Machine\n   IP      : 40.206.142.112\n   FILENAME: Int-data-15622\n   FILESIZE: 3 GigaQuads\n\nDestroy this data and all backups.\nSend a notice of completion to\ninternal@Excel Technology.net\n\nEND"
+    TranslationBody: "感谢您为Excel Technology工作。\n目标计算机数据：\n   位置：Interware Corp Internal Services Machine\n   IP：40.206.142.112\n   文件名：Int-data-15622\n   文件大小：3 GigaQuads\n\n销毁此数据及其所有备份。\n将完成通知发送至\ninternal@Excel Technology.net\n结束"
+
+  - key: original_mail_0083
+    Body: "Thank you for working for Focus Tech.\n\nTARGET COMPUTER DATA :\n   LOCATION: Biogenic Systems Internal Services Machine\n   IP      : 65.138.19.134\n   FILENAME: Bio-data-21289\n   FILESIZE: 2 GigaQuads\n\nDestroy this data and all backups.\nSend a notice of completion to\ninternal@Focus Tech.net\n\nEND"
+    TranslationBody: "感谢您为Focus Tech工作。\n目标计算机数据：\n   位置：Biogenic Systems内部服务机器\n   IP：65.138.19.134\n   文件名：Bio-data-21289\n   文件大小：2 GigaQuads\n\n销毁此数据及所有备份。\n完成后发送通知至\ninternal@Focus Tech.net\n结束"
+
+  - key: original_mail_0084
+    Body: "Thank you for working for Focus Tech.\n\nTARGET COMPUTER DATA :\n   LOCATION: Biogenic Systems Internal Services Machine\n   IP      : 65.138.19.134\n   FILENAME: Bio-data-83809\n   FILESIZE: 3 GigaQuads\n\nDestroy this data and all backups.\nSend a notice of completion to\ninternal@Focus Tech.net\n\nEND"
+    TranslationBody: "感谢您为Focus Tech工作。\n目标计算机数据：\n   位置：Biogenic Systems内部服务机器\n   IP：65.138.19.134\n   文件名：Bio-data-83809\n   文件大小：3 GigaQuads\n\n销毁此数据及所有备份。\n完成后发送通知至\ninternal@Focus Tech.net\n结束"
+
+  - key: original_mail_0085
+    Body: "Thank you for working for Focus Tech.\n\nTARGET COMPUTER DATA:\n   LOCATION: Excel Technology Internal Services Machine\n   IP      : 249.67.230.124\n   FILENAME: Exc-data-52195\n   FILESIZE: 3 GigaQuads\n\n\nReturn the file via email to\ninternal@Focus Tech.net\n\nEND"
+    TranslationBody: "感谢您为Focus Tech工作。\n目标计算机数据：\n   位置：Excel Technology内部服务机器\n   IP：249.67.230.124\n   文件名：Exc-data-52195\n   文件大小：3 GigaQuads\n\n通过电子邮件将文件发送至\ninternal@Focus Tech.net\n结束"
+
+  - key: original_mail_0086
+    Body: "Thank you for working for HighEnd Microsystems.\n\nTARGET COMPUTER DATA:\n   LOCATION: Broad Technology Internal Services Machine\n   IP      : 193.223.96.189\n   FILENAME: Bro-data-79225\n   FILESIZE: 3 GigaQuads\n\n\nReturn the file via email to\ninternal@HighEnd Microsystems.net\n\nEND"
+    TranslationBody: "感谢您为High\n结束 Microsystems工作。\n目标计算机数据：\n   位置：Broad Technology内部服务机器\n   IP：193.223.96.189\n   文件名：Bro-data-79225\n   文件大小：3 GigaQuads\n\n通过电子邮件将文件发送至\ninternal@High\n结束 Microsystems.net\n结束"
+
+  - key: original_mail_0087
+    Body: "Thank you for working for Interware Corp.\n\nTARGET COMPUTER DATA :\n   LOCATION: Excel Technology Internal Services Machine\n   IP      : 249.67.230.124\n   FILENAME: Exc-data-90004\n   FILESIZE: 3 GigaQuads\n\nDestroy this data and all backups.\nSend a notice of completion to\ninternal@Interware Corp.net\n\nEND"
+    TranslationBody: "感谢您为Interware Corp工作。\n目标计算机数据：\n   位置：Excel Technology内部服务机器\n   IP：249.67.230.124\n   文件名：Exc-data-90004\n   文件大小：3 GigaQuads\n\n销毁此数据及所有备份。\n完成后发送通知至\ninternal@Interware Corp.net\n结束"
+
+  - key: original_mail_0088
+    Body: "Thank you for working for Introversion Software.\n\nTARGET COMPUTER DATA:\n   LOCATION: Broad Technology Internal Services Machine\n   IP      : 193.223.96.189\n   FILENAME: Bro-data-94871\n   FILESIZE: 2 GigaQuads\n\n\nReturn the file via email to\ninternal@Introversion Software.net\n\nEND"
+    TranslationBody: "感谢您为Introversion Software工作。\n目标计算机数据：\n   位置：Broad Technology内部服务机器\n   IP：193.223.96.189\n   文件名：Bro-data-94871\n   文件大小：2 GigaQuads\n\n通过电子邮件将文件发送至\ninternal@Introversion Software.net\n结束"
+
+  - key: original_mail_0089
+    Body: "Thank you for working for Kronos Solutions.\n\nTARGET COMPUTER DATA :\n   LOCATION: Parametric Tech Internal Services Machine\n   IP      : 16.93.147.69\n   FILENAME: Par-data-11862\n   FILESIZE: 3 GigaQuads\n\nDestroy this data and all backups.\nSend a notice of completion to\ninternal@Kronos Solutions.net\n\nEND"
+    TranslationBody: "感谢您为Kronos Solutions工作。\n目标计算机数据：\n   位置：Parametric Tech Internal Services Machine\n   IP：16.93.147.69\n   文件名：Par-data-11862\n   文件大小：3 GigaQuads\n\n销毁此数据及其所有备份。\n将完成通知发送至\ninternal@Kronos Solutions.net\n结束"
+
+  - key: original_mail_0090
+    Body: "Thank you for working for Matrix Developments.\n\nTARGET COMPUTER DATA:\n   LOCATION: Gigabyte Technology Internal Services Machine\n   IP      : 232.59.23.178\n   FILENAME: Gig-data-37180\n   FILESIZE: 2 GigaQuads\n\n\nReturn the file via email to\ninternal@Matrix Developments.net\n\nEND"
+    TranslationBody: "感谢您为Matrix Developments工作。\n目标计算机数据：\n   位置：Gigabyte Technology Internal Services Machine\n   IP：232.59.23.178\n   文件名：Gig-data-37180\n   文件大小：2 GigaQuads\n\n通过电子邮件将文件返回至\ninternal@Matrix Developments.net\n结束"
+
+  - key: original_mail_0091
+    Body: "Thank you for working for Mirage Plc.\n\nTARGET COMPUTER DATA :\n   LOCATION: Biogenic Systems Internal Services Machine\n   IP      : 65.138.19.134\n   FILENAME: Bio-data-12326\n   FILESIZE: 3 GigaQuads\n\nDestroy this data and all backups.\nSend a notice of completion to\ninternal@Mirage Plc.net\n\nEND"
+    TranslationBody: "感谢您为Mirage Plc工作。\n目标计算机数据：\n   位置：Biogenic Systems Internal Services Machine\n   IP：65.138.19.134\n   文件名：Bio-data-12326\n   文件大小：3 GigaQuads\n\n销毁此数据及其所有备份。\n将完成通知发送至\ninternal@Mirage Plc.net\n结束"
+
+  - key: original_mail_0092
+    Body: "Thank you for working for Mirage Plc.\n\nTARGET COMPUTER DATA:\n   LOCATION: Biogenic Systems Internal Services Machine\n   IP      : 65.138.19.134\n   FILENAME: Bio-data-89729\n   FILESIZE: 3 GigaQuads\n\n\nReturn the file via email to\ninternal@Mirage Plc.net\n\nEND"
+    TranslationBody: "感谢您为Mirage Plc工作。\n目标计算机数据：\n   位置：Biogenic Systems Internal Services Machine\n   IP：65.138.19.134\n   文件名：Bio-data-89729\n   文件大小：3 GigaQuads\n\n通过电子邮件将文件返回至\ninternal@Mirage Plc.net\n结束"
+
+  - key: original_mail_0093
+    Body: "Thank you for working for Mirage Plc.\n\nTARGET COMPUTER DATA:\n   LOCATION: Broad Technology Internal Services Machine\n   IP      : 193.223.96.189\n   FILENAME: Bro-data-73411\n   FILESIZE: 3 GigaQuads\n\n\nReturn the file via email to\ninternal@Mirage Plc.net\n\nEND"
+    TranslationBody: "感谢您为Mirage Plc工作。\n目标计算机数据：\n   位置：Broad Technology Internal Services Machine\n   IP：193.223.96.189\n   文件名：Bro-data-73411\n   文件大小：3 GigaQuads\n\n通过电子邮件将文件返回至\ninternal@Mirage Plc.net\n结束"
+
+  - key: original_mail_0094
+    Body: "Thank you for working for NetworkEnergy Networks.\n\nTARGET COMPUTER DATA :\n   LOCATION: Excel Technology Internal Services Machine\n   IP      : 249.67.230.124\n   FILENAME: Exc-data-44535\n   FILESIZE: 2 GigaQuads\n\nDestroy this data and all backups.\nSend a notice of completion to\ninternal@NetworkEnergy Networks.net\n\nEND"
+    TranslationBody: "感谢您为NetworkEnergy Networks工作。\n目标计算机数据：\n   位置：Excel Technology Internal Services Machine\n   IP：249.67.230.124\n   文件名：Exc-data-44535\n   文件大小：2 GigaQuads\n\n销毁此数据及其所有备份。\n将完成通知发送至\ninternal@NetworkEnergy Networks.net\n结束"
+
+  - key: original_mail_0095
+    Body: "Thank you for working for OCP.\n\nTARGET COMPUTER DATA :\n   LOCATION: Broad Technology Internal Services Machine\n   IP      : 193.223.96.189\n   FILENAME: Bro-data-20584\n   FILESIZE: 2 GigaQuads\n\nDestroy this data and all backups.\nSend a notice of completion to\ninternal@OCP.net\n\nEND"
+    TranslationBody: "感谢您为OCP工作。\n目标计算机数据：\n   位置：Broad Technology Internal Services Machine\n   IP：193.223.96.189\n   文件名：Bro-data-20584\n   文件大小：2 GigaQuads\n\n销毁此数据及其所有备份。\n将完成通知发送至\ninternal@OCP.net\n结束"
+
+  - key: original_mail_0096
+    Body: "Thank you for working for Parametric Tech.\n\nTARGET COMPUTER DATA:\n   LOCATION: Broad Technology Internal Services Machine\n   IP      : 193.223.96.189\n   FILENAME: Bro-data-66902\n   FILESIZE: 2 GigaQuads\n\n\nReturn the file via email to\ninternal@Parametric Tech.net\n\nEND"
+    TranslationBody: "感谢您为Parametric Tech工作。\n目标计算机数据：\n   位置：Broad Technology Internal Services Machine\n   IP：193.223.96.189\n   文件名：Bro-data-66902\n   文件大小：2 GigaQuads\n\n通过电子邮件将文件返回至\ninternal@Parametric Tech.net\n结束"
+
+  - key: original_mail_0097
+    Body: "Thank you for working for Quadra Computers.\n\nTARGET COMPUTER DATA :\n   LOCATION: Broad Technology Internal Services Machine\n   IP      : 193.223.96.189\n   FILENAME: Bro-data-72651\n   FILESIZE: 2 GigaQuads\n\nDestroy this data and all backups.\nSend a notice of completion to\ninternal@Quadra Computers.net\n\nEND"
+    TranslationBody: "感谢您为Quadra Computers工作。\n目标计算机数据：\n   位置：Broad Technology Internal Services Machine\n   IP：193.223.96.189\n   文件名：Bro-data-72651\n   文件大小：2 GigaQuads\n\n销毁此数据及其所有备份。\n将完成通知发送至\ninternal@Quadra Computers.net\n结束"
+
+  - key: original_mail_0098
+    Body: "Thank you for working for Quadra Computers.\n\nTARGET COMPUTER DATA :\n   LOCATION: Interware Corp Internal Services Machine\n   IP      : 40.206.142.112\n   FILENAME: Int-data-87996\n   FILESIZE: 3 GigaQuads\n\nDestroy this data and all backups.\nSend a notice of completion to\ninternal@Quadra Computers.net\n\nEND"
+    TranslationBody: "感谢您为Quadra Computers工作。\n目标计算机数据：\n   位置：Interware Corp Internal Services Machine\n   IP：40.206.142.112\n   文件名：Int-data-87996\n   文件大小：3 GigaQuads\n\n销毁此数据及其所有备份。\n将完成通知发送至\ninternal@Quadra Computers.net\n结束"
+
+  - key: original_mail_0099
+    Body: "Thank you for working for Resonate Corp.\n\nTARGET COMPUTER DATA:\n   LOCATION: Excel Technology Internal Services Machine\n   IP      : 249.67.230.124\n   FILENAME: Exc-data-46561\n   FILESIZE: 2 GigaQuads\n\n\nReturn the file via email to\ninternal@Resonate Corp.net\n\nEND"
+    TranslationBody: "感谢您为Resonate Corp工作。\n目标计算机数据：\n   位置：Excel Technology Internal Services Machine\n   IP：249.67.230.124\n   文件名：Exc-data-46561\n   文件大小：2 GigaQuads\n\n通过电子邮件将文件返回至\ninternal@Resonate Corp.net\n结束"
+
+  - key: original_mail_0100
+    Body: "Thank you for working for Selective Inc.\n\nTARGET COMPUTER DATA :\n   LOCATION: Broad Technology Internal Services Machine\n   IP      : 193.223.96.189\n   FILENAME: Bro-data-39054\n   FILESIZE: 2 GigaQuads\n\nDestroy this data and all backups.\nSend a notice of completion to\ninternal@Selective Inc.net\n\nEND"
+    TranslationBody: "感谢您为Selective Inc工作。\n目标计算机数据：\n   位置：Broad Technology Internal Services Machine\n   IP：193.223.96.189\n   文件名：Bro-data-39054\n   文件大小：2 GigaQuads\n\n销毁此数据及其所有备份。\n将完成通知发送至\ninternal@Selective Inc.net\n结束"
+
+  - key: original_mail_0101
+    Body: "Thank you for working for Signal Developments.\n\nTARGET COMPUTER DATA:\n   LOCATION: Parametric Tech Internal Services Machine\n   IP      : 16.93.147.69\n   FILENAME: Par-data-59605\n   FILESIZE: 3 GigaQuads\n\n\nReturn the file via email to\ninternal@Signal Developments.net\n\nEND"
+    TranslationBody: "感谢您为Signal Developments工作。\n目标计算机数据：\n   位置：Parametric Tech Internal Services Machine\n   IP：16.93.147.69\n   文件名：Par-data-59605\n   文件大小：3 GigaQuads\n\n通过电子邮件将文件发送至\ninternal@Signal Developments.net\n结束"
+
+  - key: original_mail_0102
+    Body: "Thank you for working for Sync Inc.\n\nTARGET COMPUTER DATA :\n   LOCATION: Gigabyte Technology Internal Services Machine\n   IP      : 232.59.23.178\n   FILENAME: Gig-data-89662\n   FILESIZE: 3 GigaQuads\n\nDestroy this data and all backups.\nSend a notice of completion to\ninternal@Sync Inc.net\n\nEND"
+    TranslationBody: "感谢您为Sync Inc.工作。\n目标计算机数据：\n   位置：Gigabyte Technology Internal Services Machine\n   IP：232.59.23.178\n   文件名：Gig-data-89662\n   文件大小：3 GigaQuads\n\n销毁此数据及其所有备份。\n将完成通知发送至\ninternal@Sync Inc.net\n结束"
+
+  - key: original_mail_0103
+    Body: "Thank you for working for VirtuaNet Associates.\n\nTARGET COMPUTER DATA :\n   LOCATION: Parametric Tech Internal Services Machine\n   IP      : 16.93.147.69\n   FILENAME: Par-data-24307\n   FILESIZE: 2 GigaQuads\n\nDestroy this data and all backups.\nSend a notice of completion to\ninternal@VirtuaNet Associates.net\n\nEND"
+    TranslationBody: "感谢您为VirtuaNet Associates工作。\n目标计算机数据：\n   位置：Parametric Tech Internal Services Machine\n   IP：16.93.147.69\n   文件名：Par-data-24307\n   文件大小：2 GigaQuads\n\n销毁此数据及其所有备份。\n将完成通知发送至\ninternal@VirtuaNet Associates.net\n结束"
+
+  - key: original_mail_0104
+    Body: "Thank you for working for VirtuaNet Associates.\n\nTARGET COMPUTER DATA:\n   LOCATION: Adaptive Networks Internal Services Machine\n   IP      : 155.102.125.164\n   FILENAME: Ada-data-25162\n   FILESIZE: 3 GigaQuads\n\n\nReturn the file via email to\ninternal@VirtuaNet Associates.net\n\nEND"
+    TranslationBody: "感谢您为VirtuaNet Associates工作。\n目标计算机数据：\n   位置：Adaptive Networks Internal Services Machine\n   IP：155.102.125.164\n   文件名：Ada-data-25162\n   文件大小：3 GigaQuads\n\n通过电子邮件将文件发送至\ninternal@VirtuaNet Associates.net\n结束"
+
+  - key: original_mail_0105
+    Body: "Thank you for working for VirtuaNet Associates.\n\nTARGET COMPUTER DATA:\n   LOCATION: Interware Corp Internal Services Machine\n   IP      : 40.206.142.112\n   FILENAME: Int-data-87471\n   FILESIZE: 3 GigaQuads\n\n\nThe file will be encrypted.\n\nReturn the file via email to\ninternal@VirtuaNet Associates.net\n\nEND"
+    TranslationBody: "感谢您为VirtuaNet Associates工作。\n目标计算机数据：\n   位置：Interware Corp Internal Services Machine\n   IP：40.206.142.112\n   文件名：Int-data-87471\n   文件大小：3 GigaQuads\n\n文件将被加密。\n\n通过电子邮件将文件发送至\ninternal@VirtuaNet Associates.net\n结束"
+
+  - key: original_mail_0106
+    Body: "Thank you for working for Voxel Solutions.\n\nTARGET COMPUTER DATA :\n   LOCATION: Adaptive Networks Internal Services Machine\n   IP      : 155.102.125.164\n   FILENAME: Ada-data-92988\n   FILESIZE: 2 GigaQuads\n\nDestroy this data and all backups.\nSend a notice of completion to\ninternal@Voxel Solutions.net\n\nEND"
+    TranslationBody: "感谢您为Voxel Solutions工作。\n目标计算机数据：\n   位置：Adaptive Networks Internal Services Machine\n   IP：155.102.125.164\n   文件名：Ada-data-92988\n   文件大小：2 GigaQuads\n\n销毁此数据及其所有备份。\n将完成通知发送至\ninternal@Voxel Solutions.net\n结束"
+
+  - key: original_mail_0107
+    Body: "Thank you for working for Voxel Solutions.\n\nTARGET COMPUTER DATA :\n   LOCATION: Biogenic Systems Internal Services Machine\n   IP      : 65.138.19.134\n   FILENAME: Bio-data-98167\n   FILESIZE: 2 GigaQuads\n\nDestroy this data and all backups.\nSend a notice of completion to\ninternal@Voxel Solutions.net\n\nEND"
+    TranslationBody: "感谢您为 Voxel Solutions 工作。\n目标计算机数据：\n   位置：Biogenic Systems Internal Services Machine\n   IP：65.138.19.134\n   文件名：Bio-data-98167\n   文件大小：2 GigaQuads\n\n销毁此数据及所有备份。\n完成后请发送通知至\ninternal@Voxel Solutions.net\n结束"
+
+  - key: original_mail_0108
+    Body: "Thank you for working for Voxel Solutions.\n\nTARGET COMPUTER DATA:\n   LOCATION: Biogenic Systems Internal Services Machine\n   IP      : 65.138.19.134\n   FILENAME: Bio-data-52790\n   FILESIZE: 2 GigaQuads\n\n\nReturn the file via email to\ninternal@Voxel Solutions.net\n\nEND"
+    TranslationBody: "感谢您为 Voxel Solutions 工作。\n目标计算机数据：\n   位置：Biogenic Systems Internal Services Machine\n   IP：65.138.19.134\n   文件名：Bio-data-52790\n   文件大小：2 GigaQuads\n\n请将文件通过电子邮件发送至\ninternal@Voxel Solutions.net\n结束"
+
+  - key: original_mail_0109
+    Body: "Thank you for working for Worldwide Microsystems.\n\nTARGET COMPUTER DATA:\n   LOCATION: Parametric Tech Internal Services Machine\n   IP      : 16.93.147.69\n   FILENAME: Par-data-20215\n   FILESIZE: 2 GigaQuads\n\n\nReturn the file via email to\ninternal@Worldwide Microsystems.net\n\nEND"
+    TranslationBody: "感谢您为 Worldwide Microsystems 工作。\n目标计算机数据：\n   位置：Parametric Tech Internal Services Machine\n   IP：16.93.147.69\n   文件名：Par-data-20215\n   文件大小：2 GigaQuads\n\n请将文件通过电子邮件发送至\ninternal@Worldwide Microsystems.net\n结束"
+
+  - key: original_mail_0110
+    Body: "Uplink Corporation has deducted the standard monthly membership fee of 300 credits from you current account.\n\nWe are confident you will agree that this represents incredible value for money and wish you another successful and prosperous month with our organisation.\nThank you."
+    TranslationBody: "Uplink Corporation 已从您的当前账户中扣除标准月度会员费 300 信用点。\n\n我们相信您会同意这物超所值，并祝愿您在我们的组织中度过又一个成功和繁荣的月份。谢谢。"
+
+  - key: original_mail_0111
+    Body: "We are becoming tired of the competition provided by a rival firm and we have decided to put an end to their activities.\nBreak into their main computer system (IP below) and destroy ALL files on their system.\nIt would be in your interests to remove any traces of your actions, as the company will not be pleased when they discover what you have done.Once their loss is reported in the news, contact us for your compensation.\n\nTARGET COMPUTER : \nLOCATION: Action Tech Internal Services Machine\nIP      : 18.97.19"
+    TranslationBody: "我们对来自竞争对手的公司感到厌倦，决定终结他们的活动。侵入他们的主计算机系统（IP 见下）并销毁系统上的所有文件。建议您清除所有行动痕迹，因为公司发现后将不会高兴。一旦他们的损失出现在新闻中，请联系我们获取报酬。\n目标计算机：\n   位置：Action Tech Internal Services Machine\n   IP： 18.97.19"
+
+  - key: original_mail_0112
+    Body: "We are becoming tired of the competition provided by a rival firm and we have decided to put an end to their activities.\nBreak into their main computer system (IP below) and destroy ALL files on their system.\nIt would be in your interests to remove any traces of your actions, as the company will not be pleased when they discover what you have done.Once their loss is reported in the news, contact us for your compensation.\n\nTARGET COMPUTER : \nLOCATION: Adaptive Networks Central Mainframe\nIP      : 54.192.146"
+    TranslationBody: "我们对竞争对手的竞争感到厌倦，决定终结他们的活动。\n入侵他们的主计算机系统（IP 见下方）并摧毁其系统上的所有文件。\n为了你的利益，请清除所有行动痕迹，因为公司发现后不会高兴。一旦他们的损失在新闻中被报道，请联系我们获取报酬。\n目标计算机：\n   位置：Adaptive Networks Central Mainframe\n   IP：54.192.146"
+
+  - key: original_mail_0113
+    Body: "We are becoming tired of the competition provided by a rival firm and we have decided to put an end to their activities.\nBreak into their main computer system (IP below) and destroy ALL files on their system.\nIt would be in your interests to remove any traces of your actions, as the company will not be pleased when they discover what you have done.Once their loss is reported in the news, contact us for your compensation.\n\nTARGET COMPUTER : \nLOCATION: Evolution Microsystems Central Mainframe\nIP      : 245.1"
+    TranslationBody: "我们对竞争对手的竞争感到厌倦，决定终结他们的活动。\n入侵他们的主计算机系统（IP 见下方）并摧毁其系统上的所有文件。\n为了你的利益，请清除所有行动痕迹，因为公司发现后不会高兴。一旦他们的损失在新闻中被报道，请联系我们获取报酬。\n目标计算机：\n   位置：Evolution Microsystems Central Mainframe\n   IP：245.1"
+
+  - key: original_mail_0114
+    Body: "We are becoming tired of the competition provided by a rival firm and we have decided to put an end to their activities.\nBreak into their main computer system (IP below) and destroy ALL files on their system.\nIt would be in your interests to remove any traces of your actions, as the company will not be pleased when they discover what you have done.Once their loss is reported in the news, contact us for your compensation.\n\nTARGET COMPUTER : \nLOCATION: Sync Inc Local Area Network\nIP      : 245.133.246.25\n\nSe"
+    TranslationBody: "我们对竞争对手的竞争感到厌倦，决定终结他们的活动。\n入侵他们的主计算机系统（IP 见下方）并摧毁其系统上的所有文件。\n为了你的利益，请清除所有行动痕迹，因为公司发现后不会高兴。一旦他们的损失在新闻中被报道，请联系我们获取报酬。\n目标计算机：\n   位置：Sync Inc Local Area Network\n   IP：245.133.246.25\n\nSe"
+
+  - key: original_mail_0115
+    Body: "We are in direct competition with another rival sales system and wish to bring our conflict to a quick end.  Break into their primary sales system shown below and delete all files on their computer.\nIt would be in your interests to remove any traces of your actions, as the company will not be pleased when they discover what you have done.Once their loss is reported in the news, contact us for your compensation.\n\nTARGET COMPUTER : \nLOCATION: Biogenic Systems Internal Services Machine\nIP      : 65.138.19.134"
+    TranslationBody: "我们正与另一个竞争销售系统直接对抗，希望迅速\n结束冲突。入侵下面显示的主销售系统，并删除其计算机上的所有文件。\n建议你清除所有行动痕迹，因为公司发现后不会高兴。一旦他们的损失在新闻中报道，请联系我们领取报酬。\n目标计算机：\n   位置：Biogenic Systems Internal Services Machine\n   IP：65.138.19.134"
+
+  - key: original_mail_0116
+    Body: "We are in direct competition with another rival sales system and wish to bring our conflict to a quick end.  Break into their primary sales system shown below and delete all files on their computer.\nIt would be in your interests to remove any traces of your actions, as the company will not be pleased when they discover what you have done.Once their loss is reported in the news, contact us for your compensation.\n\nTARGET COMPUTER : \nLOCATION: Eclipse Corporation Internal Services Machine\nIP      : 89.67.82.9"
+    TranslationBody: "我们正与另一个竞争销售系统直接对抗，希望迅速\n结束冲突。入侵下面显示的主销售系统，并删除其计算机上的所有文件。\n建议你清除所有行动痕迹，因为公司发现后不会高兴。一旦他们的损失在新闻中报道，请联系我们领取报酬。\n目标计算机：\n   位置：Eclipse Corporation Internal Services Machine\n   IP：89.67.82.9"
+
+  - key: original_mail_0117
+    Body: "We are in direct competition with another rival sales system and wish to bring our conflict to a quick end.  Break into their primary sales system shown below and delete all files on their computer.\nIt would be in your interests to remove any traces of your actions, as the company will not be pleased when they discover what you have done.Once their loss is reported in the news, contact us for your compensation.\n\nTARGET COMPUTER : \nLOCATION: Excel Technology Local Area Network\nIP      : 199.165.85.63\n\nSend "
+    TranslationBody: "我们正与另一个竞争销售系统直接对抗，希望迅速\n结束冲突。入侵下面显示的主销售系统，并删除其计算机上的所有文件。\n建议你清除所有行动痕迹，因为公司发现后不会高兴。一旦他们的损失在新闻中报道，请联系我们领取报酬。\n目标计算机：\n   位置：Excel Technology Local Area Network\n   IP：199.165.85.63\n\n发送"
+
+  - key: original_mail_0118
+    Body: "We are in direct competition with another rival sales system and wish to bring our conflict to a quick end.  Break into their primary sales system shown below and delete all files on their computer.\nIt would be in your interests to remove any traces of your actions, as the company will not be pleased when they discover what you have done.Once their loss is reported in the news, contact us for your compensation.\n\nTARGET COMPUTER : \nLOCATION: Expert Labs Central Mainframe\nIP      : 229.44.146.117\n\nSend a not"
+    TranslationBody: "我们正与另一个竞争销售系统直接对抗，希望迅速\n结束冲突。入侵下面显示的主销售系统，并删除其计算机上的所有文件。\n建议你清除所有行动痕迹，因为公司发现后不会高兴。一旦他们的损失在新闻中报道，请联系我们领取报酬。\n目标计算机：\n   位置：Expert Labs Central Mainframe\n   IP：229.44.146.117\n\n发送通知"
+
+  - key: original_mail_0119
+    Body: "We are in direct competition with another rival sales system and wish to bring our conflict to a quick end.  Break into their primary sales system shown below and delete all files on their computer.\nIt would be in your interests to remove any traces of your actions, as the company will not be pleased when they discover what you have done.Once their loss is reported in the news, contact us for your compensation.\n\nTARGET COMPUTER : \nLOCATION: HighEnd Microsystems Internal Services Machine\nIP      : 0.219.151"
+    TranslationBody: "我们正与另一个竞争销售系统直接对抗，希望迅速\n结束冲突。入侵下面显示的主销售系统，并删除其计算机上的所有文件。\n建议你清除所有行动痕迹，因为公司发现后不会高兴。一旦他们的损失在新闻中报道，请联系我们领取报酬。\n目标计算机：\n   位置：High\n结束 Microsystems Internal Services Machine\n   IP：0.219.151"
+
+  - key: original_mail_0120
+    Body: "We are in direct competition with another rival sales system and wish to bring our conflict to a quick end.  Break into their primary sales system shown below and delete all files on their computer.\nIt would be in your interests to remove any traces of your actions, as the company will not be pleased when they discover what you have done.Once their loss is reported in the news, contact us for your compensation.\n\nTARGET COMPUTER : \nLOCATION: Mirage Plc Central Mainframe\nIP      : 17.76.3.20\n\nSend a notice o"
+    TranslationBody: "我们正与另一个竞争销售系统直接对抗，希望迅速\n结束冲突。入侵下面显示的主销售系统，并删除其计算机上的所有文件。\n建议你清除所有行动痕迹，因为公司发现后不会高兴。一旦他们的损失在新闻中报道，请联系我们领取报酬。\n目标计算机：\n   位置：Mirage Plc Central Mainframe\n   IP：17.76.3.20\n\n发送通知"

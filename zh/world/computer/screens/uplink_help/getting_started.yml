@@ -1,0 +1,90 @@
+entries:
+  - key: GettingStarted
+    Menu: Getting Started
+    TranslationMenu: "新手入门"
+    MenuTip: If you're new to this, you should read this section
+    TranslationMenuTip: "如果你是新手，请阅读本节内容"
+    Subtitle: Help/Getting Started
+    TranslationSubtitle: "新手入门"
+
+  - key: Intro
+    Menu: Introduction
+    TranslationMenu: "介绍"
+    MenuTip: What this section is about
+    TranslationMenuTip: "本节内容介绍"
+    MainTitle: Gateway Computers
+    Subtitle: Help/Getting Started/Introduction
+    Text: "This section of the help documents is designed to help new Uplink Agents with their first few hours online.\n\nWe will start with the Uplink Test Mission. You will notice this mission has already been given to you (it is given to all new agents) and you can"
+    TranslationText: "本节帮助文档旨在帮助新手Uplink黑客度过他们的前几个小时在线时光。我们将从Uplink测试任务开始。\n\n如果你已经完成了教程，这个任务会被分配给你，你可以通过点击屏幕左下角的待办事项列表，然后点击右侧的任务来查看详细信息。\n\n这个任务是测试自己对抗真实计算机防御的完美机会，而不会冒着入狱的风险。\n\n我们将介绍所需的基本设备、如何完成任务以及如何获取更多任务。"
+
+  - key: Tools
+    Menu: Basic tools
+    TranslationMenu: "基本工具"
+    MenuTip: Information on the first software tools to buy
+    TranslationMenuTip: "有关购买首批软件工具的推荐"
+    MainTitle: Gateway Computers
+    TranslationMainTitle: "网关计算机"
+    Subtitle: Help/Getting Started/Basic Tools
+    TranslationSubtitle: "帮助/入门/基本工具"
+    Text: "The basic tools that you will require for the Uplink Test mission will also be required for almost every other type of mission, so you will not be wasting your money when you buy these. We recommend you purchase these tools immediately as they will be ess"
+    TranslationText: "你在Uplink测试任务中需要用到的基础工具，几乎在所有类型的任务中都会用到，所以购买这些工具绝不会浪费金钱。\n\n我们建议你立即购买这些工具，因为它们非常重要。\n\nPassword_Breaker（密码破解器，V1.0）——用于突破密码保护界面。 \n\nLog_Deleter（日志清除器，V1.0）——用于清除你的操作痕迹。 \n\nTrace_Tracker（追踪监控器，V2.0）——用于监控你的通信线路，让你知道何时会被追踪。\n\n我们推荐新手使用 2.0 版本，因为它会显示你的连接被追踪的百分比。\n\n你可以用初始贷款在本网站的“软件销售”板块购买所有这些工具。"
+
+  - key: Connection
+    Menu: The Connection
+    TranslationMenu: "连接"
+    MenuTip: Information on opening a connection to a target
+    TranslationMenuTip: "有关如何连接到目标计算机的信息"
+    MainTitle: Gateway Computers
+    TranslationMainTitle: "网关计算机"
+    Subtitle: Help/Getting Started/The Connection
+    TranslationSubtitle: "帮助/入门/连接"
+    Text: "The Uplink Test Mission requires you to connect to the Uplink Test Machine and steal a file. You should not connect directly to it - they would be able to trace you very quickly. Instead, you should bounce our call around the world.\nOpen the Communication"
+    TranslationText: "Uplink测试任务要求你连接到Uplink测试机并窃取一个文件。你不应该直接连接到它，他们会很快追踪到你。相反，你应该让你的连接在全球范围内多次跳转。通过点击右上角的世界地图打开通信地图。点击几个其他节点进行跳转。\n\n在连接到 Uplink 测试机之前，至少经过三个其他节点。然后点击“连接”按钮，连接到目标计算机。现在是启动你的TraceTracker（点击左下角的软件菜单）的好时机。这个工具会告诉你是否正在被追踪。一旦你开始黑入，对方会在几分钟内追踪到你并切断你的连接。在现实世界中，这会让你陷入麻烦。"
+
+  - key: Breaking
+    Menu: Password Breaking
+    TranslationMenu: "密码破解"
+    MenuTip: Information on breaking the opening password
+    TranslationMenuTip: "有关破解开机密码的信息"
+    MainTitle: Gateway Computers
+    TranslationMainTitle: "网关计算机"
+    Subtitle: Help/Getting Started/Password breaking
+    TranslationSubtitle: "帮助/入门/密码破解"
+    Text: "Once connected to the Uplink Test Machine, you will see the main log in screen. Since you do not have security clearance to use this machine, you will need to hack through this screen. Passwords can be broken in one of two ways - either using a dictionary"
+    TranslationText: "连接到Uplink测试机后，你会看到主登录界面。\n\n由于你没有该机器的安全权限，需要通过破解该界面进入。密码有两种破解方式：一种是使用字典攻击工具（会尝试所有英文单词）另一种是使用密码破解器，虽然耗时更长，但可以破解非英文单词的密码。运行你的密码破解器并选中密码输入框。大约10秒后（因为安全性较低）密码就会被破解，同时对方会立即开始追踪你。"
+
+  - key: Stealing
+    Menu: Stealing
+    TranslationMenu: "窃取"
+    MenuTip: Information on stealing the files you need
+    TranslationMenuTip: "有关窃取所需文件的信息"
+    MainTitle: Gateway Computers
+    TranslationMainTitle: "网关计算机"
+    Subtitle: Help/Getting Started/Stealing the file
+    TranslationSubtitle: "帮助/入门/窃取文件"
+    Text: "Once you are in the system, you should have no trouble accessing the file server and downloading the file you need. (Just right-click on the file 'uplink test data' and select download, to copy it into your memory banks). In many cases this might not be s"
+    TranslationText: "一旦你进入系统，就可以轻松访问文件服务器并下载所需文件（只需右键单击文件'uplink test data'并选择下载，将其复制到你的储存中）。\n\n在许多情况下，这可能不会那么简单，你可能会发现防火墙或代理系统正在运行，这将阻止你轻松复制文件。你将逐渐学会如何绕过这些限制。一旦你获得了文件，请尽快断开与系统的连接。现在你可以将其发送给雇主（通过点击任务屏幕中的“回复”）并收到你的报酬，在这种情况下，报酬为零（毕竟这只是一个测试任务）。"
+
+  - key: Hiding
+    Menu: Hide
+    TranslationMenu: "隐藏"
+    MenuTip: Information on covering your tracks
+    TranslationMenuTip: "有关隐藏你的踪迹的信息"
+    MainTitle: Gateway Computers
+    TranslationMainTitle: "网关计算机"
+    Subtitle: Help/Getting Started/Covering your tracks
+    TranslationSubtitle: "帮助/入门/隐藏踪迹"
+    Text: "The final step in any hack is to cover your tracks. Access the log banks and run your log deleter. Remember to keep an eye on the trace tracker. Locate the logs that you have created from your actions (especially the ones that detail where your connection"
+    TranslationText: "任何黑客攻击的最后一步都是隐藏自己的踪迹。访问日志库并运行日志清除器。记得关注追踪监控器。找到你在操作中创建的日志（尤其是那些详细记录你连接来源的日志），并将日志清除器指向它们。日志将被删除，但会留下明显的标记。更高级版本的日志清除器可以更好地隐藏你的踪迹，但目前这已经足够了。\n\n在现实世界中，你可能不会删除目标机器上的日志 - 你没有时间。相反，你会通过一个你有管理员权限的系统来跳转连接。在黑客攻击后，你会连接到那个系统并安全地删除那些日志，从而打破你和目标之间的日志链。"
+
+  - key: Missions
+    Menu: Missions
+    TranslationMenu: "任务"
+    MenuTip: Information on getting new mission contracts
+    TranslationMenuTip: "有关获取新任务合同的信息"
+    MainTitle: Gateway Computers
+    TranslationMainTitle: "网关计算机"
+    Subtitle: Help/Getting Started/Future missions
+    TranslationSubtitle: "帮助/入门/未来任务"
+    Text: "The Uplink test mission is the easiest mission you will ever attempt. Once you feel good enough, connect to the Uplink Internal Services Machine and go to the Missions section. You will see some missions that are already available. You may be able to auto"
+    TranslationText: "Uplink测试任务是你将尝试过的最简单的任务。一旦你感觉足够自信，连接到Uplink内部服务机并进入任务部分。你会看到一些已经可用的任务。你可能能够自动接受其中一些任务，而其他任务则需要联系雇主才能接受。随着你的评级提高越来越多的任务将出现在这里。\n\n你会发现，在尝试更复杂的任务之前，你需要升级你的硬件和软件。"

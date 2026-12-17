@@ -1,0 +1,20 @@
+# Generated from UplinkOS.exe string concatenation sites.
+# Fill TranslationText/TranslationBody and keep {argN} placeholders.
+entries:
+  - key: mail_dyn_0001
+    # Function: FUN_00537c80 @ 0x537C80
+    # Source: interface\\localinterface\\email_interface.cpp
+    Body: "DArray::GetData called, referenced unused data.  (Index = {arg1}{arg2}"
+    TranslationBody: "DArray::GetData被调用，引用了未使用的数据。（索引 = {arg1}{arg2}）"
+    # Args:
+    #   arg1: iVar7
+    #   arg2: &DAT_00740fc0
+
+  - key: mail_dyn_0002
+    # Function: FUN_005387a0 @ 0x5387A0
+    # Source: interface\\localinterface\\email_interface.cpp
+    Body: "RE your email\n{arg1}{arg2}"
+    TranslationBody: "回复你的邮件\n{arg1}{arg2}"
+    # Args:
+    #   arg1: &DAT_00745780
+    #   arg2: uVar8

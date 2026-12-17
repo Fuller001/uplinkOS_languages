@@ -1,0 +1,46 @@
+entries:
+  - key: UplinkLogin
+    Subtitle: Internal Services System
+    TranslationSubtitle: "内部服务系统"
+
+  - key: MainMenu
+    Subtitle: Internal Services Main Menu
+    TranslationSubtitle: "内部服务主菜单"
+
+  - key: News
+    Menu: News Server
+    TranslationMenu: "新闻服务器"
+    MenuTip: "Read the latest news"
+    TranslationMenuTip: "阅读最新新闻"
+    Subtitle: News server
+    TranslationSubtitle: "新闻服务器"
+
+  - key: MissionList
+    Menu: Mission list
+    TranslationMenu: "任务列表"
+    MenuTip: View a list of available missions
+    TranslationMenuTip: "查看可用任务列表"
+
+  - key: AppUpgrade
+    Menu: App upgrades
+    TranslationMenu: "应用程序升级"
+    MenuTip: Buy new Apps
+    TranslationMenuTip: "购买新应用程序"
+
+  - key: HardwareUpgrade
+    Menu: Hardware upgrades
+    TranslationMenu: "硬件升级"
+    MenuTip: Buy new Hardware
+    TranslationMenuTip: "购买新硬件"
+
+  - key: Ranking
+    Menu: Rankings
+    TranslationMenu: "排名"
+    MenuTip: View the scores of the finest Uplink agents
+    TranslationMenuTip: "查看最优秀的Uplink排名的分数"
+
+  - key: GatewayUpgrade
+    Menu: Gateway upgrades
+    TranslationMenu: "网关升级"
+    MenuTip: Exchange your Gateway computer for a better model
+    TranslationMenuTip: "将你的网关计算机换成更好的型号"

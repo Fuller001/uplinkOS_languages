@@ -1,0 +1,96 @@
+
+entries:
+
+  - key: Connections
+    Menu: "Secure connections"
+    TranslationMenu: "安全连接"
+    MenuTip: "Info on establishing secure, untraceable connections"
+    TranslationMenuTip: "如何建立安全且不可追踪的连接"
+    MainTitle: "{{ owner_name }} Help"
+    TranslationMainTitle: "{{ owner_name }} 帮助"
+    Subtitle: "Help/Secure Connections"
+    TranslationSubtitle: "帮助/安全连接"
+
+  - key: Intro
+    Menu: "Introduction"
+    TranslationMenu: "简介"
+    MenuTip: "Introduction"
+    TranslationMenuTip: "简介"
+    MainTitle: "Secure connections"
+    TranslationMainTitle: "安全连接"
+    Subtitle: "Help/Gateway Computers/Introduction"
+    TranslationSubtitle: "帮助/安全连接/简介"
+    Text: "When you connect to a computer from your links screen, a direct connection is established between  your Gateway and the computer. This type of connection is very easy to trace back to your Gateway. If a connection is traced back to your Gateway, you will receive blame for the crime and risk legal action.\n\nThis section of the help files will teach you to establish safe connections that cannot be traced back to you."
+    TranslationText: "当你在链接界面连接到一台计算机时，会在你的网关和目标计算机之间建立直接连接。这种连接非常容易被追踪到你的网关。如果连接被追踪到你的网关，你将为此犯罪负责并面临法律风险。\n\n本节帮助文件将教你如何建立无法被追踪到你的安全连接。"
+
+  - key: Bounce
+    Menu: "Call bouncing"
+    TranslationMenu: "多重跳转"
+    MenuTip: "Info on routing your call through multiple servers"
+    TranslationMenuTip: "如何通过多台服务器转发你的连接"
+    MainTitle: "Secure Connections"
+    TranslationMainTitle: "安全连接"
+    Subtitle: "Help/Secure Connections/Call bouncing"
+    TranslationSubtitle: "帮助/安全连接/多重跳转"
+    Text: "The first step in establishing a secure untracable connection is to route your connection through multiple servers all over the world. In order to trace you, the agents on the target machine will be forced to trace each link individually, which takes time. They will get you eventually, but it will take much longer and you will have warning before they finally get back to you.\n\nCall bouncing can be set up from the main map screen - simply click on each location to route the call through, clicking finally on the target as the final node in the chain. Then click on the connect button to establish the connection."
+    TranslationText: "建立安全且不可追踪连接的第一步，是让你的连接经过世界各地的多台服务器。这样，目标机器上的追踪者必须逐一追查每一跳，这会花费大量时间。他们最终可能还是会追到你，但过程会慢得多，你也会提前收到警告。\n\n你可以在主地图界面设置多重跳转——只需依次点击每个要经过的节点，最后点击目标作为链路的终点。然后点击连接按钮即可建立连接。"
+
+  - key: Active
+    Menu: "Active Traces"
+    TranslationMenu: "主动追踪"
+    MenuTip: "Info on the Active Traces that can be employed to track you"
+    TranslationMenuTip: "可用于追踪你的主动追踪方式"
+    MainTitle: "Secure Connections"
+    TranslationMainTitle: "安全连接"
+    Subtitle: "Help/Secure Connections/Active traces"
+    TranslationSubtitle: "帮助/安全连接/主动追踪"
+    Text: "Whenever you begin to act suspiciously, the target machine will begin to trace you. Many computers are running security software which begins a trace on certain key actions - such as trying hundreds of passwords very fast (eg a Dictionary Hacker), deleting logs or use of the admin account.\n\nWhilst you are connected you will be traced with an Active Trace - the agents on the target machine trace the physical lines that you are using. This method can result in a trace back to your Gateway in as little as one minute. You can see an active trace as it happens on your mini-map, which should provide ample warning before the trace completes. You are strongly advised to disconnect before an active trace is completed."
+    TranslationText: "每当你有可疑行为时，目标机器就会开始追踪你。\n\n许多计算机运行着安全软件，会在某些关键操作时启动追踪——比如快速尝试大量密码（如字典攻击）、删除日志或使用管理员账户。\n\n只要你保持连接，就会被主动追踪——目标机器上的追踪者会追查你所用的物理线路。这种方式最快一分钟内就能追踪到你的网关。你可以用 Trace_Tracker 工具看到主动追踪的进度。这通常能提供足够的预警。强烈建议你在主动追踪完成前断开连接。"
+
+  - key: Passive
+    Menu: "Passive Traces"
+    TranslationMenu: "被动追踪"
+    MenuTip: "Info on the Passive Traces that can be employed to track you"
+    TranslationMenuTip: "可用于追踪你的被动追踪方式"
+    MainTitle: "Secure Connections"
+    TranslationMainTitle: "安全连接"
+    Subtitle: "Help/Secure Connections/Passive traces"
+    TranslationSubtitle: "帮助/安全连接/被动追踪"
+    Text: "Whenever you use call bouncing to connect to a computer, you will leave logs behind on each computer used. Normally this is not a problem, but this information can be used against you. If you disconnect before an active trace has completed, the company that owned that computer may begin a Passive Trace.\n\nThey will dig up any logs left by you and trace you that way. It can take longer - usually several hours, but the results can be just as severe. Because of this, you should make every effort to delete the logs you leave.\n\nYou never need to delete all the logs on every system you bounce through. Deleting the logs on one system will be sufficient to break the chain and prevent traces from proceding."
+    TranslationText: "每当你用多重跳转连接到一台计算机时，你会在每台中转机上留下日志。通常这不是问题，但这些信息可能被用来对付你。如果你在主动追踪完成前断开连接，目标公司可能会启动被动追踪程序来追踪你。\n\n他们会查找你留下的所有日志并据此追踪你。这可能需要更长时间（通常数小时），但后果同样严重。因此，你应尽量删除自己留下的日志。\n\n你无需在每台中转机上都删除日志——只需在一台机器上删除即可打断追踪链路，阻止追踪继续。"
+
+  - key: Tracking
+    Menu: "Trace tracking"
+    TranslationMenu: "追踪监控"
+    MenuTip: "Info on ways to monitor traces on your connection"
+    TranslationMenuTip: "如何监控你连接上的追踪"
+    MainTitle: "Secure Connections"
+    TranslationMainTitle: "安全连接"
+    Subtitle: "Help/Secure Connections/Trace tracking"
+    TranslationSubtitle: "帮助/安全连接/追踪监控"
+    Text: "Whilst you are hacking, it is inevitable that people will attempt to trace you. It is very important that you avoid being traced - this of course requires that you know how close you are to being traced at any point.\n\nIf you purchase the relevent HUD upgrade (from the App Upgrades screen), the mini-map will show you the progress of any Active Traces visually. You can also purchase software such as the Trace Tracker which will sit in the corner of your screen and will report on the progress of any active traces. Some later versions even report the time you have remaining before you are traced. "
+    TranslationText: "在你黑入系统时，别人试图追踪你是不可避免的。避免被追踪非常重要——这要求你随时了解自己距离被追踪还有多远。\n\n如果你购买了相关 HUD 升级（在软件销售界面可以购买）。小地图会直观显示主动追踪的进度。\n\n你还可以购买 Trace Tracker 等软件，它会在屏幕角落显示主动追踪的进度，有些版本甚至会显示你被追踪前剩余的时间。"
+
+  - key: ActiveTips
+    Menu: "Active Tips"
+    TranslationMenu: "主动防追踪技巧"
+    MenuTip: "How to avoid being traced by active traces"
+    TranslationMenuTip: "如何避免被主动追踪"
+    MainTitle: "Secure Connections"
+    TranslationMainTitle: "安全连接"
+    Subtitle: "Help/Secure Connections/Active Tips"
+    TranslationSubtitle: "帮助/安全连接/主动防追踪技巧"
+    Text: "There are several important points to keep in mind when setting up connections. If done correctly, you can give yourself the extra few seconds need to get the job done without being caught.\n\nFirstly, bouncing through a random computer will not work against any reasonably secure system. They will be able to trace through that link in seconds.\nIf you bounce through a system that you have already compromised, and have an access account available, the trace will take much longer.\nIf you bounce through a system on which you have Admin access, the trace will take longer still.\nIn general, the higher security the system you bounce through, the longer it will take to trace through that link.\n\nIt is worth keeping in mind that you can lose your username and password login on a system if you route through it too many times."
+    TranslationText: "设置连接时有几点很重要，如果做得好，可以为你争取到完成任务所需的宝贵几秒。\n\n首先，随便选一台机器作为跳板对安全系统几乎无效，它们会在几秒内被主动追踪穿透。\n\n如果你通过有账户的机器跳转，追踪会慢很多。\n\n如果你通过有管理员权限的机器跳转，追踪会更慢。\n\n一般来说，跳板机器安全性越高，追踪所需时间越长。\n\n如果你多次通过同一台机器跳转，可能会丢失该系统的用户名和密码。"
+
+  - key: PassiveTips
+    Menu: "Passive Tips"
+    TranslationMenu: "被动防追踪技巧"
+    MenuTip: "How to avoid being traced by passive traces"
+    TranslationMenuTip: "如何避免被被动追踪"
+    MainTitle: "Secure Connections"
+    TranslationMainTitle: "安全连接"
+    Subtitle: "Help/Secure Connections/Passive Tips"
+    TranslationSubtitle: "帮助/安全连接/被动防追踪技巧"
+    Text: "There are several methods of preventing Passive traces from coming back to you. Here are some suggestions. \nFirst, it is best to delete any logs left behind on the target machine. This is not always possible though, (you may be forced to disconnect quickly) and it is not always successful.\n\nIf you can establish one link in the chain on a computer that you can access easily, you can erase the logs on that machine after every call bounce. This requires admin access on a low security system. Academic systems are ideal for this due to the low consequence if caught.\n\nAnother common trick is to route through a financial or government system. These companies are typically very resistive to opening their logs to other agents, due to the sensitivity of their data. "
+    TranslationText: "有几种方法可以防止被动追踪。这里有一些建议：\n\n首先，最好删除目标机上留下的所有日志。但有时你可能需要迅速断开（时间不够了），或者删除日志并不总是成功。\n\n如果你能在一台易于访问的机器上建立一跳，每次跳转后都能删除那台机器上的日志。要访问日志区需要管理员权限。学术系统和其他低级系统很适合做跳板，因为即使被抓后果也较轻。\n\n另一个常用技巧是通过金融或政府系统跳转。这些单位因为数据敏感问题通常极不愿意向他人开放日志。"

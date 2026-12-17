@@ -1,0 +1,35 @@
+entries:
+
+  - key: Welcome
+    Subtitle: "InterNet Information Center"
+    TranslationSubtitle: "互联网信息中心"
+    Text: "Welcome to the Internet Information Center.\n\nUse of this service is free and open to all."
+    TranslationText: "欢迎来到互联网信息中心。\n\n本服务免费向所有人开放。"
+  - key: MainMenu
+    Menu: "Exit"
+    TranslationMenu: "退出"
+    MenuTip: "Return to the main menu"
+    TranslationMenuTip: "返回主菜单"
+    Subtitle: "Main menu"
+    TranslationSubtitle: "主菜单"
+  - key: Links
+    Menu: "Browse/Search"
+    TranslationMenu: "浏览/搜索"
+    MenuTip: "Click here to use a list of all known IP's"
+    TranslationMenuTip: "点击这里使用所有公共 IP 的列表"
+    Subtitle: "Search list"
+    TranslationSubtitle: "搜索列表"
+  - key: AdminAuth
+    Menu: "Admin"
+    TranslationMenu: "管理员"
+    MenuTip: "Click here to modify the database"
+    TranslationMenuTip: "点击这里修改数据库"
+    Subtitle: "Password authorisation required"
+    TranslationSubtitle: "需要密码授权"
+  - key: Logs
+    Menu: "Access Logs"
+    TranslationMenu: "访问日志"
+    MenuTip: "Click here to view access logs"
+    TranslationMenuTip: "点击这里查看访问日志"
+    Subtitle: "Log Screen"
+    TranslationSubtitle: "日志屏幕"

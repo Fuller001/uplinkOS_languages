@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "language": "zh",
+  "files": {
+    "generated/dynamic_templates/generator_dynamic_templates.yml": "0f4259e232b8e71bca17b0f796757cbd8f2aa82cccd018d36d6615bca084c04d",
+    "generated/dynamic_templates/mail_dynamic_templates.yml": "f13d31192acf8627d2c63cf73c9e10875bb9832d12cb96f9c64efd05a86f5202",
+    "generated/dynamic_templates/misc_dynamic_templates.yml": "389f440104f728760b8fd1f2288d7623c6b5611002bf57afa1f1b5ea93c8e049",
+    "generated/dynamic_templates/mission_dynamic_templates.yml": "4cf917892e89475c4c9e78b88915fb5186276d80a07230f36bf59c0f81efffe8",
+    "generated/dynamic_templates/news_dynamic_templates.yml": "6e651ec43b4a1065b117039b73576ff90ffbfdaa69239f95bc05d0c1f58c1f7e",
+    "generated/dynamic_templates/runtime_news_templates.yml": "551f587ac9fa77a25c9f5bb4fc0a491de707c6c3d48fb619a370eed91e809afb",
+    "generated/original_buttons.yml": "7ba73802d919ee20aaa2f840ab93b79bfd60dc5f8d0d90c039fcbbd6e3594e82",
+    "generated/original_main_titles.yml": "8cd1d7512eca09d1fe88032a0716b2a862d75892dd0f4f58c33844823aac685a",
+    "generated/original_screens.yml": "adbb3b8ad51907d123cf61b372abd31dabbb1400c6e5ae48f88f170a26fb8b59",
+    "generated/original_texts.yml": "f811f378155e2dbc673ad9e38e64d852457f96c08edea714ebae92f5835e4993",
+    "generated/original_titles.yml": "e55337a32407d5f37e4a52c7b7945679426c24eb9bb9a6cc03989d4d8fc0b0ee",
+    "mission/agent/newAgent.yml": "75a060d134c6c5d1ecb6a42591b5d7a9adcdc08c1f637bd17d01164040eb77d1",
+    "mission/generated/original_mail.yml": "e1f2c9a1e42eb5ae8dedd3e2cc8bcdb62c033c046c907f12dfcc4ea5c761f15f",
+    "mission/special/test_mission.yml": "2ea139ede8277f4542e1d51cdb0dd2b527bf5c929ac792fd8ba8983232dfc292",
+    "world/computer/screens/internic.yml": "621724768e32adf000a6411e6afd40c1398cdd617cf3420eac0419da28f4d334",
+    "world/computer/screens/software_store.yml": "5b6aad853ed58812634f83a8ca756558deeb18d0e583f08e94c131f6bafd152b",
+    "world/computer/screens/uplink_help/connections.yml": "6fb6d97c3af37efc014292343c8db2a1150bb651f99ec76462ad7530b4c01331",
+    "world/computer/screens/uplink_help/gateways.yml": "a71465826c9636afec07f8fadd75b0d07e0030042e200f44bf1a992bdd925148",
+    "world/computer/screens/uplink_help/getting_started.yml": "1d4ce521942c7d64ea408b4cd3ad3d5cdab3e92d6fef7a76e7b01b6efc2b71cb",
+    "world/computer/screens/uplink_help/security.yml": "a96b1bc17f5149f96aa662404145ec14f4a48068dd1f024ab77ca23228b4b418",
+    "world/computer/screens/uplink_internal.yml": "f15f357683d44840b61f7cbcdef86e8e15b44923c1a0ea6783c9a85dcd07a362",
+    "world/computer/screens/uplink_public.yml": "3dff9ccdfdfa97f6c3909b9e43bc93c22dccaf3e3d977f66d1cb1ff90de06952",
+    "world/computer/screens/uplink_test.yml": "3ddd201bf4234f6cd05277f867a8aa165afdafb97bb25fc1ebe9c0b760b29fdf",
+    "world/computer/screens/uplinkhelp.yml": "e4a7876ed00b1c81b3f506b914f20dd4d448284ba9de9ee54372df0fba743750"
+  }
+}

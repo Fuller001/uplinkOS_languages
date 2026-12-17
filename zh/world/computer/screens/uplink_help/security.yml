@@ -1,0 +1,77 @@
+entries:
+  - key: Security
+    Menu: Security Systems
+    TranslationMenu: "安全系统"
+    MenuTip: Info on the various security systems in use
+    TranslationMenuTip: "有关各种安全系统的信息"
+    Subtitle: Help/Security Systems
+    TranslationSubtitle: "帮助/安全系统"
+
+  - key: Intro
+    Menu: Introduction
+    TranslationMenu: "介绍"
+    MenuTip: Introduction to security systems
+    TranslationMenuTip: "安全系统介绍"
+    MainTitle: Security Systems
+    TranslationMainTitle: "安全系统"
+    Text: "As you accept more work from Uplink Corporation you will encounter more and more security systems of different types and strengths. All security systems are designed with one primary goal - to keep you out, and as an Agent you must learn to bypass them.\n\nMost systems can be simply disabled once Administrative access has been gained, but this method is considered unprofessional and is 'noisy' - most systems will detect this act and will begin tracing your connection immediately.\nIn nearly all cases a better method exists - most systems can be bypassed or fooled in some way."
+    TranslationText: "随着你接受更多来自Uplink公司的工作，你将遇到越来越多不同类型和强度的安全系统。所有安全系统的主要目标是将你拒之门外，作为一名黑客，你必须学会绕过它们。\n\n大多系统在获得管理员访问权限后可以简单地禁用，但这种方法被认为是不专业的，并且会产生警惕 - 大多数系统会检测到这一行为，并立即开始追踪你的连接。在几乎所有情况下，都存在更好的方法，大多数系统都可以以某种方式被绕过或欺骗。"
+
+  - key: Proxy
+    Menu: the Proxy
+    TranslationMenu: "代理"
+    MenuTip: Information on the Proxy security system
+    TranslationMenuTip: "有关代理安全系统的信息"
+    MainTitle: Security Systems
+    TranslationMainTitle: "安全系统"
+    Subtitle: Help/Security Systems/the Proxy
+    TranslationSubtitle: "帮助/安全系统/代理"
+    Text: "The primary purpose of the Proxy server is to stop unauthorised users from modifying records or logs. A system with a good Proxy server will permit you to examine records and logs but will not allow you to change them. As such, you will not be able to remove any logs of your actions, nor will you be able to make any alterations to any records on the target system.\n\nProxy servers are extremely popular on government data systems (such as the social security database) and other systems were the data itself is sensitive. They can be bypassed simply by disabling them on the target computer (which will typically require admin access) or by running a Proxy_Disable tool. Both of these methods will cause you to get noticed. You can also bypass them silently with more advanced software tools and a Connection Analyser."
+    TranslationText: "代理服务器的主要目的是阻止未经授权的用户修改记录或日志。具有良好代理服务器的系统将允许你查看记录和日志，但不允许你更改它们。因此，你将无法删除任何操作日志，也无法对目标系统上的任何记录进行更改。\n\n代理服务器在政府数据系统（如社保数据库）和其他数据敏感的系统中非常流行。你可以通过在目标计算机上禁用它们（通常需要管理员访问权限）或运行Proxy_Disable工具来绕过它们。这两种方法都会引起注意。你也可以使用更高级的软件工具和连接分析器静默地绕过它们。"
+
+  - key: Firewall
+    Menu: the Firewall
+    TranslationMenu: "防火墙"
+    MenuTip: Information on the Firewall security system
+    TranslationMenuTip: "有关防火墙安全系统的信息"
+    MainTitle: Security Systems
+    TranslationMainTitle: "安全系统"
+    Subtitle: Help/Security Systems/the Firewall
+    TranslationSubtitle: "帮助/安全系统/防火墙"
+    Text: "The primary purpose of the firewall is to prevent unauthorised usage of files on the target system. A good Firewall will stop you from copying, deleting or downloading any files in existence on the target computer.\n\nFirewalls are common on File Servers or any system where the contents of the files are sensitive or valuable. They can be bypassed simply by disabling them on the target computer (which will typically require admin access) or by running a Firewall_Disable tool. Both of these methods will cause you to get noticed. You can also bypass them silently with more advanced software tools and a Connection Analyser."
+    TranslationText: "防火墙的主要目的是防止未经授权使用目标系统上的文件。一个好的防火墙将阻止你复制、删除或下载目标计算机上存在的任何文件。\n\n 防火墙在文件服务器或任何文件内容敏感或有价值的系统上很常见。你可以通过在目标计算机上禁用它们（通常需要管理员访问权限）或运行Firewall_Disable工具来绕过它们。这两种方法都会引起注意。你也可以使用更高级的软件工具和连接分析器静默地绕过它们。"
+
+  - key: Monitor
+    Menu: the Monitor
+    TranslationMenu: "监控器"
+    MenuTip: Information on the Monitor security system
+    TranslationMenuTip: "有关监控器安全系统的信息"
+    MainTitle: Security Systems
+    TranslationMainTitle: "安全系统"
+    Subtitle: Help/Security Systems/the Monitor
+    TranslationSubtitle: "帮助/安全系统/监控器"
+    Text: "Monitor systems are designed to detect unauthorised activity. They are usually triggered when a user attempts to hack a password, or makes use of the Admin account, or starts deleting files. Once they have detected illegal activity they will sound the alarm and start an Active Trace on your connection. They will also flag your logs as suspicious.\n\nMonitor systems will also periodically check the other security systems running locally, to see if they have been disabled.\n\nYou can bypass a monitor system with a connection Analyser HUD upgrade and a Monitor Bypass. This will allow you to hack without being noticed."
+    TranslationText: "监控系统旨在检测未经授权的活动。它们通常在用户尝试破解密码、使用管理员账户或开始删除文件时触发。一旦检测到非法活动，它们将发出警报并开始对你的连接进行主动追踪。它们还会将你的日志标记为可疑。\n\n监控系统还会定期检查本地运行的其他安全系统，以查看它们是否已被禁用。\n\n你可以通过连接分析器HUD升级和监控器绕过工具来绕过监控系统。这将允许你在不被注意的情况下进行黑客攻击。"
+
+  - key: Voice
+    Menu: Voice print ID Systems
+    TranslationMenu: "语音打印识别系统"
+    MenuTip: Information on voice print security
+    TranslationMenuTip: "有关语音打印安全系统的信息"
+    MainTitle: Security Systems
+    TranslationMainTitle: "安全系统"
+    Subtitle: Help/Security Systems/Voice Print ID
+    TranslationSubtitle: "帮助/安全系统/语音打印识别"
+    Text: "Many systems that require a specific person to log in use Voice Print technology. The users voice is first sampled and analysed by the company, then digitised and encrypted onto their system. When that person logs in, he reproduces a certain phrase or set of words. These are then analysed and compared.\n\nRecent advances in this area have made it very difficult to crack. For many years Digital Approximation software was capable of defeating these systems, but this is no longer the case. In most modern systems, the only real way is to obtain a sample of the users voice directly. Agents can then use Voice Analysis software to reproduce the phrase digitally from that sample."
+    TranslationText: "系统需要特定人员登录的系统使用语音打印技术。用户声音首先被公司采样和分析，然后数字化并加密到他们的系统中。当该人员登录时，他会复述某个短语或一组单词。这些声音随后被分析和比较。\n\n该领域的最新进展使得破解变得非常困难。多年来，数字近似软件能够破解这些系统但现在已经不再适用。在大多数现代系统中，唯一真正可行的方法是直接获取用户的声音样本。代理可以使用语音分析软件从该样本中数字化地再现短语。"
+
+  - key: Cypher
+    Menu: Elliptic Curve Systems
+    MenuTip: Information on the Elliptic Curve system
+    TranslationMenu: "椭圆曲线系统"
+    MainTitle: Security Systems
+    TranslationMainTitle: "安全系统"
+    Subtitle: Help/Security Systems/Elliptic Curve Security
+    TranslationSubtitle: "帮助/安全系统/椭圆曲线安全"
+    Text: "Faced with the growing threat of hackers, many companies have begun using Elliptic Curve Cryptography. A user on a system must input a large block of data in sequence, synchronised with the system. This cannot be done by hand - the timings must be perfect. Elliptic Curve Cryptography is popular due to the large amount of CPU power needed to force crack it.\n\nHowever, as with all cryptography, even this system can be broken given enough time and CPU cycles. Agents can use the Decypher software tool to force crack one of these systems, but a fast CPU rig will be required."
+    TranslationText: "面对黑客的日益威胁，许多公司开始使用椭圆曲线密码学。系统上的用户必须按顺序输入一大块数据，并与系统同步。这不能手动完成，时序必须完美。椭圆曲线密码学因其破解所需的大量CPU计算能力而受到欢迎。\n\n然而，与所有密码学一样，只要有足够的时间和CPU周期，这个系统也可以被破解。代理可以使用解密软件工具来强行破解这些系统，但需要一个快速的CPU设备。"

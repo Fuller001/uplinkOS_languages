@@ -1,0 +1,9 @@
+entries:
+  - key: TestMission
+    Body: |
+      Gain access to the Uplink Test Machine by breaking the outer security layer.
+      Access the fileserver and download the target file 'Uplink Test Data'.
+      Remove any traces of your hack.
+      Return the data to us at address {email}
+    TranslationBody: |
+      通过突破外部安全层访问 Uplink Test Machine。进入文件服务器并下载目标文件 'Uplink Test Data'。清除你的入侵痕迹。将数据发送到 internal@Uplink.net\n\n\n\n

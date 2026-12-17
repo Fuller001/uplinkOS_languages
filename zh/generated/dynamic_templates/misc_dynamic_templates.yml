@@ -1,0 +1,353 @@
+# Generated from UplinkOS.exe string concatenation sites.
+# Fill TranslationText/TranslationBody and keep {argN} placeholders.
+entries:
+  - key: misc_dyn_0001
+    # Function: FUN_0051c800 @ 0x51C800
+    # Source: network\\clientconnection.cpp
+    Text: "CLIENTSTATUS-RATING Uplink rating : {arg1}"
+    TranslationText: "CLIENTSTATUS-评级 Uplink评级：{arg1}"
+    # Args:
+    #   arg1: uVar6
+
+  - key: misc_dyn_0002
+    # Function: FUN_0051c800 @ 0x51C800
+    # Source: network\\clientconnection.cpp
+    Text: "CLIENTSTATUS-FINANCE Balance : {arg1}"
+    TranslationText: "CLIENTSTATUS-财务 余额：{arg1}"
+    # Args:
+    #   arg1: uVar6
+
+  - key: misc_dyn_0003
+    # Function: FUN_0051c800 @ 0x51C800
+    # Source: network\\clientconnection.cpp
+    Text: "Account: {arg1} Balance: {arg2}{arg3}"
+    TranslationText: "账户：{arg1} 余额：{arg2}{arg3}"
+    # Args:
+    #   arg1: local_24
+    #   arg2: uVar6
+    #   arg3: &DAT_007527b8
+
+  - key: misc_dyn_0004
+    # Function: FUN_0051c800 @ 0x51C800
+    # Source: network\\clientconnection.cpp
+    Text: "Warning : DArray::RemoveData called, referenced unused data.  (Index = {arg1}{arg2}"
+    TranslationText: "警告：DArray::RemoveData被调用，引用了未使用的数据。（索引 = {arg1}{arg2}）"
+    # Args:
+    #   arg1: iVar7
+    #   arg2: &DAT_00740fc0
+
+  - key: misc_dyn_0005
+    # Function: FUN_0051c800 @ 0x51C800
+    # Source: network\\clientconnection.cpp
+    Text: "CLIENTSTATUS-CRIMINAL {arg1}"
+    TranslationText: "CLIENTSTATUS-犯罪记录 {arg1}"
+    # Args:
+    #   arg1: pbVar11
+
+  - key: misc_dyn_0006
+    # Function: FUN_0051c800 @ 0x51C800
+    # Source: network\\clientconnection.cpp
+    Text: "Connected to {arg1}"
+    TranslationText: "已连接到 {arg1}"
+    # Args:
+    #   arg1: iVar5 + 4
+
+  - key: misc_dyn_0007
+    # Function: FUN_0051c800 @ 0x51C800
+    # Source: network\\clientconnection.cpp
+    Text: "CLIENTSTATUS-NEWS - {arg1}"
+    TranslationText: "CLIENTSTATUS-NEWS - {arg1}"
+    # Args:
+    #   arg1: uVar6
+
+  - key: misc_dyn_0008
+    # Function: FUN_0051be30 @ 0x51BE30
+    # Source: network\\clientconnection.cpp
+    Text: "CLIENTCOMMS-TRACEPROGRESS {arg1}"
+    TranslationText: "CLIENTCOMMS-TRACEPROGRESS {arg1}"
+    # Args:
+    #   arg1: uVar4
+
+  - key: misc_dyn_0009
+    # Function: FUN_0051be30 @ 0x51BE30
+    # Source: network\\clientconnection.cpp
+    Text: "CLIENTCOMMS-IPNAME {arg1}{arg2}{arg3}{arg4}{arg5}{arg6}{arg7}"
+    TranslationText: "CLIENTCOMMS-IPNAME {arg1}{arg2}{arg3}{arg4}{arg5}{arg6}{arg7}"
+    # Args:
+    #   arg1: iVar3 + 4
+    #   arg2: &DAT_00740a44
+    #   arg3: uVar7
+    #   arg4: &DAT_00740a44
+    #   arg5: uVar4
+    #   arg6: &DAT_00740a44
+    #   arg7: iVar3 + 0x1c
+
+  - key: misc_dyn_0010
+    # Function: FUN_0051be30 @ 0x51BE30
+    # Source: network\\clientconnection.cpp
+    Text: "CLIENTCOMMS {arg1}"
+    TranslationText: "CLIENTCOMMS {arg1}"
+    # Args:
+    #   arg1: uVar4
+
+  - key: misc_dyn_0011
+    # Function: FUN_00553330 @ 0x553330
+    # Source: interface\\taskmanager\\ipprobe.cpp
+    Text: "Results of IP Probe\n\n{arg1}{arg2}{arg3}{arg4}{arg5}{arg6}{arg7}"
+    TranslationText: "IP 探测结果\n\n{arg1}{arg2}{arg3}{arg4}{arg5}{arg6}{arg7}"
+    # Args:
+    #   arg1: &DAT_007449b4
+    #   arg2: iVar4 + 0x94
+    #   arg3: &DAT_0073ff84
+    #   arg4: &DAT_007449bc
+    #   arg5: iVar4 + 0x14
+    #   arg6: &DAT_00740fc0
+    #   arg7: &DAT_0073ff84
+
+  - key: misc_dyn_0012
+    # Function: FUN_00510740 @ 0x510740
+    # Source: world\\agent.cpp
+    Text: "DArray::GetData called, referenced unused data.  (Index = {arg1}{arg2}"
+    TranslationText: "DArray::GetData 被调用，引用了未使用的数据。 (Index = {arg1}{arg2}"
+    # Args:
+    #   arg1: iVar10
+    #   arg2: &DAT_00740fc0
+
+  - key: misc_dyn_0013
+    # Function: FUN_005175c0 @ 0x5175C0
+    # Source: 
+    Text: "Bank Robbery Event\nSource : {arg1}{arg2}{arg3}{arg4}Target : {arg5}{arg6}{arg7}{arg8}Amount : {arg9}{arg10}{arg11}"
+    TranslationText: "银行抢劫事件\n来源 : {arg1}{arg2}{arg3}{arg4}目标 : {arg5}{arg6}{arg7}{arg8}金额 : {arg9}{arg10}{arg11}"
+    # Args:
+    #   arg1: in_ECX + 0x28
+    #   arg2: &DAT_00747084
+    #   arg3: in_ECX + 0xa8
+    #   arg4: &DAT_0073ff84
+    #   arg5: in_ECX + 0x128
+    #   arg6: &DAT_00747084
+    #   arg7: in_ECX + 0x1a8
+    #   arg8: &DAT_0073ff84
+    #   arg9: uVar5
+    #   arg10: &DAT_0073ff84
+    #   arg11: uVar4
+
+  - key: misc_dyn_0014
+    # Function: FUN_005b1ba0 @ 0x5B1BA0
+    # Source: world\\rating.cpp
+    Text: "Congratulations Agent {arg1} - you have reached the next Uplink Rating.\n\nYour rating is now {arg2}{arg3}{arg4}"
+    TranslationText: "恭喜特工{arg1}——您已达到下一个Uplink评级。\n\n您当前的评级为{arg2}{arg3}{arg4}"
+    # Args:
+    #   arg1: pbVar7
+    #   arg2: (&PTR_s_Unregistered_00758978)[iVar9 * 2]
+    #   arg3: &DAT_0074360c
+    #   arg4: 0
+
+  - key: misc_dyn_0015
+    # Function: FUN_005b1ba0 @ 0x5B1BA0
+    # Source: world\\rating.cpp
+    Text: "This is a warning Agent {arg1} - your performance recently has been unsatisfactory.\nAs such we have been forced to review your case, and have decided to decrease your Uplink rating.\n\nYour rating is now {arg2}.We hope this is sufficient punishment to make our point clear.\nUplink Corporation will not tolerate failure.{arg3}"
+    TranslationText: "这是对特工{arg1}的警告——您近期的表现不尽如人意。\n因此，我们不得不重新评估您的情况，并决定降低您的Uplink评级。\n\n您当前的评级为{arg2}。我们希望这一惩罚足以表明我们的立场。\nUplink Corporation不会容忍失败。{arg3}"
+    # Args:
+    #   arg1: pbVar7
+    #   arg2: (&PTR_s_Unregistered_00758978)[iVar9 * 2]
+    #   arg3: 0
+
+  - key: misc_dyn_0016
+    # Function: FUN_005bd920 @ 0x5BD920
+    # Source: game\\scriptlibrary.cpp
+    Text: "We have recently heard a rumour going around that says the complete Uplink Agent List was stolen from their very own Internal Services System, and that this list includes a mapping of agent Handles to real-world name. If true, this data would be of extreme interest to us and our operations.\n\nWe have also heard a rumour, totally unsubstantiated of course, that you might be the Agent who stole the data. Certainly there are only a handful of agents capable, and you are indeed one.\n\nWe have set up a file Server at the address below, and supplied you with a login.  If the rumour is true, we will be willing to pay you {arg1} for all of the data files and the Agent List program. Payment will be up to the amount specified - if we don't receive all of the data we will reduce payment accordingly.\n\nIf we have made a mistake and you are not the person with whom we should be talking, then we apologise. Your ratings will not change if you choose to abandon this mission - it is totally optional."
+    TranslationText: "我们最近听到一个传言，称完整的Uplink特工名单已从其内部服务系统中被盗，且该名单包含特工代号与真实姓名的映射。如果属实，这些数据对我们及我们的行动将极具价值。\n\n我们还听到一个完全未经证实的传言，称您可能就是窃取数据的特工。当然，有能力做到的特工屈指可数，而您正是其中之一。\n\n我们在以下地址设置了一个文件服务器，并为您提供了登录信息。如果传言属实，我们愿意支付{arg1}以获取所有数据文件和特工名单程序。付款金额将按指定数额——如果我们未收到全部数据，将相应减少付款。\n\n如果我们搞错了，您并非我们应该联系的人，那么我们深表歉意。如果您选择放弃此任务，您的评级不会改变——这完全是可选的。"
+    # Args:
+    #   arg1: 50000
+
+  - key: misc_dyn_0017
+    # Function: FUN_005bd920 @ 0x5BD920
+    # Source: game\\scriptlibrary.cpp
+    Text: "Our fileserver: \n{arg1}{arg2}Login:\n{arg3}{arg4}{arg5}{arg6}"
+    TranslationText: "我们的文件服务器：\n{arg1}{arg2}登录：\n{arg3}{arg4}{arg5}{arg6}"
+    # Args:
+    #   arg1: iVar8
+    #   arg2: &DAT_0073ff84
+    #   arg3: local_120
+    #   arg4: &DAT_007595ec
+    #   arg5: &DAT_00759918
+    #   arg6: 0
+
+  - key: misc_dyn_0018
+    # Function: FUN_005c2bc0 @ 0x5C2BC0
+    # Source: 
+    Text: "Seize Gateway Event\nFor : {arg1}{arg2}GatewayID : {arg3}{arg4}Reason : {arg5}{arg6}{arg7}"
+    TranslationText: "截获网关事件\n对象：{arg1}{arg2}网关ID：{arg3}{arg4}原因：{arg5}{arg6}{arg7}"
+    # Args:
+    #   arg1: in_ECX + 0x2c
+    #   arg2: &DAT_0073ff84
+    #   arg3: uVar5
+    #   arg4: &DAT_0073ff84
+    #   arg5: *(undefined4 *)(in_ECX + 0x28)
+    #   arg6: 0
+    #   arg7: uVar3
+
+  - key: misc_dyn_0019
+    # Function: FUN_00517a70 @ 0x517A70
+    # Source: world\\scheduler\\bankrobberyevent.cpp
+    Text: "Disavowed by Uplink Corporation at {arg1}"
+    TranslationText: "于{arg1}被Uplink Corporation除名"
+    # Args:
+    #   arg1: uVar7
+
+  - key: misc_dyn_0020
+    # Function: FUN_0051a340 @ 0x51A340
+    # Source: interface\\remoteinterface\\changegatewayscreen_interface.cpp
+    Text: "You have chosen to part exchange your current gateway for a {arg1}.\nIf you chose to proceed, the money will be deducted from your account and Uplink Corporation will prepare your new gateway.  We will install identical hardware in your new gateway, and we will copy your memory banks from your current system to your new system.\n\nThis process will take around 24 hours.  After this time, you will have to log off from the Net and log back in again.  You will then be re-routed to your new gateway, and your old one will be immediately dismantled."
+    TranslationText: "您已选择将当前网关折价换购为{arg1}。\n如果继续，款项将从您的账户中扣除，Uplink Corporation将为您准备新网关。我们会在新网关中安装相同的硬件，并将当前系统的存储库复制到新系统中。\n\n此过程大约需要24小时。之后，您需要退出网络并重新登录。届时您将被重新路由至新网关，旧网关将立即被拆除。"
+    # Args:
+    #   arg1: iVar2 + 4
+
+  - key: misc_dyn_0021
+    # Function: FUN_0051a340 @ 0x51A340
+    # Source: interface\\remoteinterface\\changegatewayscreen_interface.cpp
+    Text: "Click Proceed to continue or Cancel to abort.{arg1}"
+    TranslationText: "点击“继续”以继续，或点击“取消”以中止。{arg1}"
+    # Args:
+    #   arg1: 0
+
+  - key: misc_dyn_0022
+    # Function: FUN_00514fc0 @ 0x514FC0
+    # Source: 
+    Text: "ArrestEvent:\nFor : {arg1}{arg2}Reason : {arg3}{arg4}{arg5}"
+    TranslationText: "逮捕事件：\n对象：{arg1}{arg2}原因：{arg3}{arg4}{arg5}"
+    # Args:
+    #   arg1: in_ECX + 0x30
+    #   arg2: &DAT_0073ff84
+    #   arg3: *(undefined4 *)(in_ECX + 0x28)
+    #   arg4: 0
+    #   arg5: uVar3
+
+  - key: misc_dyn_0023
+    # Function: FUN_00551060 @ 0x551060
+    # Source: 
+    Text: "Install Hardware Event\nItem : {arg1}{arg2}Version : {arg3}{arg4}{arg5}{arg6}"
+    TranslationText: "安装硬件事件\n项目：{arg1}{arg2}版本：{arg3}{arg4}{arg5}{arg6}"
+    # Args:
+    #   arg1: *(int *)(in_ECX + 0x28) + 4
+    #   arg2: &DAT_0073ff84
+    #   arg3: uVar5
+    #   arg4: &DAT_0073ff84
+    #   arg5: 0
+    #   arg6: uVar3
+
+  - key: misc_dyn_0024
+    # Function: FUN_005b91a0 @ 0x5B91A0
+    # Source: interface\\taskmanager\\revelationtracker.cpp
+    Text: "Infected systems{arg1}"
+    TranslationText: "受感染系统{arg1}"
+    # Args:
+    #   arg1: &DAT_0073ff84
+
+  - key: misc_dyn_0025
+    # Function: FUN_005ca030 @ 0x5CA030
+    # Source: 
+    Text: "Shot By Feds Event\nFor : {arg1}{arg2}Reason : {arg3}{arg4}{arg5}"
+    TranslationText: "被联邦击中事件\n对象：{arg1}{arg2}原因：{arg3}{arg4}{arg5}"
+    # Args:
+    #   arg1: in_ECX + 0x2c
+    #   arg2: &DAT_0073ff84
+    #   arg3: *(undefined4 *)(in_ECX + 0x28)
+    #   arg4: 0
+    #   arg5: uVar3
+
+  - key: misc_dyn_0026
+    # Function: FUN_005513a0 @ 0x5513A0
+    # Source: world\\scheduler\\installhardwareevent.cpp
+    Text: "The following hardware item was not installed in your gateway machine : \n\n{arg1}\n\nReason: {arg2}\nYour money has been refunded.{arg3}"
+    TranslationText: "以下硬件项目未安装到您的网关机器中：\n\n{arg1}\n\n原因：{arg2}\n您的款项已退还。{arg3}"
+    # Args:
+    #   arg1: *(int *)(in_ECX + 0x28) + 4
+    #   arg2: pcVar11
+    #   arg3: 0
+
+  - key: misc_dyn_0027
+    # Function: FUN_0056e2f0 @ 0x56E2F0
+    # Source: world\\computer\\logbank.cpp
+    Text: "{arg1}{arg2}{arg3}, acc no. {arg4}{arg5}"
+    TranslationText: "{arg1}{arg2}{arg3}，账号 {arg4}{arg5}"
+    # Args:
+    #   arg1: *(undefined4 *)(in_ECX + 0xcc)
+    #   arg2: pcVar7
+    #   arg3: pcVar8
+    #   arg4: pcVar10
+    #   arg5: 0
+
+  - key: misc_dyn_0028
+    # Function: FUN_005a6d70 @ 0x5A6D70
+    # Source: 
+    Text: "Agent,\nIf you are reading this email then it means your gateway got corrupted beyond any chances of recovery.\n\nYou'll be forced to start under a new agent if you want to continue to work for us.\nIf you do decide to continue under this agent, it will be impossible for you to complete the great challenges that were awaiting you.\n\n\n\n\n\n\n*** Technical info : This is normally appenning when playing with an old agent in a new version of Uplink.\nThe storyline won't work with this agent.\n\nLocation  :\n{arg1}{arg2}Line      : {arg3}{arg4}{arg5}"
+    TranslationText: "特工，\n如果您正在阅读这封邮件，说明您的网关已损坏到无法恢复。\n\n如果您想继续为我们工作，您将被迫以新特工身份重新开始。\n如果您决定继续使用此特工，您将无法完成等待您的伟大挑战。\n\n*** 技术信息：这通常发生在使用旧特工运行新版本Uplink时。\n此特工无法进行剧情线。\n   位置：\n{arg1}{arg2}行：{arg3}{arg4}{arg5}"
+    # Args:
+    #   arg1: param_1
+    #   arg2: &DAT_0073ff84
+    #   arg3: param_2
+    #   arg4: &DAT_0073ff84
+    #   arg5: 0
+
+  - key: misc_dyn_0029
+    # Function: FUN_005ab080 @ 0x5AB080
+    # Source: 
+    Text: "Agent {arg1}"
+    TranslationText: "特工 {arg1}"
+    # Args:
+    #   arg1: iVar3 + 0x264
+
+  - key: misc_dyn_0030
+    # Function: FUN_00536100 @ 0x536100
+    # Source: interface\\remoteinterface\\disconnectedscreen_interface.cpp
+    Text: "- {arg1}{arg2}"
+    TranslationText: "- {arg1}{arg2}"
+    # Args:
+    #   arg1: iVar3 + 0x14
+    #   arg2: &DAT_0073ff84
+
+  - key: misc_dyn_0031
+    # Function: FUN_00551970 @ 0x551970
+    # Source: 
+    Text: "We are about to begin installation of the following hardware item in your gateway machine : \n\n{arg1}{arg2}We anticipate this will take 30 - 60 minutes to complete.{arg3}{arg4}"
+    TranslationText: "我们即将开始在你的网关机器上安装以下硬件：\n\n{arg1}{arg2}预计需要30-60分钟完成。{arg3}{arg4}"
+    # Args:
+    #   arg1: *(int *)(in_ECX + 0x28) + 4
+    #   arg2: &DAT_007595ec
+    #   arg3: 0
+    #   arg4: uVar3
+
+  - key: misc_dyn_0032
+    # Function: FUN_005a2890 @ 0x5A2890
+    # Source: 
+    Text: "In your email inbox you will see two emails from us - one containing the final version of the Revelation virus, and the other containing a tracker which will list the systems currently infected.\n\nThis is your green light agent {arg1}"
+    TranslationText: "在你的收件箱中会看到我们发来的两封邮件——一封包含最终版本的Revelation病毒，另一封包含一个追踪器，用于列出当前被感染的系统。\n\n这是你的绿灯，特工{arg1}"
+    # Args:
+    #   arg1: iVar4 + 0x264
+
+  - key: misc_dyn_0033
+    # Function: FUN_0052c820 @ 0x52C820
+    # Source: f:\\projects\\uplink hd\\_svn\\lib\\tosser\\darray.cpp
+    Text: "DArray error : DArray::[] called, referenced unused data.  (Index = {arg1}{arg2}"
+    TranslationText: "DArray错误：DArray::[]调用引用了未使用的数据。（索引 = {arg1}{arg2}"
+    # Args:
+    #   arg1: param_1
+    #   arg2: &DAT_00740fc0
+
+  - key: misc_dyn_0034
+    # Function: FUN_005dd260 @ 0x5DD260
+    # Source: 
+    Text: "Warning Event for :\n{arg1}{arg2}"
+    TranslationText: "警告事件：\n{arg1}{arg2}"
+    # Args:
+    #   arg1: _Memory
+    #   arg2: 0
+
+  - key: misc_dyn_0035
+    # Function: FUN_0051f600 @ 0x51F600
+    # Source: interface\\remoteinterface\\codecardscreen_interface.cpp
+    Text: "Your Uplink CD must be verified before account creation can continue.\nYou should find a black code card inside the cover in the CD.\nYou are now required to enter a code from that card.\nFor example, the code at Row Z, Column 15 is 00.{arg1}"
+    TranslationText: "你的Uplink光盘必须在创建账户前进行验证。\n你应该在光盘封套内找到一张黑色代码卡。\n现在需要输入该卡上的一个代码。\n例如，Z行第15列的代码是00。{arg1}"
+    # Args:
+    #   arg1: 0
